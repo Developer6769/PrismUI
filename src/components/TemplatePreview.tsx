@@ -1,4 +1,5 @@
-import { useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
+import { useInView, useReducedMotion } from "framer-motion";
 import { ArrowRight, ArrowUpRight, Check, ChevronDown, ChevronRight, LayoutDashboard, MoreHorizontal, Settings } from "lucide-react";
 
 const pricingPlans: { name: string; description: string; monthly: string; yearly: string; perks: string[] }[] = [
@@ -8,12 +9,79 @@ const pricingPlans: { name: string; description: string; monthly: string; yearly
 ];
 
 export default function TemplatePreview({ kind }: { kind: string }) {
+  const previewRef = useRef<HTMLDivElement>(null);
+  const isInView = useInView(previewRef, { once: false, amount: 0.1 });
+  const shouldReduceMotion = useReducedMotion();
   const [submitted, setSubmitted] = useState(false);
   const [yearly, setYearly] = useState(false);
   const [openFaq, setOpenFaq] = useState(0);
   const [active, setActive] = useState("Overview");
   const [isSignUp, setIsSignUp] = useState(false);
   const [resetSent, setResetSent] = useState(false);
+  const [nameValue, setNameValue] = useState("");
+  const [emailValue, setEmailValue] = useState("");
+  const [passwordValue, setPasswordValue] = useState("");
+  const [userInteracted, setUserInteracted] = useState(false);
+
+  useEffect(() => {
+    if (!isInView || shouldReduceMotion || userInteracted || (kind !== "auth" && kind !== "waitlist")) return;
+    let step = 0;
+    const timeouts: number[] = [];
+    const intervals: number[] = [];
+    const typeText = (value: string, setValue: (value: string) => void, delay = 0, onComplete?: () => void) => {
+      const start = () => {
+        let length = 0;
+        const timer = window.setInterval(() => {
+          length += 1;
+          setValue(value.slice(0, length));
+          if (length >= value.length) {
+            window.clearInterval(timer);
+            onComplete?.();
+          }
+        }, 55);
+        intervals.push(timer);
+      };
+      setValue("");
+      if (delay) timeouts.push(window.setTimeout(start, delay));
+      else start();
+    };
+
+    const interval = window.setInterval(() => {
+      step = (step + 1) % 3;
+      if (step === 0) {
+        setSubmitted(false);
+        setIsSignUp(false);
+        setNameValue("");
+        setEmailValue("");
+        setPasswordValue("");
+        return;
+      }
+
+      if (kind === "waitlist") {
+        setSubmitted(false);
+        if (step === 1) typeText("alex@example.com", setEmailValue);
+        else setSubmitted(true);
+        return;
+      }
+
+      setSubmitted(false);
+      setIsSignUp(step === 2);
+      if (step === 1) {
+        typeText("alex@example.com", setEmailValue);
+        typeText("prismdemo", setPasswordValue, 280);
+      } else {
+        typeText("Alex Morgan", setNameValue);
+        typeText("alex@example.com", setEmailValue, 180);
+        typeText("prismdemo", setPasswordValue, 360, () => setSubmitted(true));
+      }
+    }, 2200);
+
+    return () => {
+      window.clearInterval(interval);
+      timeouts.forEach((timer) => window.clearTimeout(timer));
+      intervals.forEach((timer) => window.clearInterval(timer));
+    };
+  }, [isInView, kind, shouldReduceMotion, userInteracted]);
 
   function submit(event: FormEvent) {
     event.preventDefault();
@@ -32,7 +100,7 @@ export default function TemplatePreview({ kind }: { kind: string }) {
   );
 
   if (kind === "auth") return (
-    <div className="template-live live-auth"><section className="live-auth-art"><a>◈ &nbsp; SOMETHING GOOD</a><div><span className="live-auth-spark">✳</span><h2>A quieter place<br />to do your <em>best work.</em></h2><p>A little more space for the thoughts that matter and the people who make them happen.</p></div><span className="live-auth-foot">GOOD WORK, WELL MADE. &nbsp; © 2025</span></section><section className="live-auth-form-wrap"><form className="live-auth-form" onSubmit={submit}><span className="live-auth-form-mark">◈</span><h2>{submitted ? "You’re all set." : isSignUp ? "Create your account" : "Welcome back"}</h2><p>{submitted ? "Your workspace is ready when you are." : isSignUp ? "A good place to start something good." : "Let’s pick up right where you left off."}</p>{isSignUp && <label>Full name<input required autoComplete="name" placeholder="Jordan Miller" /></label>}<label>Email address<input required type="email" autoComplete="email" placeholder="you@company.com" /></label><label>Password<span className="live-password-label"><input required type="password" autoComplete={isSignUp ? "new-password" : "current-password"} placeholder="Enter your password" /><button type="button" onClick={() => setResetSent(true)}>{resetSent ? "Check your inbox" : "Forgot?"}</button></span></label><button className="live-auth-submit" type="submit">{submitted ? "Continue to workspace" : isSignUp ? "Create account" : "Sign in"} <ArrowRight size={14} /></button><div className="live-auth-divider"><span /> OR CONTINUE WITH <span /></div><button type="button" className="live-auth-google"><b>G</b> Continue with Google</button><small>{isSignUp ? "Already have an account?" : "New to Something Good?"} <button type="button" onClick={() => { setIsSignUp(!isSignUp); setSubmitted(false); setResetSent(false); }}>{isSignUp ? "Sign in" : "Create an account"}</button></small></form><span className="live-auth-terms">By continuing, you agree to our Terms and Privacy Policy.</span></section></div>
+    <div ref={previewRef} className="template-live live-auth" onPointerOverCapture={() => setUserInteracted(true)} onPointerDownCapture={() => setUserInteracted(true)} onKeyDownCapture={() => setUserInteracted(true)} onFocusCapture={() => setUserInteracted(true)}><section className="live-auth-art"><a>◈ &nbsp; SOMETHING GOOD</a><div><span className="live-auth-spark">✳</span><h2>A quieter place<br />to do your <em>best work.</em></h2><p>A little more space for the thoughts that matter and the people who make them happen.</p></div><span className="live-auth-foot">GOOD WORK, WELL MADE. &nbsp; © 2025</span></section><section className="live-auth-form-wrap"><form className="live-auth-form" onSubmit={submit}><span className="live-auth-form-mark">◈</span><h2>{submitted ? "You’re all set." : isSignUp ? "Create your account" : "Welcome back"}</h2><p>{submitted ? "Your workspace is ready when you are." : isSignUp ? "A good place to start something good." : "Let’s pick up right where you left off."}</p>{isSignUp && <label>Full name<input required autoComplete="name" value={nameValue} onChange={(event) => setNameValue(event.target.value)} placeholder="Jordan Miller" /></label>}<label>Email address<input required type="email" autoComplete="email" value={emailValue} onChange={(event) => setEmailValue(event.target.value)} placeholder="you@company.com" /></label><label>Password<span className="live-password-label"><input required type="password" autoComplete={isSignUp ? "new-password" : "current-password"} value={passwordValue} onChange={(event) => setPasswordValue(event.target.value)} placeholder="Enter your password" /><button type="button" onClick={() => setResetSent(true)}>{resetSent ? "Check your inbox" : "Forgot?"}</button></span></label><button className="live-auth-submit" type="submit">{submitted ? "Continue to workspace" : isSignUp ? "Create account" : "Sign in"} <ArrowRight size={14} /></button><div className="live-auth-divider"><span /> OR CONTINUE WITH <span /></div><button type="button" className="live-auth-google"><b>G</b> Continue with Google</button><small>{isSignUp ? "Already have an account?" : "New to Something Good?"} <button type="button" onClick={() => { setIsSignUp(!isSignUp); setSubmitted(false); setResetSent(false); setNameValue(""); setEmailValue(""); setPasswordValue(""); }}>{isSignUp ? "Sign in" : "Create an account"}</button></small></form><span className="live-auth-terms">By continuing, you agree to our Terms and Privacy Policy.</span></section></div>
   );
 
   if (kind === "portfolio") return (
@@ -48,7 +116,7 @@ export default function TemplatePreview({ kind }: { kind: string }) {
   );
 
   if (kind === "waitlist") return (
-    <div className="template-live live-waitlist"><div className="live-waitlist-glow" /><header><a>goodwork</a><span>PRIVATE BETA · 2025</span></header><section><span>COMING SOON</span><h2>Make more room for<br /><em>good work.</em></h2><p>A calmer place to plan, create, and share with the people who matter.</p><form onSubmit={submit}><input required type="email" placeholder="you@company.com" aria-label="Email address" /><button type="submit">{submitted ? "You’re on the list" : "Join waitlist"} <ArrowRight size={14} /></button></form><small>{submitted ? "We’ll be in touch soon." : "No noise. Just one thoughtful update at launch."}</small></section></div>
+    <div ref={previewRef} className="template-live live-waitlist" onPointerOverCapture={() => setUserInteracted(true)} onPointerDownCapture={() => setUserInteracted(true)} onKeyDownCapture={() => setUserInteracted(true)} onFocusCapture={() => setUserInteracted(true)}><div className="live-waitlist-glow" /><header><a>goodwork</a><span>PRIVATE BETA · 2025</span></header><section><span>COMING SOON</span><h2>Make more room for<br /><em>good work.</em></h2><p>A calmer place to plan, create, and share with the people who matter.</p><form onSubmit={submit}><input required type="email" value={emailValue} onChange={(event) => setEmailValue(event.target.value)} placeholder="you@company.com" aria-label="Email address" /><button type="submit">{submitted ? "You’re on the list" : "Join waitlist"} <ArrowRight size={14} /></button></form><small>{submitted ? "We’ll be in touch soon." : "No noise. Just one thoughtful update at launch."}</small></section></div>
   );
 
   if (kind === "event") return (
