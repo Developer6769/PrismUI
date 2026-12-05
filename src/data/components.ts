@@ -91,4 +91,8 @@ export const templates = [
   { slug: "northstar-saas", category: "SaaS landing page", title: "Northstar", description: "An editorial landing page for a product with a clear point of view.", tags: ["Marketing", "SaaS"], kind: "landing" },
   { slug: "quiet-signin", category: "Authentication", title: "Quiet sign in", description: "A focused, welcoming entry point for your next product.", tags: ["Auth", "Minimal"], kind: "auth" },
   { slug: "clear-pricing", category: "Pricing", title: "Clear pricing", description: "A transparent pricing page that helps customers choose with confidence.", tags: ["Plans", "Conversion"], kind: "pricing" },
+  { slug: "atelier-portfolio", category: "Portfolio", title: "Atelier portfolio", description: "A tactile creative portfolio for showing selected work and thoughtful process.", tags: ["Creative", "Editorial"], kind: "portfolio" },
+  { slug: "fieldstore-commerce", category: "E-commerce", title: "Fieldstore", description: "A refined storefront for products that deserve room to tell their story.", tags: ["Shop", "Retail"], kind: "commerce" },
+  { slug: "the-sunday-edit", category: "Editorial", title: "The Sunday Edit", description: "An inviting journal for essays, field notes, and considered recommendations.", tags: ["Blog", "Magazine"], kind: "editorial" },
+  { slug: "early-access", category: "Waitlist", title: "Early access", description: "A warm launch page that turns anticipation into an engaged early audience.", tags: ["Launch", "Signup"], kind: "waitlist" },
 ];
