@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { ArrowRight, ArrowUpRight, Command, Menu, Moon, Search, Sun, X } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Menu, Moon, Search, Sun, X } from "lucide-react";
 import { Link, NavLink, useNavigate } from "react-router-dom";
 import { components } from "../data/components";
 
@@ -50,7 +50,6 @@ export default function Header({ light, onToggleTheme }: HeaderProps) {
           <div className={`header-search-wrap ${searchOpen ? "is-open" : ""}`}>
             {searchOpen && <input ref={searchRef} value={query} onChange={(event) => setQuery(event.target.value)} onKeyDown={(event) => { if (event.key === "Enter") navigate(`/components?q=${encodeURIComponent(query)}`); }} placeholder="Search components..." aria-label="Search components" />}
             <button className="header-icon-button search-trigger" onClick={() => { setSearchOpen(!searchOpen); setQuery(""); if (!searchOpen) window.setTimeout(() => searchRef.current?.focus(), 0); }} aria-label={searchOpen ? "Close search" : "Search components"}>{searchOpen ? <X size={17} /> : <Search size={17} />}</button>
-            {!searchOpen && <kbd className="shortcut"><Command size={10} /> K</kbd>}
             {searchOpen && query && <div className="search-results-popover">{matches.length ? matches.map((item) => <button key={item.slug} onClick={() => goToComponent(item.slug)}><span className="search-result-icon"><Search size={14} /></span><span><strong>{item.name}</strong><small>{item.category} · {item.description}</small></span><ArrowRight size={14} /></button>) : <div className="search-empty">No components found for “{query}”</div>}{matches.length > 0 && <Link to={`/components?q=${encodeURIComponent(query)}`} onClick={() => setSearchOpen(false)}>View all results <ArrowRight size={13} /></Link>}</div>}
           </div>
           <button className="header-icon-button theme-toggle" onClick={onToggleTheme} aria-label={light ? "Switch to dark theme" : "Switch to light theme"}>{light ? <Moon size={16} /> : <Sun size={16} />}</button>
