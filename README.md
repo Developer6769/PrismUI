@@ -7,7 +7,7 @@ Prism is a React component and template library for exploring thoughtful UI, pre
 - Browse components across seven categories, with searchable listings.
 - Preview component variations in dark or light mode and at desktop, tablet, or mobile widths.
 - Customize accent colors and corner radius, then copy component examples.
-- Explore twelve starter templates, including dashboard, portfolio, storefront, editorial, events, restaurants, and course layouts.
+- Explore sixteen starter templates, including mobile apps, nonprofits, real estate, and wellness studios.
 - Switch between live template previews and copyable React/TypeScript examples.
 
 ## Getting started

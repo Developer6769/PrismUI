@@ -103,4 +103,8 @@ export const templates = [
   { slug: "olive-and-oak", category: "Restaurant", title: "Olive & Oak", description: "A welcoming restaurant site for seasonal menus and memorable evenings.", tags: ["Dining", "Reservations"], kind: "restaurant" },
   { slug: "learn-at-your-pace", category: "Online course", title: "Learn at your pace", description: "A clear course landing page that turns a big skill into a practical next step.", tags: ["Education", "Learning"], kind: "course" },
   { slug: "orbit-product", category: "Product launch", title: "Orbit", description: "A focused product introduction with a crisp story and clear feature highlights.", tags: ["Product", "Launch"], kind: "product" },
+  { slug: "small-hours-app", category: "Mobile app", title: "Small Hours", description: "A calm launch page for an app that helps make room for better daily habits.", tags: ["Mobile", "Wellness"], kind: "mobile-app" },
+  { slug: "good-ground-fund", category: "Nonprofit", title: "Good Ground Fund", description: "A hopeful giving page that turns community support into local action.", tags: ["Community", "Giving"], kind: "nonprofit" },
+  { slug: "stillwater-homes", category: "Real estate", title: "Stillwater Homes", description: "A considered property showcase for finding a place to feel at home.", tags: ["Property", "Listings"], kind: "real-estate" },
+  { slug: "still-wellness", category: "Wellness", title: "Still Wellness", description: "A welcoming studio site for mindful movement, classes, and new beginnings.", tags: ["Movement", "Studio"], kind: "wellness" },
 ];
