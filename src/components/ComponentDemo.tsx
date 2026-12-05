@@ -20,6 +20,7 @@ export default function ComponentDemo({
   const [enabled, setEnabled] = useState(true);
   const [notice, setNotice] = useState(true);
   const [submitted, setSubmitted] = useState(false);
+  const [workspace, setWorkspace] = useState("Northstar Studio");
   const style = { "--demo-accent": accent, "--demo-radius": `${radius}px` } as CSSProperties;
 
   function button(label = "Get started", icon = true) {
@@ -34,19 +35,19 @@ export default function ComponentDemo({
     switch (kind) {
       case "button":
       case "animated-button":
-        return <div className="demo-stack demo-button-row">{button()}<button className="demo-button secondary" onClick={() => setActive(active + 1)}>Explore components <ArrowRight size={15} /></button><button className="demo-icon-button" aria-label="More actions"><MoreHorizontal size={17} /></button></div>;
+        return <div className="demo-stack demo-button-row">{button()}<button className="demo-button secondary" onClick={() => setActive(active === 0 ? 1 : 0)}>{active ? "Components ready" : "Explore components"} <ArrowRight size={15} /></button><details className="demo-dropdown demo-icon-dropdown"><summary className="demo-icon-button" aria-label="More actions"><MoreHorizontal size={17} /></summary><div className="demo-dropdown-menu"><button onClick={() => setSubmitted(true)}>Copy link</button><button onClick={() => setActive(active + 1)}>Add to workspace</button></div></details></div>;
       case "badge":
         return <div className="demo-stack demo-button-row"><span className="demo-badge"><span />All systems operational</span><span className="demo-badge purple">New release</span><span className="demo-badge neutral">Draft</span></div>;
       case "avatar":
         return <div className="demo-avatar-stack">{tinyAvatar("JM", "avatar-lilac")}{tinyAvatar("AK", "avatar-orange")}{tinyAvatar("SL", "avatar-blue")}{tinyAvatar("+3", "avatar-more")}</div>;
       case "card":
-        return <article className="demo-card"><div className="demo-card-top"><span className="demo-eyebrow">YOUR WORKSPACE</span><button className="demo-icon-button" aria-label="More"><MoreHorizontal size={16} /></button></div><h3>Make room for good work.</h3><p>Everything your team needs, in one thoughtful place.</p><button className="demo-text-link" onClick={() => setActive(active + 1)}>Explore workspace <ArrowRight size={14} /></button></article>;
+        return <article className="demo-card"><div className="demo-card-top"><span className="demo-eyebrow">YOUR WORKSPACE</span><details className="demo-dropdown demo-icon-dropdown"><summary className="demo-icon-button" aria-label="More workspace actions"><MoreHorizontal size={16} /></summary><div className="demo-dropdown-menu"><button onClick={() => setActive(active + 1)}>Duplicate workspace</button><button onClick={() => setSubmitted(true)}>Share workspace</button></div></details></div><h3>Make room for good work.</h3><p>Everything your team needs, in one thoughtful place.</p><button className="demo-text-link" onClick={() => setActive(active === 0 ? 1 : 0)}>{active ? "Workspace opened" : "Explore workspace"} <ArrowRight size={14} /></button></article>;
       case "input":
         return <label className="demo-field"><span>Email address</span><input type="email" placeholder="you@company.com" /><small>We’ll only use this to send your receipt.</small></label>;
       case "divider":
         return <div className="demo-divider"><span>PERSONAL DETAILS</span><i /></div>;
       case "select":
-        return <label className="demo-select"><span>Workspace</span><button type="button">Northstar Studio <ChevronDown size={14} /></button></label>;
+        return <label className="demo-select"><span>Workspace</span><select value={workspace} onChange={(event) => setWorkspace(event.target.value)}><option>Northstar Studio</option><option>Common Ground</option><option>Fieldwork Studio</option></select></label>;
       case "login":
       case "signup":
         return <form className="demo-auth" onSubmit={(event) => { event.preventDefault(); setSubmitted(true); }}><span className="demo-mark"><Sparkles size={17} /></span><h3>{kind === "login" ? "Welcome back" : "Create your account"}</h3><p>{kind === "login" ? "Sign in to pick up where you left off." : "Start building something wonderful."}</p>{kind === "signup" && <input placeholder="Full name" /> }<input type="email" placeholder="Work email" required /><input type="password" placeholder="Password" required /><button className="demo-button" type="submit">{submitted ? "You're signed in" : kind === "login" ? "Sign in" : "Create account"} <ArrowRight size={15} /></button><small>By continuing, you agree to our Terms of Service.</small></form>;
