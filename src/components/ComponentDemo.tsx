@@ -24,6 +24,8 @@ export default function ComponentDemo({
   const [autoStep, setAutoStep] = useState(0);
   const [userInteracted, setUserInteracted] = useState(false);
   const [active, setActive] = useState(0);
+  const [ratingValue, setRatingValue] = useState(5);
+  const [hoveredRating, setHoveredRating] = useState(0);
   const [enabled, setEnabled] = useState(true);
   const [notice, setNotice] = useState(true);
   const [submitted, setSubmitted] = useState(false);
@@ -84,8 +86,10 @@ export default function ComponentDemo({
           setEnabled(step % 2 === 0);
           break;
         case "radio":
-        case "rating":
           setActive(step);
+          break;
+        case "rating":
+          setRatingValue([5, 3, 4][step]);
           break;
         case "range":
           setRangeValue([5, 12, 20][step]);
@@ -281,7 +285,7 @@ export default function ComponentDemo({
       case "validation":
         return <label className="demo-validation"><span>Email address</span><input type="email" value={validationValue} onChange={(event) => { setValidationValue(event.target.value); setActive(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(event.target.value) ? 2 : 1); }} aria-invalid={active !== 2} /><small>{active === 2 ? "Email address looks good." : "Please enter a complete email address."}</small></label>;
       case "rating":
-        return <div className="demo-rating"><span className="demo-eyebrow">HOW WAS YOUR EXPERIENCE?</span><div role="group" aria-label="Rate your experience">{[1, 2, 3, 4, 5].map((rating) => <button key={rating} className={rating <= active ? "selected" : ""} onClick={() => setActive(rating)} aria-label={`${rating} star${rating === 1 ? "" : "s"}`}>★</button>)}</div><small>{active ? `Thanks for your ${active}-star rating.` : "Choose a rating"}</small></div>;
+        return <div className="demo-rating"><span className="demo-eyebrow">HOW WAS YOUR EXPERIENCE?</span><div role="group" aria-label="Rate your experience" onMouseLeave={() => setHoveredRating(0)}>{[1, 2, 3, 4, 5].map((rating) => <button type="button" key={rating} className={rating <= (hoveredRating || ratingValue) ? "selected" : ""} onMouseEnter={() => setHoveredRating(rating)} onFocus={() => setHoveredRating(rating)} onBlur={() => setHoveredRating(0)} onClick={() => { setRatingValue(rating); setHoveredRating(0); }} aria-pressed={rating === ratingValue} aria-label={`${rating} star${rating === 1 ? "" : "s"}`}>★</button>)}</div><small>{hoveredRating ? `Previewing ${hoveredRating} star${hoveredRating === 1 ? "" : "s"}` : `Your rating: ${ratingValue} stars`}</small></div>;
       case "contact-form":
         return <form className="demo-contact-form" onSubmit={(event) => { event.preventDefault(); setSubmitted(true); }}><span className="demo-eyebrow">WE’RE HERE TO HELP</span><strong>{submitted ? "Thanks for reaching out." : "Send us a note."}</strong><label>Your email<input type="email" value={inputValue} onChange={(event) => setInputValue(event.target.value)} required placeholder="you@company.com" /></label><label>Message<textarea value={notes} onChange={(event) => setNotes(event.target.value)} rows={3} required placeholder="How can we help?" /></label><button className="demo-button" type="submit">{submitted ? "Message sent" : "Send message"} <ArrowRight size={14} /></button></form>;
       case "navbar":

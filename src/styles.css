@@ -393,7 +393,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .demo-auto-step-1 .demo-auth input, .demo-auto-step-1 .demo-field input, .demo-auto-step-1 .demo-search, .demo-auto-step-1 .demo-textarea textarea, .demo-auto-step-1 .demo-validation input, .demo-auto-step-1 .demo-contact-form input, .demo-auto-step-1 .demo-contact-form textarea, .demo-auto-step-1 .demo-newsletter input { border-color: color-mix(in srgb, var(--demo-accent) 70%, #39373f); box-shadow: 0 0 0 2px color-mix(in srgb, var(--demo-accent) 18%, transparent); }
 .demo-auto-step-1 .demo-command-menu > div { border-color: color-mix(in srgb, var(--demo-accent) 70%, #39373f); box-shadow: 0 0 0 2px color-mix(in srgb, var(--demo-accent) 18%, transparent); }
 @media (prefers-reduced-motion: reduce) {
-  .demo-highlight, .demo-avatar, .demo-card, .demo-hover-card, .demo-gradient, .demo-ambient-orb, .demo-divider i, .demo-chart .demo-card-top strong, .demo-chart .demo-badge, .demo-progress-list b, .demo-accordion summary svg, .demo-faq summary svg, .demo-navbar > div button, .demo-footer nav button { transition: none !important; }
+  .demo-highlight, .demo-avatar, .demo-card, .demo-hover-card, .demo-gradient, .demo-ambient-orb, .demo-divider i, .demo-chart .demo-card-top strong, .demo-chart .demo-badge, .demo-progress-list b, .demo-accordion summary svg, .demo-faq summary svg, .demo-navbar > div button, .demo-footer nav button, .demo-rating button { transition: none !important; }
   .demo-auto-step-1 .demo-card, .demo-auto-step-1 .demo-hover-card, .demo-auto-step-1 .demo-gradient, .demo-auto-step-2 .demo-gradient, .demo-auto-step-1 .demo-ambient-orb, .demo-auto-step-1 .demo-divider i, .demo-auto-step-2 .demo-divider i { transform: none !important; filter: none !important; }
 }
 
@@ -617,8 +617,10 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 
 .demo-rating, .demo-empty-state { display: grid; justify-items: center; gap: 10px; text-align: center; }
 .demo-rating > div { display: flex; gap: 5px; }
-.demo-rating button { padding: 2px; border: 0; color: #4a4650; background: transparent; font-size: 27px; cursor: pointer; }
-.demo-rating button.selected { color: var(--demo-accent); }
+.demo-rating button { padding: 2px; border: 0; color: #4a4650; background: transparent; font-size: 27px; cursor: pointer; transition: color .12s ease, transform .12s ease; }
+.demo-rating button.selected { color: #f5c542; }
+.demo-rating button:hover, .demo-rating button:focus-visible { transform: translateY(-2px) scale(1.08); }
+.demo-rating button:focus-visible { outline: 2px solid #f5c542; outline-offset: 2px; border-radius: 3px; }
 .demo-rating > small, .demo-empty-state > p { color: var(--muted); font-size: 10px; }
 .demo-contact-form { width: min(100%, 340px); display: grid; gap: 10px; padding: 17px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); }
 .demo-contact-form > strong { font-size: 15px; font-weight: 500; }
