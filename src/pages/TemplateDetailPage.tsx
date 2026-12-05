@@ -10,7 +10,9 @@ export default function TemplateDetailPage() {
   const { slug } = useParams();
   const template = templates.find((item) => item.slug === slug);
   const [tab, setTab] = useState<"preview" | "code">("preview");
-  const [viewport, setViewport] = useState<"desktop" | "tablet" | "mobile">("desktop");
+  const [viewport, setViewport] = useState<"desktop" | "tablet" | "mobile">(() =>
+    typeof window !== "undefined" && window.matchMedia("(max-width: 600px)").matches ? "mobile" : "desktop",
+  );
   const { copied, copy } = useCopyToClipboard();
 
   if (!template) return <main className="not-found page-width"><span className="eyebrow">NOTHING TO SEE HERE</span><h1>That template<br /><span>isn’t here yet.</span></h1><Link to="/templates" className="button-primary">Back to templates <ArrowLeft size={15} /></Link></main>;
