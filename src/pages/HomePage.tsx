@@ -2,7 +2,7 @@ import { useState, type FormEvent } from "react";
 import { motion } from "framer-motion";
 import { ArrowDownRight, ArrowRight, ArrowUpRight, Layers3, Search, Sparkles, WandSparkles } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
-import { categories, components } from "../data/components";
+import { categories, components, type ComponentCategory } from "../data/components";
 import ComponentCard from "../components/ComponentCard";
 
 export default function HomePage() {
@@ -10,6 +10,15 @@ export default function HomePage() {
   const navigate = useNavigate();
   const featured = components.filter((item) => item.featured).slice(0, 3);
   const recent = components.filter((item) => item.added).slice(0, 3);
+  const categoryDescriptions: Record<ComponentCategory, string> = {
+    Basic: "Everyday building blocks for polished interfaces.",
+    Forms: "Thoughtful inputs that make getting things done easier.",
+    Navigation: "Clear ways to find your place and move around.",
+    Overlays: "Focused details, helpful prompts, and feedback.",
+    Sections: "Complete content patterns for expressive pages.",
+    Dashboard: "Useful views for metrics, work, and updates.",
+    Animations: "A little motion to make interactions feel alive.",
+  };
 
   function submitSearch(event: FormEvent) {
     event.preventDefault();
@@ -31,7 +40,7 @@ export default function HomePage() {
           <div className="showcase-orbit orbit-one" /><div className="showcase-orbit orbit-two" />
           <div className="showcase-topline"><span><i /> LIVE COMPONENT PREVIEW</span><span>01 — 04</span></div>
           <div className="showcase-window"><div className="showcase-window-bar"><div className="window-dots"><i /><i /><i /></div><span>your-next-idea.com</span><ArrowUpRight size={13} /></div><div className="showcase-window-content"><span className="showcase-brand">common<span>ground</span></span><div className="showcase-navigation"><span>Our approach</span><span>Journal</span><button>Let’s talk <ArrowUpRight size={12} /></button></div><div className="showcase-hero-copy"><span className="demo-eyebrow"><span className="demo-live-dot" /> GOOD IDEAS, GROWN TOGETHER</span><h2>Make room<br />for <em>what’s next.</em></h2><p>A little more space for the work that<br />moves all of us forward.</p><button className="showcase-pill">Discover our studio <ArrowRight size={13} /></button></div><div className="showcase-side-note"><span>01 / 04</span><i /></div><div className="showcase-bottom"><span>INDEPENDENT BY NATURE</span><span>SCROLL TO EXPLORE <ArrowDownRight size={12} /></span></div></div></div>
-          <div className="showcase-note"><span className="note-icon"><WandSparkles size={15} /></span><span><strong>Hero — Editorial</strong><small>One of 34 carefully crafted pieces</small></span><span className="note-plus">+</span></div>
+          <div className="showcase-note"><span className="note-icon"><WandSparkles size={15} /></span><span><strong>Hero — Editorial</strong><small>One of {components.length} carefully crafted pieces</small></span><span className="note-plus">+</span></div>
           <div className="showcase-floating-label"><span className="floating-dot" /> DESIGN SYSTEM READY</div>
         </motion.div>
         <div className="hero-bottom-note"><span>SCROLL TO FIND YOUR FLOW</span><div /></div>
@@ -43,8 +52,8 @@ export default function HomePage() {
       </section>
 
       <section className="category-section page-width">
-        <div className="category-heading"><div><span className="eyebrow">FIND YOUR BUILDING BLOCK</span><h2>Start with a feeling.</h2></div><span className="category-total"><Layers3 size={14} /> 7 collections <i /></span></div>
-        <div className="category-grid">{categories.map((category, index) => <Link className="category-card" to={`/components?category=${encodeURIComponent(category.name)}`} key={category.name}><span className={`category-index category-index-${index}`}>0{index + 1}</span><span className="category-name">{category.name}</span><span className="category-card-bottom"><span>{category.count.toString().padStart(2, "0")} COMPONENTS</span><ArrowUpRight size={15} /></span></Link>)}</div>
+        <div className="category-heading"><div><span className="eyebrow">FIND YOUR BUILDING BLOCK</span><h2>Start with a feeling.</h2></div><span className="category-total"><Layers3 size={14} /> {categories.length} collections <i /></span></div>
+        <div className="category-grid">{categories.map((category, index) => <Link className="category-card" to={`/components?category=${encodeURIComponent(category.name)}`} key={category.name}><span className="category-card-top"><span className={`category-index category-index-${index}`}>0{index + 1}</span><ArrowUpRight size={14} /></span><span className="category-name">{category.name}</span><span className="category-description">{categoryDescriptions[category.name]}</span><span className="category-card-bottom"><span>{category.count.toString().padStart(2, "0")} components</span><span>Explore</span></span></Link>)}</div>
       </section>
 
       <section className="home-section recent-section page-width">
