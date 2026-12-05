@@ -18,7 +18,7 @@ export default function Header({ light, onToggleTheme }: HeaderProps) {
 
   useEffect(() => {
     function onKeyDown(event: KeyboardEvent) {
-      if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
+      if (event.ctrlKey && event.key.toLowerCase() === "k") {
         event.preventDefault();
         setSearchOpen(true);
         window.setTimeout(() => searchRef.current?.focus(), 0);

@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from "react";
 import { motion } from "framer-motion";
-import { ArrowDownRight, ArrowRight, ArrowUpRight, Command, Layers3, Search, Sparkles, WandSparkles } from "lucide-react";
+import { ArrowDownRight, ArrowRight, ArrowUpRight, Layers3, Search, Sparkles, WandSparkles } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
 import { categories, components } from "../data/components";
 import ComponentCard from "../components/ComponentCard";
@@ -23,7 +23,7 @@ export default function HomePage() {
           <motion.div className="hero-kicker" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.45 }}><span className="kicker-spark"><Sparkles size={13} /></span> A LIBRARY FOR THE NEXT BIG THING <span className="kicker-line" /></motion.div>
           <motion.h1 initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.55, delay: 0.06 }}>Build faster.<br /><span>Design better.</span></motion.h1>
           <motion.p className="hero-subtitle" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.12 }}>A thoughtfully made component library for the things<br className="desktop-break" /> you can’t wait to make.</motion.p>
-          <motion.form className="hero-search" onSubmit={submitSearch} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.18 }}><Search size={17} /><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Find your next building block..." aria-label="Search components" /><kbd><Command size={11} /> K</kbd><button aria-label="Search"><ArrowRight size={17} /></button></motion.form>
+          <motion.form className="hero-search" onSubmit={submitSearch} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.18 }}><Search size={17} /><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Find your next building block..." aria-label="Search components" /><button aria-label="Search"><ArrowRight size={17} /></button></motion.form>
           <div className="hero-actions"><Link to="/components" className="button-primary">Explore components <ArrowRight size={15} /></Link><Link to="/templates" className="button-quiet">Browse templates <ArrowUpRight size={15} /></Link></div>
           <div className="hero-social-proof"><div className="proof-avatars"><span>JM</span><span>SK</span><span>AL</span><span>+</span></div><p><strong>Made for people who make.</strong><br />For your next idea, and the one after.</p></div>
         </div>

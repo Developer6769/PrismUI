@@ -482,6 +482,59 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   .templates-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .docs-page {
+    min-height: calc(100vh - 68px);
+  }
+
+  .docs-layout {
+    grid-template-columns: minmax(200px, 17vw) minmax(0, 1fr);
+    justify-content: stretch;
+    gap: clamp(40px, 5vw, 88px);
+    padding-top: 42px;
+  }
+
+  .docs-sidebar {
+    top: 92px;
+  }
+
+  .docs-content {
+    min-width: 0;
+    max-width: none;
+  }
+
+  .docs-content > h1 {
+    font-size: clamp(52px, 4.8vw, 76px);
+  }
+
+  .docs-lede {
+    max-width: 720px;
+    font-size: 13px;
+  }
+
+  .docs-section {
+    max-width: 1040px;
+    padding-block: 40px 34px;
+  }
+
+  .docs-section h2 {
+    font-size: 23px;
+  }
+
+  .docs-section > p {
+    max-width: 900px;
+    font-size: 12px;
+  }
+
+  .docs-callout,
+  .code-install {
+    max-width: 900px;
+  }
+
+  .docs-next {
+    max-width: 1040px;
+    padding: 18px;
+  }
 }
 
 @media (min-width: 821px) and (max-width: 1199px) {

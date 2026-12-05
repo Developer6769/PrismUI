@@ -1,7 +1,7 @@
 import { useState, type CSSProperties } from "react";
 import {
   ArrowRight, ArrowUpRight, Bell, Check, ChevronDown, ChevronRight, CircleHelp,
-  Command, Folder, LayoutDashboard, MoreHorizontal, Search, Settings, Sparkles,
+  Folder, LayoutDashboard, MoreHorizontal, Search, Settings, Sparkles,
 } from "lucide-react";
 
 interface ComponentDemoProps {
@@ -51,7 +51,7 @@ export default function ComponentDemo({
       case "signup":
         return <form className="demo-auth" onSubmit={(event) => { event.preventDefault(); setSubmitted(true); }}><span className="demo-mark"><Sparkles size={17} /></span><h3>{kind === "login" ? "Welcome back" : "Create your account"}</h3><p>{kind === "login" ? "Sign in to pick up where you left off." : "Start building something wonderful."}</p>{kind === "signup" && <input placeholder="Full name" /> }<input type="email" placeholder="Work email" required /><input type="password" placeholder="Password" required /><button className="demo-button" type="submit">{submitted ? "You're signed in" : kind === "login" ? "Sign in" : "Create account"} <ArrowRight size={15} /></button><small>By continuing, you agree to our Terms of Service.</small></form>;
       case "search":
-        return <label className="demo-search"><Search size={17} /><input placeholder="Search anything..." onChange={(event) => setSubmitted(event.target.value.length > 0)} /><kbd><Command size={11} /> K</kbd>{submitted && <span className="demo-search-result">Press enter to search</span>}</label>;
+        return <label className="demo-search"><Search size={17} /><input placeholder="Search anything..." onChange={(event) => setSubmitted(event.target.value.length > 0)} />{submitted && <span className="demo-search-result">Press enter to search</span>}</label>;
       case "checkbox":
         return <div className="demo-pref-list"><label className="demo-check"><input type="checkbox" defaultChecked /><span className="demo-checkbox-ui"><Check size={12} /></span><span>Product updates<small>News, releases, and a little inspiration.</small></span></label><label className="demo-check"><input type="checkbox" /><span className="demo-checkbox-ui"><Check size={12} /></span><span>Team activity<small>When something changes in your workspace.</small></span></label></div>;
       case "toggle":
