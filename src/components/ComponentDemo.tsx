@@ -1,0 +1,106 @@
+import { useState, type CSSProperties } from "react";
+import {
+  ArrowRight, ArrowUpRight, Bell, Check, ChevronDown, ChevronRight, CircleHelp,
+  Command, Folder, LayoutDashboard, MoreHorizontal, Search, Settings, Sparkles,
+} from "lucide-react";
+
+interface ComponentDemoProps {
+  kind: string;
+  accent?: string;
+  radius?: number;
+  light?: boolean;
+  compact?: boolean;
+  variation?: string;
+}
+
+export default function ComponentDemo({
+  kind, accent = "#a78bfa", radius = 12, light = false, compact = false, variation = "Default",
+}: ComponentDemoProps) {
+  const [active, setActive] = useState(0);
+  const [enabled, setEnabled] = useState(true);
+  const [notice, setNotice] = useState(true);
+  const [submitted, setSubmitted] = useState(false);
+  const style = { "--demo-accent": accent, "--demo-radius": `${radius}px` } as CSSProperties;
+
+  function button(label = "Get started", icon = true) {
+    return <button className="demo-button" onClick={() => setSubmitted(!submitted)}>{submitted ? "You're all set" : label}{icon && <ArrowUpRight size={15} />}</button>;
+  }
+
+  function tinyAvatar(initials: string, extraClass = "") {
+    return <span className={`demo-avatar ${extraClass}`}>{initials}</span>;
+  }
+
+  const content = (() => {
+    switch (kind) {
+      case "button":
+      case "animated-button":
+        return <div className="demo-stack demo-button-row">{button()}<button className="demo-button secondary" onClick={() => setActive(active + 1)}>Explore components <ArrowRight size={15} /></button><button className="demo-icon-button" aria-label="More actions"><MoreHorizontal size={17} /></button></div>;
+      case "badge":
+        return <div className="demo-stack demo-button-row"><span className="demo-badge"><span />All systems operational</span><span className="demo-badge purple">New release</span><span className="demo-badge neutral">Draft</span></div>;
+      case "avatar":
+        return <div className="demo-avatar-stack">{tinyAvatar("JM", "avatar-lilac")}{tinyAvatar("AK", "avatar-orange")}{tinyAvatar("SL", "avatar-blue")}{tinyAvatar("+3", "avatar-more")}</div>;
+      case "card":
+        return <article className="demo-card"><div className="demo-card-top"><span className="demo-eyebrow">YOUR WORKSPACE</span><button className="demo-icon-button" aria-label="More"><MoreHorizontal size={16} /></button></div><h3>Make room for good work.</h3><p>Everything your team needs, in one thoughtful place.</p><button className="demo-text-link" onClick={() => setActive(active + 1)}>Explore workspace <ArrowRight size={14} /></button></article>;
+      case "input":
+        return <label className="demo-field"><span>Email address</span><input type="email" placeholder="you@company.com" /><small>We’ll only use this to send your receipt.</small></label>;
+      case "login":
+      case "signup":
+        return <form className="demo-auth" onSubmit={(event) => { event.preventDefault(); setSubmitted(true); }}><span className="demo-mark"><Sparkles size={17} /></span><h3>{kind === "login" ? "Welcome back" : "Create your account"}</h3><p>{kind === "login" ? "Sign in to pick up where you left off." : "Start building something wonderful."}</p>{kind === "signup" && <input placeholder="Full name" /> }<input type="email" placeholder="Work email" required /><input type="password" placeholder="Password" required /><button className="demo-button" type="submit">{submitted ? "You're signed in" : kind === "login" ? "Sign in" : "Create account"} <ArrowRight size={15} /></button><small>By continuing, you agree to our Terms of Service.</small></form>;
+      case "search":
+        return <label className="demo-search"><Search size={17} /><input placeholder="Search anything..." onChange={(event) => setSubmitted(event.target.value.length > 0)} /><kbd><Command size={11} /> K</kbd>{submitted && <span className="demo-search-result">Press enter to search</span>}</label>;
+      case "checkbox":
+        return <div className="demo-pref-list"><label className="demo-check"><input type="checkbox" defaultChecked /><span className="demo-checkbox-ui"><Check size={12} /></span><span>Product updates<small>News, releases, and a little inspiration.</small></span></label><label className="demo-check"><input type="checkbox" /><span className="demo-checkbox-ui"><Check size={12} /></span><span>Team activity<small>When something changes in your workspace.</small></span></label></div>;
+      case "toggle":
+        return <div className="demo-toggle-row"><div><strong>Weekly digest</strong><small>A thoughtful summary, every Monday.</small></div><button role="switch" aria-checked={enabled} className={`demo-switch ${enabled ? "on" : ""}`} onClick={() => setEnabled(!enabled)}><span /></button></div>;
+      case "navbar":
+        return <nav className="demo-navbar"><a className="demo-brand">prism<span>®</span></a><div><a>Work</a><a>About</a><a>Journal</a></div><button className="demo-button small">Let’s talk <ArrowUpRight size={13} /></button></nav>;
+      case "sidebar":
+        return <div className="demo-sidebar"><a className="demo-brand"><span className="demo-brand-icon">p</span> prism</a>{[["Overview", LayoutDashboard], ["Projects", Folder], ["Notifications", Bell], ["Settings", Settings]].map(([label, Icon], index) => <button key={String(label)} className={`demo-side-link ${active === index ? "selected" : ""}`} onClick={() => setActive(index)}><Icon size={15} />{String(label)}{label === "Projects" && <span>8</span>}</button>)}</div>;
+      case "breadcrumb":
+        return <nav className="demo-breadcrumb"><a>Workspace</a><ChevronRight size={14} /><a>Projects</a><ChevronRight size={14} /><strong>Website refresh</strong></nav>;
+      case "tabs":
+        return <div className="demo-tabs-wrap"><div className="demo-tabs">{["Overview", "Activity", "Settings"].map((item, index) => <button key={item} className={active === index ? "current" : ""} onClick={() => setActive(index)}>{item}{item === "Activity" && <span>4</span>}</button>)}</div><div className="demo-tab-content"><span className="demo-eyebrow">{["YOUR OVERVIEW", "LATEST ACTIVITY", "PREFERENCES"][active]}</span><p>{["Everything is in its right place.", "Avery made a few updates just now.", "Make this space feel like yours."][active]}</p></div></div>;
+      case "pagination":
+        return <nav className="demo-pagination"><button onClick={() => setActive(Math.max(active - 1, 0))} aria-label="Previous page">←</button>{[1, 2, 3].map((number, index) => <button key={number} className={active === index ? "current" : ""} onClick={() => setActive(index)}>{number}</button>)}<span>…</span><button onClick={() => setActive(4)} className={active === 4 ? "current" : ""}>8</button><button onClick={() => setActive(Math.min(active + 1, 4))} aria-label="Next page">→</button></nav>;
+      case "modal":
+      case "dialog":
+        return <div className="demo-dialog-wrap"><div className="demo-dialog"><span className="demo-mark"><CircleHelp size={17} /></span><span className="demo-eyebrow">{kind === "modal" ? "QUICK NOTE" : "ARE YOU SURE?"}</span><h3>{kind === "modal" ? "A thought worth keeping." : "Remove this member?"}</h3><p>{kind === "modal" ? "Capture a small idea before it gets away." : "They’ll lose access to this workspace and its projects."}</p><div className="demo-dialog-actions"><button className="demo-button secondary" onClick={() => setSubmitted(false)}>Cancel</button><button className={`demo-button ${kind === "dialog" ? "danger" : ""}`} onClick={() => setSubmitted(true)}>{submitted ? "Done" : kind === "modal" ? "Save note" : "Remove member"}</button></div></div></div>;
+      case "dropdown":
+        return <details className="demo-dropdown"><summary>More actions <ChevronDown size={14} /></summary><div className="demo-dropdown-menu"><button onClick={() => setSubmitted(true)}>Duplicate project</button><button onClick={() => setSubmitted(true)}>Share with team</button><button onClick={() => setSubmitted(true)}>Move to archive</button></div></details>;
+      case "tooltip":
+        return <button className="demo-tooltip-trigger">A little more context <CircleHelp size={16} /><span className="demo-tooltip">Your changes are saved automatically.</span></button>;
+      case "toast":
+        return notice ? <div className="demo-toast"><span className="demo-toast-check"><Check size={15} /></span><span><strong>Changes saved</strong><small>Your work is up to date.</small></span><button onClick={() => setNotice(false)} aria-label="Dismiss notification">×</button></div> : <button className="demo-button secondary" onClick={() => setNotice(true)}>Show notification <Bell size={14} /></button>;
+      case "hero":
+        return <div className="demo-hero"><span className="demo-eyebrow"><span className="demo-live-dot" /> A BETTER WAY TO WORK</span><h2>Make good work<br /><em>feel effortless.</em></h2><p>A thoughtful workspace for people building what’s next.</p>{button("Find your flow")}</div>;
+      case "pricing":
+        return <article className="demo-pricing"><span className="demo-eyebrow">STUDIO</span><p className="demo-price">$24 <small>/ seat / month</small></p><p>Room to do your best work, together.</p>{button(submitted ? "You’re on the list" : "Start your free trial", false)}<ul><li><Check size={14} /> Unlimited projects</li><li><Check size={14} /> Shared team library</li><li><Check size={14} /> Thoughtful support</li></ul></article>;
+      case "testimonial":
+        return <figure className="demo-quote"><span className="demo-quote-mark">“</span><blockquote>The first tool that feels like it was made for how our team actually thinks.</blockquote><figcaption>{tinyAvatar("JM", "avatar-lilac")}<span><strong>Jordan Miller</strong><small>Design lead, Common Ground</small></span></figcaption></figure>;
+      case "features":
+        return <div className="demo-feature-grid">{[["01", "Less busywork", "Give important work more room to breathe."], ["02", "Better together", "Bring people into the same conversation."], ["03", "Made to last", "A reliable foundation that grows with you."]].map(([number, title, copy]) => <article key={number}><span>{number}</span><h3>{title}</h3><p>{copy}</p></article>)}</div>;
+      case "footer":
+        return <footer className="demo-footer"><div><a className="demo-brand">prism<span>®</span></a><p>Good work deserves a good home.</p></div><nav><a>About</a><a>Privacy</a><a>Contact</a></nav><span className="demo-eyebrow">© 2025 PRISM STUDIO</span></footer>;
+      case "stats":
+        return <div className="demo-stats">{[["TOTAL REVENUE", "$48,294", "↗ 12.8%"], ["ACTIVE PROJECTS", "24", "↗ 4 this month"], ["TEAM MEMBERS", "08", "↗ 2 new"]].map(([label, value, change]) => <article className="demo-stat" key={label}><span className="demo-eyebrow">{label}</span><strong>{value}</strong><small><span>{change.split(" ")[0]}</span> {change.split(" ").slice(1).join(" ")}</small></article>)}</div>;
+      case "chart":
+        return <article className="demo-chart"><div className="demo-card-top"><span><span className="demo-eyebrow">REVENUE OVER TIME</span><strong>$24,680</strong></span><span className="demo-badge">↗ 8.2%</span></div><svg viewBox="0 0 480 150" preserveAspectRatio="none" role="img" aria-label="Revenue trending upward"><defs><linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor={accent} stopOpacity=".24" /><stop offset="1" stopColor={accent} stopOpacity="0" /></linearGradient></defs><path d="M0 125 C40 116 40 95 82 106 S130 89 169 87 S212 103 252 63 S312 82 345 55 S405 76 480 20 L480 150 L0 150Z" fill="url(#chartFill)" /><path d="M0 125 C40 116 40 95 82 106 S130 89 169 87 S212 103 252 63 S312 82 345 55 S405 76 480 20" fill="none" stroke={accent} strokeWidth="2.5" /></svg><div className="demo-chart-labels"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span></div></article>;
+      case "activity":
+        return <ol className="demo-activity"><li>{tinyAvatar("AK", "avatar-orange")}<span><strong>Avery added a comment</strong><small>Homepage refresh · 8 min ago</small></span><span className="demo-activity-dot" /></li><li>{tinyAvatar("SL", "avatar-blue")}<span><strong>New project created</strong><small>Brand exploration · 2 hours ago</small></span><span className="demo-activity-dot purple" /></li><li>{tinyAvatar("JM", "avatar-lilac")}<span><strong>Milestone completed</strong><small>Design handoff · Yesterday</small></span><span className="demo-activity-dot green" /></li></ol>;
+      case "table":
+        return <div className="demo-table-wrap"><table className="demo-table"><thead><tr><th>PROJECT</th><th>STATUS</th><th>UPDATED</th><th /></tr></thead><tbody><tr><td><span className="demo-project-icon">W</span>Website refresh</td><td><span className="demo-badge">In progress</span></td><td>2 min ago</td><td><MoreHorizontal size={15} /></td></tr><tr><td><span className="demo-project-icon purple">B</span>Brand exploration</td><td><span className="demo-badge purple">In review</span></td><td>Yesterday</td><td><MoreHorizontal size={15} /></td></tr></tbody></table></div>;
+      case "hover":
+        return <article className="demo-hover-card"><span className="demo-eyebrow">A LITTLE INSPIRATION</span><h3>Make room for<br />the unexpected.</h3><span className="demo-text-link">Explore the collection <ArrowUpRight size={14} /></span></article>;
+      case "loading":
+        return <div className="demo-loading"><span className="demo-spinner" /><span>Finding your next idea...</span><span className="demo-loading-track"><i /></span></div>;
+      case "gradient":
+        return <div className="demo-gradient"><span className="demo-eyebrow">COLOR STUDY 01</span><strong>Quiet<br />confidence.</strong><span className="demo-gradient-meta">IRIS · 04 / 08</span></div>;
+      case "background":
+        return <div className="demo-ambient"><span className="demo-ambient-orb" /><span className="demo-eyebrow">A MOMENT OF CALM</span><strong>Take a breath.<br />Then make something.</strong><span className="demo-ambient-caption">A little space to think clearly.</span></div>;
+      default:
+        return <div className="demo-card"><p>Live component preview</p>{button()}</div>;
+    }
+  })();
+
+  return <div className={`demo-stage ${light ? "demo-light" : ""} ${compact ? "demo-compact" : ""} demo-variation-${variation.toLowerCase()}`} style={style}>{content}</div>;
+}
