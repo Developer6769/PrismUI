@@ -1,4 +1,5 @@
 import { useState, type CSSProperties } from "react";
+import { motion, useReducedMotion } from "framer-motion";
 import {
   ArrowRight, ArrowUpRight, Bell, Check, ChevronDown, ChevronRight, CircleHelp,
   Folder, LayoutDashboard, MoreHorizontal, Search, Settings, ShieldCheck, Sparkles, UsersRound,
@@ -16,6 +17,7 @@ interface ComponentDemoProps {
 export default function ComponentDemo({
   kind, accent = "#a78bfa", radius = 12, light = false, compact = false, variation = "Default",
 }: ComponentDemoProps) {
+  const shouldReduceMotion = useReducedMotion();
   const [active, setActive] = useState(0);
   const [enabled, setEnabled] = useState(true);
   const [notice, setNotice] = useState(true);
@@ -158,5 +160,5 @@ export default function ComponentDemo({
     }
   })();
 
-  return <div className={`demo-stage ${light ? "demo-light" : ""} ${compact ? "demo-compact" : ""} demo-variation-${variation.toLowerCase()}`} style={style}>{content}</div>;
+  return <motion.div className={`demo-stage ${light ? "demo-light" : ""} ${compact ? "demo-compact" : ""} demo-variation-${variation.toLowerCase()}`} style={style} initial={shouldReduceMotion ? false : { opacity: 0, y: 12, scale: 0.985 }} whileInView={shouldReduceMotion ? undefined : { opacity: 1, y: 0, scale: 1 }} viewport={{ once: true, amount: 0.2 }} transition={{ duration: 0.4, ease: "easeOut" }}>{content}</motion.div>;
 }
