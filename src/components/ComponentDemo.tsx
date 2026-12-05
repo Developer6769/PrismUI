@@ -62,6 +62,12 @@ export default function ComponentDemo({
         return <div className="demo-range"><div><strong>Team size</strong><span>12 people</span></div><input type="range" min="2" max="24" defaultValue="12" aria-label="Team size" /><div className="demo-range-labels"><span>2</span><span>24</span></div></div>;
       case "upload":
         return <button className="demo-upload" onClick={() => setSubmitted(!submitted)}><span className="demo-upload-icon"><ArrowUpRight size={15} /></span><strong>{submitted ? "brand-assets.zip" : "Drop files here"}</strong><small>{submitted ? "2.4 MB · Ready to upload" : "or click to browse"}</small></button>;
+      case "textarea":
+        return <label className="demo-textarea"><span>Project notes</span><textarea placeholder="What should the team know?" rows={4} /><small>Share context with everyone on the project.</small></label>;
+      case "date":
+        return <label className="demo-date"><span>Due date</span><input type="date" defaultValue="2026-12-18" /></label>;
+      case "validation":
+        return <label className="demo-validation"><span>Email address</span><input type="email" value="alex@" readOnly aria-invalid="true" /><small>Please enter a complete email address.</small></label>;
       case "navbar":
         return <nav className="demo-navbar"><a className="demo-brand">prism<span>®</span></a><div><a>Work</a><a>About</a><a>Journal</a></div><button className="demo-button small">Let’s talk <ArrowUpRight size={13} /></button></nav>;
       case "sidebar":
@@ -74,6 +80,8 @@ export default function ComponentDemo({
         return <nav className="demo-pagination"><button onClick={() => setActive(Math.max(active - 1, 0))} aria-label="Previous page">←</button>{[1, 2, 3].map((number, index) => <button key={number} className={active === index ? "current" : ""} onClick={() => setActive(index)}>{number}</button>)}<span>…</span><button onClick={() => setActive(4)} className={active === 4 ? "current" : ""}>8</button><button onClick={() => setActive(Math.min(active + 1, 4))} aria-label="Next page">→</button></nav>;
       case "stepper":
         return <ol className="demo-stepper">{["Details", "Review", "Finish"].map((item, index) => <li key={item} className={index <= active ? "done" : ""} onClick={() => setActive(index)}><span>{index < active ? <Check size={11} /> : index + 1}</span><strong>{item}</strong></li>)}</ol>;
+      case "bottom-nav":
+        return <nav className="demo-bottom-nav">{[["Overview", LayoutDashboard], ["Projects", Folder], ["Updates", Bell], ["Settings", Settings]].map(([label, Icon], index) => <button key={String(label)} className={active === index ? "selected" : ""} onClick={() => setActive(index)}><Icon size={15} /><span>{String(label)}</span></button>)}</nav>;
       case "modal":
       case "dialog":
         return <div className="demo-dialog-wrap"><div className="demo-dialog"><span className="demo-mark"><CircleHelp size={17} /></span><span className="demo-eyebrow">{kind === "modal" ? "QUICK NOTE" : "ARE YOU SURE?"}</span><h3>{kind === "modal" ? "A thought worth keeping." : "Remove this member?"}</h3><p>{kind === "modal" ? "Capture a small idea before it gets away." : "They’ll lose access to this workspace and its projects."}</p><div className="demo-dialog-actions"><button className="demo-button secondary" onClick={() => setSubmitted(false)}>Cancel</button><button className={`demo-button ${kind === "dialog" ? "danger" : ""}`} onClick={() => setSubmitted(true)}>{submitted ? "Done" : kind === "modal" ? "Save note" : "Remove member"}</button></div></div></div>;
@@ -85,6 +93,8 @@ export default function ComponentDemo({
         return notice ? <div className="demo-toast"><span className="demo-toast-check"><Check size={15} /></span><span><strong>Changes saved</strong><small>Your work is up to date.</small></span><button onClick={() => setNotice(false)} aria-label="Dismiss notification">×</button></div> : <button className="demo-button secondary" onClick={() => setNotice(true)}>Show notification <Bell size={14} /></button>;
       case "alert":
         return <div className="demo-alert"><span className="demo-alert-icon"><Bell size={14} /></span><span><strong>Maintenance window</strong><small>We’ll be making improvements Sunday at 02:00.</small></span><button onClick={() => setNotice(!notice)} aria-label="Dismiss alert">×</button></div>;
+      case "accordion":
+        return <div className="demo-accordion"><details open><summary>Can I customize the components?<ChevronDown size={14} /></summary><p>Absolutely. Every component is a starting point for your own design system.</p></details><details><summary>Do I need extra dependencies?<ChevronDown size={14} /></summary><p>No, the examples use familiar React and CSS patterns.</p></details></div>;
       case "hero":
         return <div className="demo-hero"><span className="demo-eyebrow"><span className="demo-live-dot" /> A BETTER WAY TO WORK</span><h2>Make good work<br /><em>feel effortless.</em></h2><p>A thoughtful workspace for people building what’s next.</p>{button("Find your flow")}</div>;
       case "pricing":
@@ -97,6 +107,10 @@ export default function ComponentDemo({
         return <footer className="demo-footer"><div><a className="demo-brand">prism<span>®</span></a><p>Good work deserves a good home.</p></div><nav><a>About</a><a>Privacy</a><a>Contact</a></nav><span className="demo-eyebrow">© 2025 PRISM STUDIO</span></footer>;
       case "logos":
         return <div className="demo-logo-cloud"><span>NORTHSTAR</span><span className="serif-logo">Common</span><span>APERTURE</span><span className="serif-logo">Fieldwork</span><span>MONO</span></div>;
+      case "faq":
+        return <div className="demo-faq"><span className="demo-eyebrow">GOOD TO KNOW</span><h3>A few things you might be wondering.</h3><details open><summary>How do I get started?<ChevronDown size={13} /></summary><p>Choose a component, preview it, and adapt the code.</p></details><details><summary>Can I use these in my project?<ChevronDown size={13} /></summary><p>Yes. Copy the code and tailor it to your needs.</p></details></div>;
+      case "newsletter":
+        return <form className="demo-newsletter" onSubmit={(event) => { event.preventDefault(); setSubmitted(true); }}><span className="demo-eyebrow">A NOTE NOW AND THEN</span><strong>{submitted ? "You're on the list." : "Good ideas, delivered gently."}</strong><p>Occasional updates, always worth opening.</p><div><input type="email" placeholder="Email address" aria-label="Email address" required /><button type="submit">{submitted ? <Check size={14} /> : <ArrowRight size={14} />}</button></div></form>;
       case "stats":
         return <div className="demo-stats">{[["TOTAL REVENUE", "$48,294", "↗ 12.8%"], ["ACTIVE PROJECTS", "24", "↗ 4 this month"], ["TEAM MEMBERS", "08", "↗ 2 new"]].map(([label, value, change]) => <article className="demo-stat" key={label}><span className="demo-eyebrow">{label}</span><strong>{value}</strong><small><span>{change.split(" ")[0]}</span> {change.split(" ").slice(1).join(" ")}</small></article>)}</div>;
       case "chart":
@@ -109,6 +123,10 @@ export default function ComponentDemo({
         return <div className="demo-progress-list"><div><span><strong>Product launch</strong><small>68%</small></span><i><b style={{ width: "68%" }} /></i></div><div><span><strong>Brand system</strong><small>92%</small></span><i><b style={{ width: "92%" }} /></i></div><div><span><strong>Research</strong><small>43%</small></span><i><b style={{ width: "43%" }} /></i></div></div>;
       case "timeline":
         return <ol className="demo-timeline"><li className="complete"><span /><div><strong>Brief approved</strong><small>Monday, 10:24 AM</small></div></li><li className="complete"><span /><div><strong>Concepts shared</strong><small>Wednesday, 3:10 PM</small></div></li><li><span /><div><strong>Final review</strong><small>Coming up next</small></div></li></ol>;
+      case "kanban":
+        return <div className="demo-kanban">{[["TO DO", "Outline project brief", "Review references"], ["IN PROGRESS", "Build first concept"], ["DONE", "Kickoff meeting"]].map(([column, ...tasks]) => <section key={column}><span>{column}<small>{tasks.length}</small></span>{tasks.map((task, index) => <article key={task}><i className={`kanban-dot dot-${index}`} />{task}<small>{index ? "Today" : "Avery M."}</small></article>)}</section>)}</div>;
+      case "notifications":
+        return <div className="demo-notifications"><div><strong>Notifications</strong><button onClick={() => setNotice(!notice)}>{notice ? "Mark all read" : "All caught up"}</button></div><article className={notice ? "unread" : ""}>{tinyAvatar("AK", "avatar-orange")}<span><strong>Avery mentioned you</strong><small>In Website refresh · 8 min ago</small></span></article><article>{tinyAvatar("SL", "avatar-blue")}<span><strong>A review is ready</strong><small>Brand exploration · 2 hours ago</small></span></article><article>{tinyAvatar("JM", "avatar-lilac")}<span><strong>Milestone completed</strong><small>Design handoff · Yesterday</small></span></article></div>;
       case "hover":
         return <article className="demo-hover-card"><span className="demo-eyebrow">A LITTLE INSPIRATION</span><h3>Make room for<br />the unexpected.</h3><span className="demo-text-link">Explore the collection <ArrowUpRight size={14} /></span></article>;
       case "loading":
@@ -119,6 +137,8 @@ export default function ComponentDemo({
         return <div className="demo-ambient"><span className="demo-ambient-orb" /><span className="demo-eyebrow">A MOMENT OF CALM</span><strong>Take a breath.<br />Then make something.</strong><span className="demo-ambient-caption">A little space to think clearly.</span></div>;
       case "skeleton":
         return <div className="demo-skeleton"><span className="skeleton-avatar" /><div><i /><i /><i /></div></div>;
+      case "marquee":
+        return <div className="demo-marquee"><div><span>MAKE SOMETHING GOOD</span><i>✳</i><span>KEEP IT THOUGHTFUL</span><i>✳</i><span>MAKE SOMETHING GOOD</span><i>✳</i></div></div>;
       default:
         return <div className="demo-card"><p>Live component preview</p>{button()}</div>;
     }
