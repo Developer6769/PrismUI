@@ -417,6 +417,11 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   .demo-auto-step-1 .demo-card, .demo-auto-step-1 .demo-hover-card, .demo-auto-step-1 .demo-gradient, .demo-auto-step-2 .demo-gradient, .demo-auto-step-1 .demo-ambient-orb, .demo-auto-step-1 .demo-divider i, .demo-auto-step-2 .demo-divider i { transform: none !important; filter: none !important; }
 }
 
+.route-loading { min-height: 65vh; display: grid; place-items: center; color: var(--muted); font-size: 11px; }
+.component-demo-loading { width: min(72%, 250px); height: 45%; border: 1px solid var(--line); border-radius: 8px; background: linear-gradient(110deg, var(--surface-2) 28%, var(--surface-3) 42%, var(--surface-2) 56%); background-size: 220% 100%; animation: component-demo-shimmer 1.4s ease-in-out infinite; }
+@keyframes component-demo-shimmer { to { background-position: -220% 0; } }
+@media (prefers-reduced-motion: reduce) { .component-demo-loading { animation: none; } }
+
 .library-page, .templates-page, .detail-page, .docs-page { min-height: 620px; padding-bottom: 72px; }
 .breadcrumbs { display: flex; gap: 9px; align-items: center; color: #79757f; font-size: 9px; }.breadcrumbs a:hover { color: var(--text); }.breadcrumbs strong { color: #c6c2cb; font-weight: 450; }.breadcrumbs > span { color: #4a474e; }
 .page-breadcrumb { padding-top: 24px; }
