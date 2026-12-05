@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { motion, useInView, useReducedMotion } from "framer-motion";
 import {
   ArrowRight, ArrowUpRight, Bell, Check, ChevronDown, ChevronRight, CircleHelp,
-  Folder, LayoutDashboard, MoreHorizontal, Search, Settings, ShieldCheck, Sparkles, UsersRound,
+  Folder, LayoutDashboard, Menu, MoreHorizontal, Search, Settings, ShieldCheck, Sparkles, UsersRound, X,
 } from "lucide-react";
 
 interface ComponentDemoProps {
@@ -13,6 +13,9 @@ interface ComponentDemoProps {
   compact?: boolean;
   variation?: string;
 }
+
+const chartLinePath = "M0 122 C32 112 50 78 82 88 S130 124 168 96 S215 36 252 58 S310 111 345 74 S405 35 480 22";
+const chartAreaPath = `${chartLinePath} L480 150 L0 150Z`;
 
 export default function ComponentDemo({
   kind, accent = "#a78bfa", radius = 12, light = false, compact = false, variation = "Default",
@@ -289,7 +292,15 @@ export default function ComponentDemo({
       case "contact-form":
         return <form className="demo-contact-form" onSubmit={(event) => { event.preventDefault(); setSubmitted(true); }}><span className="demo-eyebrow">WE’RE HERE TO HELP</span><strong>{submitted ? "Thanks for reaching out." : "Send us a note."}</strong><label>Your email<input type="email" value={inputValue} onChange={(event) => setInputValue(event.target.value)} required placeholder="you@company.com" /></label><label>Message<textarea value={notes} onChange={(event) => setNotes(event.target.value)} rows={3} required placeholder="How can we help?" /></label><button className="demo-button" type="submit">{submitted ? "Message sent" : "Send message"} <ArrowRight size={14} /></button></form>;
       case "navbar":
-        return <nav className="demo-navbar"><a className="demo-brand">Prism<span>®</span></a><div>{["Work", "About", "Journal"].map((item, index) => <button key={item} className={active === index ? "selected" : ""} onClick={() => setActive(index)}>{item}</button>)}</div><button className="demo-button small" onClick={() => setSubmitted(!submitted)}>{submitted ? "Talk soon" : "Let’s talk"} <ArrowUpRight size={13} /></button></nav>;
+        return <nav className="demo-navbar" aria-label="Primary navigation">
+          <a href="/" className="demo-brand" onClick={(event) => event.preventDefault()}>Prism<span>®</span></a>
+          <div className={`demo-navbar-links ${menuOpen ? "open" : ""}`} id="demo-navbar-links">
+            {["Work", "About", "Journal"].map((item, index) => <a key={item} href={`/${item.toLowerCase()}`} className={active === index ? "selected" : ""} aria-current={active === index ? "page" : undefined} onClick={(event) => { event.preventDefault(); setActive(index); setMenuOpen(false); }}>{item}</a>)}
+            <button type="button" className="demo-button small demo-navbar-mobile-cta" onClick={() => setSubmitted(!submitted)}>{submitted ? "Talk soon" : "Let’s talk"} <ArrowUpRight size={13} /></button>
+          </div>
+          <button type="button" className="demo-navbar-toggle" aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"} aria-expanded={menuOpen} aria-controls="demo-navbar-links" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X size={15} /> : <Menu size={15} />}</button>
+          <button type="button" className="demo-button small demo-navbar-cta" onClick={() => setSubmitted(!submitted)}>{submitted ? "Talk soon" : "Let’s talk"} <ArrowUpRight size={13} /></button>
+        </nav>;
       case "sidebar":
         return <div className="demo-sidebar"><a className="demo-brand"><span className="demo-brand-icon">P</span> Prism</a>{[["Overview", LayoutDashboard], ["Projects", Folder], ["Notifications", Bell], ["Settings", Settings]].map(([label, Icon], index) => <button key={String(label)} className={`demo-side-link ${active === index ? "selected" : ""}`} onClick={() => setActive(index)}><Icon size={15} />{String(label)}{label === "Projects" && <span>8</span>}</button>)}</div>;
       case "breadcrumb":
@@ -340,7 +351,10 @@ export default function ComponentDemo({
       case "stats":
         return <div className="demo-stats">{statData.map(({ label, values, change }, index) => <article className={`demo-stat ${autoStep === index ? "demo-highlight" : ""}`} key={label}><span className="demo-eyebrow">{label}</span><strong key={autoStep}>{values[autoStep]}</strong><small><span>{change.split(" ")[0]}</span> {change.split(" ").slice(1).join(" ")}</small></article>)}</div>;
       case "chart":
-        return <article className="demo-chart"><div className="demo-card-top"><span><span className="demo-eyebrow">REVENUE OVER TIME</span><strong key={autoStep}>{["$23,410", "$24,680", "$26,120"][autoStep]}</strong></span><span key={autoStep} className="demo-badge">↗ {["5.4%", "8.2%", "11.6%"][autoStep]}</span></div><svg viewBox="0 0 480 150" preserveAspectRatio="none" role="img" aria-label="Revenue trending upward"><defs><linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor={accent} stopOpacity=".24" /><stop offset="1" stopColor={accent} stopOpacity="0" /></linearGradient></defs><path d="M0 125 C40 116 40 95 82 106 S130 89 169 87 S212 103 252 63 S312 82 345 55 S405 76 480 20 L480 150 L0 150Z" fill="url(#chartFill)" /><path className="demo-chart-line" d="M0 125 C40 116 40 95 82 106 S130 89 169 87 S212 103 252 63 S312 82 345 55 S405 76 480 20" fill="none" stroke={accent} strokeWidth="2.5" /></svg><div className="demo-chart-labels"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span></div></article>;
+        return <article className="demo-chart"><div className="demo-card-top"><span><span className="demo-eyebrow">REVENUE OVER TIME</span><strong key={autoStep}>{["$23,410", "$24,680", "$26,120"][autoStep]}</strong></span><span key={autoStep} className="demo-badge">↗ {["5.4%", "8.2%", "11.6%"][autoStep]}</span></div><svg viewBox="0 0 480 150" preserveAspectRatio="none" role="img" aria-label="Revenue fluctuating over time">
+          <defs><linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor={accent} stopOpacity=".24" /><stop offset="1" stopColor={accent} stopOpacity="0" /></linearGradient></defs>
+          <g className="demo-chart-motion"><path d={chartAreaPath} fill="url(#chartFill)" /><path className="demo-chart-line" d={chartLinePath} fill="none" stroke={accent} strokeWidth="2.5" /></g>
+        </svg><div className="demo-chart-labels"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span></div></article>;
       case "activity":
         return <ol className="demo-activity"><li className={autoStep === 1 ? "demo-highlight" : ""}>{tinyAvatar("AK", "avatar-orange")}<span><strong>Avery added a comment</strong><small>Homepage refresh · 8 min ago</small></span><span className="demo-activity-dot" /></li><li className={autoStep === 2 ? "demo-highlight" : ""}>{tinyAvatar("SL", "avatar-blue")}<span><strong>New project created</strong><small>Brand exploration · 2 hours ago</small></span><span className="demo-activity-dot purple" /></li><li className={autoStep === 0 ? "demo-highlight" : ""}>{tinyAvatar("JM", "avatar-lilac")}<span><strong>Milestone completed</strong><small>Design handoff · Yesterday</small></span><span className="demo-activity-dot green" /></li></ol>;
       case "table":
