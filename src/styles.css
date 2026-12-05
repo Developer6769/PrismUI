@@ -44,7 +44,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .brand-mark i:nth-child(2), .brand-mark i:nth-child(3) { opacity: .63; }
 .brand-reg { font-size: 9px; vertical-align: top; padding-left: 1px; color: var(--muted); }
 .main-nav { display: flex; gap: 33px; align-items: center; margin-left: 45px; }
-.main-nav a { display: inline-flex; gap: 4px; align-items: center; color: #9c9aa2; font-size: 12px; transition: color .18s ease; }
+.main-nav a { display: inline-flex; gap: 4px; align-items: center; color: color-mix(in srgb, var(--text) 55%, var(--muted)); font-size: 12px; transition: color .18s ease; }
 .main-nav a:hover, .main-nav a.active { color: var(--text); }
 .main-nav a.active { position: relative; }
 .main-nav a.active::after { position: absolute; content: ""; height: 1px; width: 100%; background: var(--purple); bottom: -25px; left: 0; }
