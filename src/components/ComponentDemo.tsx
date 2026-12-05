@@ -21,6 +21,7 @@ export default function ComponentDemo({
   const [notice, setNotice] = useState(true);
   const [submitted, setSubmitted] = useState(false);
   const [workspace, setWorkspace] = useState("Northstar Studio");
+  const [commandQuery, setCommandQuery] = useState("");
   const style = { "--demo-accent": accent, "--demo-radius": `${radius}px` } as CSSProperties;
 
   function button(label = "Get started", icon = true) {
@@ -69,6 +70,10 @@ export default function ComponentDemo({
         return <label className="demo-date"><span>Due date</span><input type="date" defaultValue="2026-12-18" /></label>;
       case "validation":
         return <label className="demo-validation"><span>Email address</span><input type="email" value="alex@" readOnly aria-invalid="true" /><small>Please enter a complete email address.</small></label>;
+      case "rating":
+        return <div className="demo-rating"><span className="demo-eyebrow">HOW WAS YOUR EXPERIENCE?</span><div role="group" aria-label="Rate your experience">{[1, 2, 3, 4, 5].map((rating) => <button key={rating} className={rating <= active ? "selected" : ""} onClick={() => setActive(rating)} aria-label={`${rating} star${rating === 1 ? "" : "s"}`}>★</button>)}</div><small>{active ? `Thanks for your ${active}-star rating.` : "Choose a rating"}</small></div>;
+      case "contact-form":
+        return <form className="demo-contact-form" onSubmit={(event) => { event.preventDefault(); setSubmitted(true); }}><span className="demo-eyebrow">WE’RE HERE TO HELP</span><strong>{submitted ? "Thanks for reaching out." : "Send us a note."}</strong><label>Your email<input type="email" required placeholder="you@company.com" /></label><label>Message<textarea rows={3} required placeholder="How can we help?" /></label><button className="demo-button" type="submit">{submitted ? "Message sent" : "Send message"} <ArrowRight size={14} /></button></form>;
       case "navbar":
         return <nav className="demo-navbar"><a className="demo-brand">Prism<span>®</span></a><div><a>Work</a><a>About</a><a>Journal</a></div><button className="demo-button small">Let’s talk <ArrowUpRight size={13} /></button></nav>;
       case "sidebar":
@@ -96,6 +101,8 @@ export default function ComponentDemo({
         return <div className="demo-alert"><span className="demo-alert-icon"><Bell size={14} /></span><span><strong>Maintenance window</strong><small>We’ll be making improvements Sunday at 02:00.</small></span><button onClick={() => setNotice(!notice)} aria-label="Dismiss alert">×</button></div>;
       case "accordion":
         return <div className="demo-accordion"><details open><summary>Can I customize the components?<ChevronDown size={14} /></summary><p>Absolutely. Every component is a starting point for your own design system.</p></details><details><summary>Do I need extra dependencies?<ChevronDown size={14} /></summary><p>No, the examples use familiar React and CSS patterns.</p></details></div>;
+      case "command-menu":
+        return <div className="demo-command-menu"><div><Search size={15} /><input aria-label="Search commands" placeholder="Search commands..." onChange={(event) => setCommandQuery(event.target.value)} /><kbd>ESC</kbd></div><span className="demo-eyebrow">SUGGESTED</span>{["Create a project", "Invite a teammate", "Open settings"].filter((item) => !commandQuery || item.toLowerCase().includes(commandQuery.toLowerCase())).map((item, index) => <button key={item} className={index === active ? "selected" : ""} onClick={() => { setActive(index); setSubmitted(true); }}>{index === 0 ? <Folder size={14} /> : index === 1 ? <UsersRound size={14} /> : <Settings size={14} />}{item}<span>↵</span></button>)}{submitted && <small>Command selected</small>}</div>;
       case "hero":
         return <div className="demo-hero"><span className="demo-eyebrow"><span className="demo-live-dot" /> A BETTER WAY TO WORK</span><h2>Make good work<br /><em>feel effortless.</em></h2><p>A thoughtful workspace for people building what’s next.</p>{button("Find your flow")}</div>;
       case "pricing":
@@ -132,6 +139,8 @@ export default function ComponentDemo({
         return <div className="demo-kanban">{[["TO DO", "Outline project brief", "Review references"], ["IN PROGRESS", "Build first concept"], ["DONE", "Kickoff meeting"]].map(([column, ...tasks]) => <section key={column}><span>{column}<small>{tasks.length}</small></span>{tasks.map((task, index) => <article key={task}><i className={`kanban-dot dot-${index}`} />{task}<small>{index ? "Today" : "Avery M."}</small></article>)}</section>)}</div>;
       case "notifications":
         return <div className="demo-notifications"><div><strong>Notifications</strong><button onClick={() => setNotice(!notice)}>{notice ? "Mark all read" : "All caught up"}</button></div><article className={notice ? "unread" : ""}>{tinyAvatar("AK", "avatar-orange")}<span><strong>Avery mentioned you</strong><small>In Website refresh · 8 min ago</small></span></article><article>{tinyAvatar("SL", "avatar-blue")}<span><strong>A review is ready</strong><small>Brand exploration · 2 hours ago</small></span></article><article>{tinyAvatar("JM", "avatar-lilac")}<span><strong>Milestone completed</strong><small>Design handoff · Yesterday</small></span></article></div>;
+      case "empty-state":
+        return <div className="demo-empty-state"><span><Folder size={19} /></span><strong>{submitted ? "Your first project is ready." : "Nothing here just yet."}</strong><p>Start a project to bring your next good idea to life.</p><button className="demo-button" onClick={() => setSubmitted(true)}>{submitted ? "Project created" : "Create a project"} <ArrowRight size={14} /></button></div>;
       case "hover":
         return <article className="demo-hover-card"><span className="demo-eyebrow">A LITTLE INSPIRATION</span><h3>Make room for<br />the unexpected.</h3><span className="demo-text-link">Explore the collection <ArrowUpRight size={14} /></span></article>;
       case "loading":

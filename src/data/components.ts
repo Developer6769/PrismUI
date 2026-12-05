@@ -19,12 +19,12 @@ export interface LibraryComponent {
 }
 
 export const categories: { name: ComponentCategory; count: number }[] = [
-  { name: "Basic", count: 7 },
-  { name: "Forms", count: 11 },
+  { name: "Basic", count: 8 },
+  { name: "Forms", count: 12 },
   { name: "Navigation", count: 7 },
-  { name: "Overlays", count: 7 },
+  { name: "Overlays", count: 8 },
   { name: "Sections", count: 8 },
-  { name: "Dashboard", count: 8 },
+  { name: "Dashboard", count: 9 },
   { name: "Animations", count: 7 },
 ];
 
@@ -36,6 +36,7 @@ export const components: LibraryComponent[] = [
   { slug: "inputs", name: "Inputs", category: "Basic", kind: "input", description: "Accessible text fields with labels, hints, and validation states.", tags: ["field", "text", "form"], added: true },
   { slug: "dividers", name: "Dividers", category: "Basic", kind: "divider", description: "Quiet separators that give related content a clear boundary.", tags: ["separator", "layout", "line"], added: true },
   { slug: "selects", name: "Selects", category: "Basic", kind: "select", description: "A compact choice control for short, familiar option lists.", tags: ["dropdown", "choice", "form"], added: true },
+  { slug: "ratings", name: "Ratings", category: "Basic", kind: "rating", description: "A simple rating control for collecting quick, human feedback.", tags: ["stars", "feedback", "review"], added: true },
   { slug: "login-forms", name: "Login forms", category: "Forms", kind: "login", description: "A welcoming sign-in experience with all the essentials.", tags: ["authentication", "email", "password"] },
   { slug: "signup-forms", name: "Signup forms", category: "Forms", kind: "signup", description: "A low-friction first step for your next new user.", tags: ["register", "create account", "authentication"], added: true },
   { slug: "search-bars", name: "Search bars", category: "Forms", kind: "search", description: "Find what you need with a clear, keyboard-friendly search.", tags: ["query", "filter", "input"] },
@@ -47,6 +48,7 @@ export const components: LibraryComponent[] = [
   { slug: "textareas", name: "Textareas", category: "Forms", kind: "textarea", description: "Comfortable multiline fields for notes and longer responses.", tags: ["message", "multiline", "form"], added: true },
   { slug: "date-pickers", name: "Date pickers", category: "Forms", kind: "date", description: "A clear date field that feels familiar and easy to scan.", tags: ["date", "calendar", "input"], added: true },
   { slug: "validation-states", name: "Validation states", category: "Forms", kind: "validation", description: "Helpful inline feedback that makes correcting a field straightforward.", tags: ["error", "feedback", "form"], added: true },
+  { slug: "contact-forms", name: "Contact forms", category: "Forms", kind: "contact-form", description: "A friendly, focused way to help people get in touch.", tags: ["message", "email", "support"], added: true },
   { slug: "navbar", name: "Navbar", category: "Navigation", kind: "navbar", description: "A lightweight responsive navigation bar for product interfaces.", tags: ["header", "links", "navigation"], featured: true },
   { slug: "sidebar", name: "Sidebar", category: "Navigation", kind: "sidebar", description: "A compact, scannable way to move around a larger product.", tags: ["menu", "dashboard", "navigation"] },
   { slug: "breadcrumbs", name: "Breadcrumbs", category: "Navigation", kind: "breadcrumb", description: "Show people exactly where they are in a nested journey.", tags: ["path", "hierarchy", "navigation"] },
@@ -61,6 +63,7 @@ export const components: LibraryComponent[] = [
   { slug: "toast-notifications", name: "Toast notifications", category: "Overlays", kind: "toast", description: "Brief, reassuring feedback for actions across your product.", tags: ["alert", "feedback", "notification"] },
   { slug: "alert-banners", name: "Alert banners", category: "Overlays", kind: "alert", description: "High-visibility feedback that stays close to the action.", tags: ["status", "banner", "feedback"], added: true },
   { slug: "accordions", name: "Accordions", category: "Overlays", kind: "accordion", description: "Expandable content that keeps longer pages easy to scan.", tags: ["disclosure", "content", "details"], added: true },
+  { slug: "command-menus", name: "Command menus", category: "Overlays", kind: "command-menu", description: "A keyboard-ready starting point for fast actions and navigation.", tags: ["search", "actions", "keyboard"], added: true },
   { slug: "hero-sections", name: "Hero sections", category: "Sections", kind: "hero", description: "A confident opening for products with something to say.", tags: ["landing page", "marketing", "headline"], featured: true },
   { slug: "pricing-tables", name: "Pricing tables", category: "Sections", kind: "pricing", description: "Make the right plan easy to understand and even easier to choose.", tags: ["plans", "saas", "billing"] },
   { slug: "testimonials", name: "Testimonials", category: "Sections", kind: "testimonial", description: "Put thoughtful customer stories front and center.", tags: ["quote", "social proof", "reviews"] },
@@ -77,6 +80,7 @@ export const components: LibraryComponent[] = [
   { slug: "timelines", name: "Timelines", category: "Dashboard", kind: "timeline", description: "Present milestones and project history in readable sequence.", tags: ["history", "milestone", "timeline"], added: true },
   { slug: "kanban-boards", name: "Kanban boards", category: "Dashboard", kind: "kanban", description: "Keep work moving with a clear, flexible board of tasks.", tags: ["tasks", "workflow", "projects"], added: true },
   { slug: "notification-panels", name: "Notification panels", category: "Dashboard", kind: "notifications", description: "Bring recent updates together in one quiet, useful panel.", tags: ["inbox", "updates", "dashboard"], added: true },
+  { slug: "empty-states", name: "Empty states", category: "Dashboard", kind: "empty-state", description: "Turn a blank space into a clear, encouraging next step.", tags: ["onboarding", "zero data", "guidance"], added: true },
   { slug: "animated-buttons", name: "Animated buttons", category: "Animations", kind: "animated-button", description: "Subtle motion that makes a familiar interaction feel delightful.", tags: ["motion", "hover", "button"] },
   { slug: "hover-effects", name: "Hover effects", category: "Animations", kind: "hover", description: "A little depth and response when a card catches the cursor.", tags: ["motion", "card", "interaction"] },
   { slug: "loading-animations", name: "Loading animations", category: "Animations", kind: "loading", description: "A calm, lightweight indicator while something is on its way.", tags: ["spinner", "progress", "motion"] },
@@ -95,4 +99,8 @@ export const templates = [
   { slug: "fieldstore-commerce", category: "E-commerce", title: "Fieldstore", description: "A refined storefront for products that deserve room to tell their story.", tags: ["Shop", "Retail"], kind: "commerce" },
   { slug: "the-sunday-edit", category: "Editorial", title: "The Sunday Edit", description: "An inviting journal for essays, field notes, and considered recommendations.", tags: ["Blog", "Magazine"], kind: "editorial" },
   { slug: "early-access", category: "Waitlist", title: "Early access", description: "A warm launch page that turns anticipation into an engaged early audience.", tags: ["Launch", "Signup"], kind: "waitlist" },
+  { slug: "fieldnotes-summit", category: "Event", title: "Fieldnotes Summit", description: "A lively, editorial home for a gathering of curious people and good ideas.", tags: ["Conference", "Schedule"], kind: "event" },
+  { slug: "olive-and-oak", category: "Restaurant", title: "Olive & Oak", description: "A welcoming restaurant site for seasonal menus and memorable evenings.", tags: ["Dining", "Reservations"], kind: "restaurant" },
+  { slug: "learn-at-your-pace", category: "Online course", title: "Learn at your pace", description: "A clear course landing page that turns a big skill into a practical next step.", tags: ["Education", "Learning"], kind: "course" },
+  { slug: "orbit-product", category: "Product launch", title: "Orbit", description: "A focused product introduction with a crisp story and clear feature highlights.", tags: ["Product", "Launch"], kind: "product" },
 ];

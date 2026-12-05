@@ -2,7 +2,7 @@ import { useState, type FormEvent } from "react";
 import { motion } from "framer-motion";
 import { ArrowDownRight, ArrowRight, ArrowUpRight, Layers3, Search, Sparkles, WandSparkles } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
-import { categories, components, type ComponentCategory } from "../data/components";
+import { categories, components, templates, type ComponentCategory } from "../data/components";
 import ComponentCard from "../components/ComponentCard";
 
 export default function HomePage() {
@@ -61,7 +61,7 @@ export default function HomePage() {
         <div className="component-grid">{recent.map((component) => <ComponentCard component={component} key={component.slug} />)}</div>
       </section>
 
-      <section className="home-promo page-width"><div className="promo-orb" /><div className="promo-copy"><span className="eyebrow"><Sparkles size={12} /> LESS STARTING FROM ZERO</span><h2>Your next great idea<br />deserves a head start.</h2><p>Browse complete starting points, remix the good bits,<br />and get to the fun part sooner.</p><Link to="/templates" className="button-primary">Find your starting point <ArrowRight size={15} /></Link></div><div className="promo-preview"><div className="promo-preview-chrome"><span>northstar.studio</span><span><i /><i /><i /></span></div><div className="promo-preview-content"><span className="demo-eyebrow">NOT ANOTHER WORKSPACE</span><span className="promo-preview-title">Work, with<br /><em>a little more</em> room.</span><span className="promo-preview-link">Discover the difference <ArrowUpRight size={12} /></span><div className="promo-color-swatches"><i /><i /><i /><i /><span>+ design system</span></div></div></div><span className="promo-index">01 — 08<br /><small>STARTER TEMPLATES</small></span></section>
+      <section className="home-promo page-width"><div className="promo-orb" /><div className="promo-copy"><span className="eyebrow"><Sparkles size={12} /> LESS STARTING FROM ZERO</span><h2>Your next great idea<br />deserves a head start.</h2><p>Browse complete starting points, remix the good bits,<br />and get to the fun part sooner.</p><Link to="/templates" className="button-primary">Find your starting point <ArrowRight size={15} /></Link></div><div className="promo-preview"><div className="promo-preview-chrome"><span>northstar.studio</span><span><i /><i /><i /></span></div><div className="promo-preview-content"><span className="demo-eyebrow">NOT ANOTHER WORKSPACE</span><span className="promo-preview-title">Work, with<br /><em>a little more</em> room.</span><span className="promo-preview-link">Discover the difference <ArrowUpRight size={12} /></span><div className="promo-color-swatches"><i /><i /><i /><i /><span>+ design system</span></div></div></div><span className="promo-index">01 — {String(templates.length).padStart(2, "0")}<br /><small>STARTER TEMPLATES</small></span></section>
 
       <section className="home-endnote page-width"><span>GOOD WORK STARTS SOMEWHERE.</span><span>WE THINK HERE IS A PRETTY GOOD PLACE. <ArrowUpRight size={13} /></span></section>
     </main>
