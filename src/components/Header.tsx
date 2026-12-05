@@ -39,7 +39,7 @@ export default function Header({ light, onToggleTheme }: HeaderProps) {
   return (
     <header className="site-header">
       <div className="header-inner">
-        <Link to="/" className="brand" aria-label="Prism UI home"><span className="brand-mark"><i /><i /><i /><i /></span><span>prism<span className="brand-reg">®</span></span></Link>
+        <Link to="/" className="brand" aria-label="Prism UI home"><span className="brand-mark"><i /><i /><i /><i /></span><span>Prism<span className="brand-reg">®</span></span></Link>
         <nav className={`main-nav ${mobileOpen ? "mobile-open" : ""}`} aria-label="Main navigation">
           <NavLink to="/components" onClick={() => setMobileOpen(false)}>Components</NavLink>
           <NavLink to="/templates" onClick={() => setMobileOpen(false)}>Templates</NavLink>

@@ -69,9 +69,9 @@ export default function ComponentDemo({
       case "validation":
         return <label className="demo-validation"><span>Email address</span><input type="email" value="alex@" readOnly aria-invalid="true" /><small>Please enter a complete email address.</small></label>;
       case "navbar":
-        return <nav className="demo-navbar"><a className="demo-brand">prism<span>®</span></a><div><a>Work</a><a>About</a><a>Journal</a></div><button className="demo-button small">Let’s talk <ArrowUpRight size={13} /></button></nav>;
+        return <nav className="demo-navbar"><a className="demo-brand">Prism<span>®</span></a><div><a>Work</a><a>About</a><a>Journal</a></div><button className="demo-button small">Let’s talk <ArrowUpRight size={13} /></button></nav>;
       case "sidebar":
-        return <div className="demo-sidebar"><a className="demo-brand"><span className="demo-brand-icon">p</span> prism</a>{[["Overview", LayoutDashboard], ["Projects", Folder], ["Notifications", Bell], ["Settings", Settings]].map(([label, Icon], index) => <button key={String(label)} className={`demo-side-link ${active === index ? "selected" : ""}`} onClick={() => setActive(index)}><Icon size={15} />{String(label)}{label === "Projects" && <span>8</span>}</button>)}</div>;
+        return <div className="demo-sidebar"><a className="demo-brand"><span className="demo-brand-icon">P</span> Prism</a>{[["Overview", LayoutDashboard], ["Projects", Folder], ["Notifications", Bell], ["Settings", Settings]].map(([label, Icon], index) => <button key={String(label)} className={`demo-side-link ${active === index ? "selected" : ""}`} onClick={() => setActive(index)}><Icon size={15} />{String(label)}{label === "Projects" && <span>8</span>}</button>)}</div>;
       case "breadcrumb":
         return <nav className="demo-breadcrumb"><a>Workspace</a><ChevronRight size={14} /><a>Projects</a><ChevronRight size={14} /><strong>Website refresh</strong></nav>;
       case "tabs":
@@ -104,7 +104,7 @@ export default function ComponentDemo({
       case "features":
         return <div className="demo-feature-grid">{[["01", "Less busywork", "Give important work more room to breathe."], ["02", "Better together", "Bring people into the same conversation."], ["03", "Made to last", "A reliable foundation that grows with you."]].map(([number, title, copy]) => <article key={number}><span>{number}</span><h3>{title}</h3><p>{copy}</p></article>)}</div>;
       case "footer":
-        return <footer className="demo-footer"><div><a className="demo-brand">prism<span>®</span></a><p>Good work deserves a good home.</p></div><nav><a>About</a><a>Privacy</a><a>Contact</a></nav><span className="demo-eyebrow">© 2025 PRISM STUDIO</span></footer>;
+        return <footer className="demo-footer"><div><a className="demo-brand">Prism<span>®</span></a><p>Good work deserves a good home.</p></div><nav><a>About</a><a>Privacy</a><a>Contact</a></nav><span className="demo-eyebrow">© 2025 PRISM STUDIO</span></footer>;
       case "logos":
         return <div className="demo-logo-cloud"><span>NORTHSTAR</span><span className="serif-logo">Common</span><span>APERTURE</span><span className="serif-logo">Fieldwork</span><span>MONO</span></div>;
       case "faq":
