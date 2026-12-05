@@ -1,7 +1,7 @@
 import { useState, type CSSProperties } from "react";
 import {
   ArrowRight, ArrowUpRight, Bell, Check, ChevronDown, ChevronRight, CircleHelp,
-  Folder, LayoutDashboard, MoreHorizontal, Search, Settings, Sparkles,
+  Folder, LayoutDashboard, MoreHorizontal, Search, Settings, ShieldCheck, Sparkles, UsersRound,
 } from "lucide-react";
 
 interface ComponentDemoProps {
@@ -103,7 +103,11 @@ export default function ComponentDemo({
       case "testimonial":
         return <figure className="demo-quote"><span className="demo-quote-mark">“</span><blockquote>The first tool that feels like it was made for how our team actually thinks.</blockquote><figcaption>{tinyAvatar("JM", "avatar-lilac")}<span><strong>Jordan Miller</strong><small>Design lead, Common Ground</small></span></figcaption></figure>;
       case "features":
-        return <div className="demo-feature-grid">{[["01", "Less busywork", "Give important work more room to breathe."], ["02", "Better together", "Bring people into the same conversation."], ["03", "Made to last", "A reliable foundation that grows with you."]].map(([number, title, copy]) => <article key={number}><span>{number}</span><h3>{title}</h3><p>{copy}</p></article>)}</div>;
+        return <div className="demo-feature-grid">{[
+          { number: "01", icon: <LayoutDashboard size={15} />, title: "Less busywork", copy: "Give important work more room to breathe.", tag: "MADE FOR FOCUS" },
+          { number: "02", icon: <UsersRound size={15} />, title: "Better together", copy: "Bring people into the same conversation.", tag: "BUILT FOR TEAMS" },
+          { number: "03", icon: <ShieldCheck size={15} />, title: "Made to last", copy: "A reliable foundation that grows with you.", tag: "READY TO GROW" },
+        ].map(({ number, icon, title, copy, tag }) => <article key={number}><div className="demo-feature-head"><span className="demo-feature-icon">{icon}</span><span className="demo-feature-number">{number} / 03</span></div><h3>{title}</h3><p>{copy}</p><span className="demo-feature-tag"><i />{tag}</span></article>)}</div>;
       case "footer":
         return <footer className="demo-footer"><div><a className="demo-brand">Prism<span>®</span></a><p>Good work deserves a good home.</p></div><nav><a>About</a><a>Privacy</a><a>Contact</a></nav><span className="demo-eyebrow">© 2025 PRISM STUDIO</span></footer>;
       case "logos":
