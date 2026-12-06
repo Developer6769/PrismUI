@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { createTypewriter } from "../utils/typewriter";
 import { motion, useInView, useReducedMotion } from "framer-motion";
 import {
   ArrowRight, ArrowUpRight, Bell, Check, ChevronDown, ChevronRight, CircleHelp,
@@ -150,25 +151,7 @@ export default function ComponentDemo({
 
   useEffect(() => {
     if (!isInView || shouldReduceMotion || userInteracted) return;
-    const timeouts: number[] = [];
-    const intervals: number[] = [];
-    const typeText = (value: string, setValue: (value: string) => void, delay = 0, onComplete?: () => void) => {
-      const start = () => {
-        let length = 0;
-        const timer = window.setInterval(() => {
-          length += 1;
-          setValue(value.slice(0, length));
-          if (length >= value.length) {
-            window.clearInterval(timer);
-            onComplete?.();
-          }
-        }, 55);
-        intervals.push(timer);
-      };
-      setValue("");
-      if (delay) timeouts.push(window.setTimeout(start, delay));
-      else start();
-    };
+    const { typeText, cancel } = createTypewriter();
 
     switch (kind) {
       case "input":
@@ -236,8 +219,7 @@ export default function ComponentDemo({
     }
 
     return () => {
-      timeouts.forEach(window.clearTimeout);
-      intervals.forEach(window.clearInterval);
+      cancel();
     };
   }, [autoStep, isInView, kind, shouldReduceMotion, userInteracted]);
 
