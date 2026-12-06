@@ -26,6 +26,10 @@ function normalizeHexColor(value: string) {
 
 export default function DetailPage() {
   const { slug } = useParams();
+  return <DetailPageContent key={slug} slug={slug} />;
+}
+
+function DetailPageContent({ slug }: { slug?: string }) {
   const component = components.find((item) => item.slug === slug);
   const { copied, copy } = useCopyToClipboard();
   const [tab, setTab] = useState<"preview" | "code">("preview");
