@@ -25,7 +25,9 @@ export default function ComponentDemo({ kind, accent = "#a78bfa", radius = 12, l
   const inView = useInView(stageRef, { amount: 0.2 });
   const [step, setStep] = useState(0);
   const [touched, setTouched] = useState(false);
-  const playing = inView && !reduceMotion && !touched;
+  const [hovered, setHovered] = useState(false);
+  // Card previews (compact) stay still until the pointer is over them; the detail page plays on its own.
+  const playing = inView && !reduceMotion && !touched && (!compact || hovered);
 
   useEffect(() => {
     if (!playing) return;
@@ -43,6 +45,8 @@ export default function ComponentDemo({ kind, accent = "#a78bfa", radius = 12, l
       ref={stageRef}
       style={demoThemeVars(light, accent, radius)}
       className={cn("flex w-full items-center justify-center overflow-hidden bg-d-stage text-d-fg transition-colors duration-200", compact ? "h-full p-4" : "min-h-80 p-6 sm:p-8")}
+      onPointerEnter={() => setHovered(true)}
+      onPointerLeave={() => setHovered(false)}
       onPointerDownCapture={touch}
       onKeyDownCapture={touch}
       onFocusCapture={touch}
