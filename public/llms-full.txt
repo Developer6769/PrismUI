@@ -1,0 +1,4018 @@
+# Prism UI
+
+> A React + Tailwind CSS 4 library of 59 copy-paste components and 16 page templates. Every component has a Markdown doc with its full code, requirements, and accessibility notes.
+
+Each component is a self-contained TSX snippet styled only with Tailwind utility classes. There is no package to install: copy the code into your project.
+
+- Machine-readable catalog: `/registry.json`
+- Everything in one file: `/llms-full.txt`
+- Conventions for working in this repo: [AGENTS.md](https://github.com/Developer6769/PrismUI/blob/main/AGENTS.md)
+
+## Basic
+
+- [Buttons](https://github.com/Developer6769/PrismUI/blob/main/docs/components/buttons.md): A considered collection of button styles for every action and state.
+- [Badges](https://github.com/Developer6769/PrismUI/blob/main/docs/components/badges.md): Small status indicators with just the right amount of personality.
+- [Avatars](https://github.com/Developer6769/PrismUI/blob/main/docs/components/avatars.md): A simple way to put a face to a name, from solo to stacked.
+- [Cards](https://github.com/Developer6769/PrismUI/blob/main/docs/components/cards.md): Flexible containers for bringing related content together.
+- [Inputs](https://github.com/Developer6769/PrismUI/blob/main/docs/components/inputs.md): Accessible text fields with labels, hints, and validation states.
+- [Dividers](https://github.com/Developer6769/PrismUI/blob/main/docs/components/dividers.md): Quiet separators that give related content a clear boundary.
+- [Selects](https://github.com/Developer6769/PrismUI/blob/main/docs/components/selects.md): A compact choice control for short, familiar option lists.
+- [Ratings](https://github.com/Developer6769/PrismUI/blob/main/docs/components/ratings.md): A simple rating control for collecting quick, human feedback.
+
+## Forms
+
+- [Login forms](https://github.com/Developer6769/PrismUI/blob/main/docs/components/login-forms.md): A welcoming sign-in experience with all the essentials.
+- [Signup forms](https://github.com/Developer6769/PrismUI/blob/main/docs/components/signup-forms.md): A low-friction first step for your next new user.
+- [Search bars](https://github.com/Developer6769/PrismUI/blob/main/docs/components/search-bars.md): Find what you need with a clear, keyboard-friendly search.
+- [Checkboxes](https://github.com/Developer6769/PrismUI/blob/main/docs/components/checkboxes.md): Straightforward selection controls for forms and settings.
+- [Toggles](https://github.com/Developer6769/PrismUI/blob/main/docs/components/toggles.md): A tactile on/off switch for preferences that take effect instantly.
+- [Radio groups](https://github.com/Developer6769/PrismUI/blob/main/docs/components/radio-groups.md): A clear set of mutually exclusive choices.
+- [Range sliders](https://github.com/Developer6769/PrismUI/blob/main/docs/components/range-sliders.md): Choose a value along a tactile, adjustable scale.
+- [File uploads](https://github.com/Developer6769/PrismUI/blob/main/docs/components/file-uploads.md): A friendly drop zone for selecting and reviewing files.
+- [Textareas](https://github.com/Developer6769/PrismUI/blob/main/docs/components/textareas.md): Comfortable multiline fields for notes and longer responses.
+- [Date pickers](https://github.com/Developer6769/PrismUI/blob/main/docs/components/date-pickers.md): A clear date field that feels familiar and easy to scan.
+- [Validation states](https://github.com/Developer6769/PrismUI/blob/main/docs/components/validation-states.md): Helpful inline feedback that makes correcting a field straightforward.
+- [Contact forms](https://github.com/Developer6769/PrismUI/blob/main/docs/components/contact-forms.md): A friendly, focused way to help people get in touch.
+
+## Navigation
+
+- [Navbar](https://github.com/Developer6769/PrismUI/blob/main/docs/components/navbar.md): A lightweight responsive navigation bar for product interfaces.
+- [Sidebar](https://github.com/Developer6769/PrismUI/blob/main/docs/components/sidebar.md): A compact, scannable way to move around a larger product.
+- [Breadcrumbs](https://github.com/Developer6769/PrismUI/blob/main/docs/components/breadcrumbs.md): Show people exactly where they are in a nested journey.
+- [Tabs](https://github.com/Developer6769/PrismUI/blob/main/docs/components/tabs.md): Switch between related views without losing your place.
+- [Pagination](https://github.com/Developer6769/PrismUI/blob/main/docs/components/pagination.md): Move through long lists with a clear sense of progress.
+- [Steppers](https://github.com/Developer6769/PrismUI/blob/main/docs/components/steppers.md): A calm guide through a multi-step process.
+- [Bottom navigation](https://github.com/Developer6769/PrismUI/blob/main/docs/components/bottom-navigation.md): A compact set of destinations for focused app layouts.
+
+## Overlays
+
+- [Modals](https://github.com/Developer6769/PrismUI/blob/main/docs/components/modals.md): A focused layer for decisions that deserve the full attention.
+- [Dialogs](https://github.com/Developer6769/PrismUI/blob/main/docs/components/dialogs.md): Ask for confirmation with a clear, deliberate prompt.
+- [Dropdowns](https://github.com/Developer6769/PrismUI/blob/main/docs/components/dropdowns.md): A tidy menu for secondary actions and contextual choices.
+- [Tooltips](https://github.com/Developer6769/PrismUI/blob/main/docs/components/tooltips.md): Helpful context, right where it is needed and nowhere else.
+- [Toast notifications](https://github.com/Developer6769/PrismUI/blob/main/docs/components/toast-notifications.md): Brief, reassuring feedback for actions across your product.
+- [Alert banners](https://github.com/Developer6769/PrismUI/blob/main/docs/components/alert-banners.md): High-visibility feedback that stays close to the action.
+- [Accordions](https://github.com/Developer6769/PrismUI/blob/main/docs/components/accordions.md): Expandable content that keeps longer pages easy to scan.
+- [Command menus](https://github.com/Developer6769/PrismUI/blob/main/docs/components/command-menus.md): A keyboard-ready starting point for fast actions and navigation.
+
+## Sections
+
+- [Hero sections](https://github.com/Developer6769/PrismUI/blob/main/docs/components/hero-sections.md): A confident opening for products with something to say.
+- [Pricing tables](https://github.com/Developer6769/PrismUI/blob/main/docs/components/pricing-tables.md): Make the right plan easy to understand and even easier to choose.
+- [Testimonials](https://github.com/Developer6769/PrismUI/blob/main/docs/components/testimonials.md): Put thoughtful customer stories front and center.
+- [Feature grids](https://github.com/Developer6769/PrismUI/blob/main/docs/components/feature-grids.md): A balanced overview of what makes a product worth trying.
+- [Footers](https://github.com/Developer6769/PrismUI/blob/main/docs/components/footers.md): A considered final touch with the links people look for.
+- [Logo clouds](https://github.com/Developer6769/PrismUI/blob/main/docs/components/logo-clouds.md): A restrained row of trusted names and familiar partners.
+- [FAQ sections](https://github.com/Developer6769/PrismUI/blob/main/docs/components/faq-sections.md): Answer common questions in a tidy, approachable layout.
+- [Newsletter signups](https://github.com/Developer6769/PrismUI/blob/main/docs/components/newsletter-signups.md): A simple invitation to stay in touch and hear what’s next.
+
+## Dashboard
+
+- [Statistics cards](https://github.com/Developer6769/PrismUI/blob/main/docs/components/statistics-cards.md): Make the numbers that matter easy to scan at a glance.
+- [Charts](https://github.com/Developer6769/PrismUI/blob/main/docs/components/charts.md): An understated area chart for trends that tell a story.
+- [Activity feeds](https://github.com/Developer6769/PrismUI/blob/main/docs/components/activity-feeds.md): A useful timeline of the small things moving your team forward.
+- [Data tables](https://github.com/Developer6769/PrismUI/blob/main/docs/components/data-tables.md): Bring rows of real-world information into clear focus.
+- [Progress bars](https://github.com/Developer6769/PrismUI/blob/main/docs/components/progress-bars.md): Show momentum with clear, unobtrusive progress indicators.
+- [Timelines](https://github.com/Developer6769/PrismUI/blob/main/docs/components/timelines.md): Present milestones and project history in readable sequence.
+- [Kanban boards](https://github.com/Developer6769/PrismUI/blob/main/docs/components/kanban-boards.md): Keep work moving with a clear, flexible board of tasks.
+- [Notification panels](https://github.com/Developer6769/PrismUI/blob/main/docs/components/notification-panels.md): Bring recent updates together in one quiet, useful panel.
+- [Empty states](https://github.com/Developer6769/PrismUI/blob/main/docs/components/empty-states.md): Turn a blank space into a clear, encouraging next step.
+
+## Animations
+
+- [Animated buttons](https://github.com/Developer6769/PrismUI/blob/main/docs/components/animated-buttons.md): Subtle motion that makes a familiar interaction feel delightful.
+- [Hover effects](https://github.com/Developer6769/PrismUI/blob/main/docs/components/hover-effects.md): A little depth and response when a card catches the cursor.
+- [Loading animations](https://github.com/Developer6769/PrismUI/blob/main/docs/components/loading-animations.md): A calm, lightweight indicator while something is on its way.
+- [Gradient effects](https://github.com/Developer6769/PrismUI/blob/main/docs/components/gradient-effects.md): A soft, shifting color accent without the visual noise.
+- [Background animations](https://github.com/Developer6769/PrismUI/blob/main/docs/components/background-animations.md): A slow-moving ambient glow for moments that need a little magic.
+- [Skeleton loaders](https://github.com/Developer6769/PrismUI/blob/main/docs/components/skeleton-loaders.md): Preserve layout while content arrives without a jarring shift.
+- [Marquee text](https://github.com/Developer6769/PrismUI/blob/main/docs/components/marquee-text.md): A gentle moving text ribbon for a touch of ambient motion.
+
+## Templates
+
+- [Studio dashboard](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/studio-dashboard.md): A calm home for your team's work, metrics, and recent activity.
+- [Northstar](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/northstar-saas.md): An editorial landing page for a product with a clear point of view.
+- [Quiet sign in](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/quiet-signin.md): A focused, welcoming entry point for your next product.
+- [Clear pricing](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/clear-pricing.md): A transparent pricing page that helps customers choose with confidence.
+- [Atelier portfolio](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/atelier-portfolio.md): A tactile creative portfolio for showing selected work and thoughtful process.
+- [Fieldstore](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/fieldstore-commerce.md): A refined storefront for products that deserve room to tell their story.
+- [The Sunday Edit](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/the-sunday-edit.md): An inviting journal for essays, field notes, and considered recommendations.
+- [Early access](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/early-access.md): A warm launch page that turns anticipation into an engaged early audience.
+- [Fieldnotes Summit](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/fieldnotes-summit.md): A lively, editorial home for a gathering of curious people and good ideas.
+- [Olive & Oak](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/olive-and-oak.md): A welcoming restaurant site for seasonal menus and memorable evenings.
+- [Learn at your pace](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/learn-at-your-pace.md): A clear course landing page that turns a big skill into a practical next step.
+- [Orbit](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/orbit-product.md): A focused product introduction with a crisp story and clear feature highlights.
+- [Small Hours](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/small-hours-app.md): A calm launch page for an app that helps make room for better daily habits.
+- [Good Ground Fund](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/good-ground-fund.md): A hopeful giving page that turns community support into local action.
+- [Stillwater Homes](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/stillwater-homes.md): A considered property showcase for finding a place to feel at home.
+- [Still Wellness](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/still-wellness.md): A welcoming studio site for mindful movement, classes, and new beginnings.
+
+---
+
+# Buttons
+
+A considered collection of button styles for every action and state.
+
+| | |
+| --- | --- |
+| Slug | `buttons` |
+| Category | Basic |
+| Kind | `button` |
+| Tags | action, interactive, cta |
+| Live preview | `/components/buttons` |
+
+## When to use
+
+A small building block. Compose it inside larger layouts instead of restyling it per screen.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Buttons() {
+  return (
+    <button className="inline-flex items-center gap-2 rounded-lg bg-violet-300 px-4 py-2.5 text-sm font-medium text-zinc-950 transition hover:bg-violet-200">
+      Get started <span aria-hidden="true">↗</span>
+    </button>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `button`
+- ARIA roles: none
+- ARIA attributes: `aria-hidden`
+- Guidance: Keep visible text or an `aria-label` on every interactive element and preserve the focus ring.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Badges](./badges.md): Small status indicators with just the right amount of personality.
+- [Avatars](./avatars.md): A simple way to put a face to a name, from solo to stacked.
+- [Cards](./cards.md): Flexible containers for bringing related content together.
+- [Inputs](./inputs.md): Accessible text fields with labels, hints, and validation states.
+
+---
+
+# Badges
+
+Small status indicators with just the right amount of personality.
+
+| | |
+| --- | --- |
+| Slug | `badges` |
+| Category | Basic |
+| Kind | `badge` |
+| Tags | label, status, pill |
+| Live preview | `/components/badges` |
+
+## When to use
+
+A small building block. Compose it inside larger layouts instead of restyling it per screen.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Badges() {
+  return (
+    <span className="inline-flex items-center gap-2 rounded-full border border-emerald-900 bg-emerald-950/60 px-3 py-1.5 text-xs text-emerald-300">
+      <span className="size-1.5 rounded-full bg-emerald-400" />
+      All systems operational
+    </span>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: none
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Keep visible text or an `aria-label` on every interactive element and preserve the focus ring.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `emerald` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Buttons](./buttons.md): A considered collection of button styles for every action and state.
+- [Avatars](./avatars.md): A simple way to put a face to a name, from solo to stacked.
+- [Cards](./cards.md): Flexible containers for bringing related content together.
+- [Inputs](./inputs.md): Accessible text fields with labels, hints, and validation states.
+
+---
+
+# Avatars
+
+A simple way to put a face to a name, from solo to stacked.
+
+| | |
+| --- | --- |
+| Slug | `avatars` |
+| Category | Basic |
+| Kind | `avatar` |
+| Tags | profile, user, image |
+| Live preview | `/components/avatars` |
+
+## When to use
+
+A small building block. Compose it inside larger layouts instead of restyling it per screen.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Avatars() {
+  return (
+    <div className="flex -space-x-2" aria-label="Project members">
+      <span className="grid size-9 place-items-center rounded-full border-2 border-zinc-950 bg-violet-200 text-xs font-medium text-zinc-800">JM</span>
+      <span className="grid size-9 place-items-center rounded-full border-2 border-zinc-950 bg-orange-200 text-xs font-medium text-zinc-800">AK</span>
+      <span className="grid size-9 place-items-center rounded-full border-2 border-zinc-950 bg-sky-200 text-xs font-medium text-zinc-800">SL</span>
+      <span className="grid size-9 place-items-center rounded-full border-2 border-zinc-950 bg-zinc-800 text-xs text-zinc-300">+3</span>
+    </div>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: none
+- ARIA roles: none
+- ARIA attributes: `aria-label`
+- Guidance: Keep visible text or an `aria-label` on every interactive element and preserve the focus ring.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` / `orange` / `sky` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Buttons](./buttons.md): A considered collection of button styles for every action and state.
+- [Badges](./badges.md): Small status indicators with just the right amount of personality.
+- [Cards](./cards.md): Flexible containers for bringing related content together.
+- [Inputs](./inputs.md): Accessible text fields with labels, hints, and validation states.
+
+---
+
+# Cards
+
+Flexible containers for bringing related content together.
+
+| | |
+| --- | --- |
+| Slug | `cards` |
+| Category | Basic |
+| Kind | `card` |
+| Tags | container, surface, content |
+| Live preview | `/components/cards` |
+
+## When to use
+
+A small building block. Compose it inside larger layouts instead of restyling it per screen.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Cards() {
+  return (
+    <article className="max-w-sm rounded-xl border border-zinc-800 bg-zinc-900 p-5">
+      <p className="text-xs uppercase tracking-widest text-zinc-500">Your workspace</p>
+      <h2 className="mt-5 text-xl font-medium tracking-tight text-white">Make room for good work.</h2>
+      <p className="mt-2 text-sm leading-6 text-zinc-400">Everything your team needs, in one thoughtful place.</p>
+      <a href="/workspace" className="mt-5 inline-flex items-center gap-2 text-sm text-violet-300">Explore workspace <span aria-hidden="true">→</span></a>
+    </article>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `a`
+- ARIA roles: none
+- ARIA attributes: `aria-hidden`
+- Guidance: Keep visible text or an `aria-label` on every interactive element and preserve the focus ring.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Buttons](./buttons.md): A considered collection of button styles for every action and state.
+- [Badges](./badges.md): Small status indicators with just the right amount of personality.
+- [Avatars](./avatars.md): A simple way to put a face to a name, from solo to stacked.
+- [Inputs](./inputs.md): Accessible text fields with labels, hints, and validation states.
+
+---
+
+# Inputs
+
+Accessible text fields with labels, hints, and validation states.
+
+| | |
+| --- | --- |
+| Slug | `inputs` |
+| Category | Basic |
+| Kind | `input` |
+| Tags | field, text, form |
+| Live preview | `/components/inputs` |
+
+## When to use
+
+A small building block. Compose it inside larger layouts instead of restyling it per screen.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Inputs() {
+  return (
+    <label className="grid max-w-sm gap-2 text-sm text-zinc-200">
+      Email address
+      <input type="email" placeholder="you@company.com" className="h-10 rounded-lg border border-zinc-700 bg-zinc-900 px-3 text-sm text-white outline-none placeholder:text-zinc-500 focus:border-violet-400" />
+      <span className="text-xs text-zinc-500">We’ll only use this to send your receipt.</span>
+    </label>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `input`
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Keep visible text or an `aria-label` on every interactive element and preserve the focus ring.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Buttons](./buttons.md): A considered collection of button styles for every action and state.
+- [Badges](./badges.md): Small status indicators with just the right amount of personality.
+- [Avatars](./avatars.md): A simple way to put a face to a name, from solo to stacked.
+- [Cards](./cards.md): Flexible containers for bringing related content together.
+
+---
+
+# Dividers
+
+Quiet separators that give related content a clear boundary.
+
+| | |
+| --- | --- |
+| Slug | `dividers` |
+| Category | Basic |
+| Kind | `divider` |
+| Tags | separator, layout, line |
+| Live preview | `/components/dividers` |
+
+## When to use
+
+A small building block. Compose it inside larger layouts instead of restyling it per screen.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Dividers() {
+  return (
+    <div className="flex items-center gap-3 text-xs uppercase tracking-widest text-zinc-500"><span>Personal details</span><span className="h-px flex-1 bg-zinc-800" /></div>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: none
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Keep visible text or an `aria-label` on every interactive element and preserve the focus ring.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Buttons](./buttons.md): A considered collection of button styles for every action and state.
+- [Badges](./badges.md): Small status indicators with just the right amount of personality.
+- [Avatars](./avatars.md): A simple way to put a face to a name, from solo to stacked.
+- [Cards](./cards.md): Flexible containers for bringing related content together.
+
+---
+
+# Selects
+
+A compact choice control for short, familiar option lists.
+
+| | |
+| --- | --- |
+| Slug | `selects` |
+| Category | Basic |
+| Kind | `select` |
+| Tags | dropdown, choice, form |
+| Live preview | `/components/selects` |
+
+## When to use
+
+A small building block. Compose it inside larger layouts instead of restyling it per screen.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Selects() {
+  return (
+    <label className="grid max-w-xs gap-2 text-sm text-zinc-300">Workspace<select className="h-10 rounded-lg border border-zinc-700 bg-zinc-900 px-3 text-zinc-100"><option>Northstar Studio</option><option>Common Ground</option></select></label>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `select`
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Keep visible text or an `aria-label` on every interactive element and preserve the focus ring.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Buttons](./buttons.md): A considered collection of button styles for every action and state.
+- [Badges](./badges.md): Small status indicators with just the right amount of personality.
+- [Avatars](./avatars.md): A simple way to put a face to a name, from solo to stacked.
+- [Cards](./cards.md): Flexible containers for bringing related content together.
+
+---
+
+# Ratings
+
+A simple rating control for collecting quick, human feedback.
+
+| | |
+| --- | --- |
+| Slug | `ratings` |
+| Category | Basic |
+| Kind | `rating` |
+| Tags | stars, feedback, review |
+| Live preview | `/components/ratings` |
+
+## When to use
+
+A small building block. Compose it inside larger layouts instead of restyling it per screen.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- Local state via `useState`: the example is a client component and keeps its own state.
+
+## Code
+
+```tsx
+import { useState } from "react";
+
+export function Ratings() {
+  const [rating, setRating] = useState(5);
+  const [hoveredRating, setHoveredRating] = useState(0);
+
+  return (
+    <fieldset className="grid gap-2">
+      <legend className="text-xs font-medium tracking-widest text-zinc-400">HOW WAS YOUR EXPERIENCE?</legend>
+      <div role="group" aria-label="Rate your experience" className="flex gap-1 text-2xl" onMouseLeave={() => setHoveredRating(0)}>
+        {[1, 2, 3, 4, 5].map((star) => {
+          const currentRating = hoveredRating || rating;
+          return <button key={star} type="button" aria-label={star + (star === 1 ? " star" : " stars")} aria-pressed={star === rating} onMouseEnter={() => setHoveredRating(star)} onClick={() => setRating(star)} className={star <= currentRating ? "text-amber-400" : "text-zinc-600"}>★</button>;
+        })}
+      </div>
+      <p className="text-xs text-zinc-500">{hoveredRating ? "Preview: " + hoveredRating + " stars" : "Your rating: " + rating + " stars"}</p>
+    </fieldset>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `button`
+- ARIA roles: `group`
+- ARIA attributes: `aria-label`, `aria-pressed`
+- Guidance: Keep visible text or an `aria-label` on every interactive element and preserve the focus ring.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `amber` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Buttons](./buttons.md): A considered collection of button styles for every action and state.
+- [Badges](./badges.md): Small status indicators with just the right amount of personality.
+- [Avatars](./avatars.md): A simple way to put a face to a name, from solo to stacked.
+- [Cards](./cards.md): Flexible containers for bringing related content together.
+
+---
+
+# Login forms
+
+A welcoming sign-in experience with all the essentials.
+
+| | |
+| --- | --- |
+| Slug | `login-forms` |
+| Category | Forms |
+| Kind | `login` |
+| Tags | authentication, email, password |
+| Live preview | `/components/login-forms` |
+
+## When to use
+
+Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Loginforms() {
+  return (
+    <form className="grid max-w-sm gap-3 rounded-xl border border-zinc-800 bg-zinc-900 p-6">
+      <h2 className="text-xl font-medium text-white">Welcome back</h2>
+      <p className="text-sm text-zinc-400">Sign in to pick up where you left off.</p>
+      <input required type="email" placeholder="Work email" className="h-10 rounded-lg border border-zinc-700 bg-zinc-950 px-3 text-sm text-white placeholder:text-zinc-500" />
+      <input required type="password" placeholder="Password" className="h-10 rounded-lg border border-zinc-700 bg-zinc-950 px-3 text-sm text-white placeholder:text-zinc-500" />
+      <button className="mt-1 rounded-lg bg-violet-300 py-2.5 text-sm font-medium text-zinc-950">Sign in</button>
+    </form>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `form`, `input`, `button`
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Every control needs a programmatically associated `<label>`; announce errors with `role="alert"` or `aria-describedby`.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Signup forms](./signup-forms.md): A low-friction first step for your next new user.
+- [Search bars](./search-bars.md): Find what you need with a clear, keyboard-friendly search.
+- [Checkboxes](./checkboxes.md): Straightforward selection controls for forms and settings.
+- [Toggles](./toggles.md): A tactile on/off switch for preferences that take effect instantly.
+
+---
+
+# Signup forms
+
+A low-friction first step for your next new user.
+
+| | |
+| --- | --- |
+| Slug | `signup-forms` |
+| Category | Forms |
+| Kind | `signup` |
+| Tags | register, create account, authentication |
+| Live preview | `/components/signup-forms` |
+
+## When to use
+
+Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Signupforms() {
+  return (
+    <form className="grid max-w-sm gap-3 rounded-xl border border-zinc-800 bg-zinc-900 p-6">
+      <h2 className="text-xl font-medium text-white">Create your account</h2>
+      <p className="text-sm text-zinc-400">Start building something wonderful.</p>
+      <input required placeholder="Full name" className="h-10 rounded-lg border border-zinc-700 bg-zinc-950 px-3 text-sm text-white placeholder:text-zinc-500" />
+      <input required type="email" placeholder="Work email" className="h-10 rounded-lg border border-zinc-700 bg-zinc-950 px-3 text-sm text-white placeholder:text-zinc-500" />
+      <button className="mt-1 rounded-lg bg-violet-300 py-2.5 text-sm font-medium text-zinc-950">Create account</button>
+    </form>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `form`, `input`, `button`
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Every control needs a programmatically associated `<label>`; announce errors with `role="alert"` or `aria-describedby`.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Login forms](./login-forms.md): A welcoming sign-in experience with all the essentials.
+- [Search bars](./search-bars.md): Find what you need with a clear, keyboard-friendly search.
+- [Checkboxes](./checkboxes.md): Straightforward selection controls for forms and settings.
+- [Toggles](./toggles.md): A tactile on/off switch for preferences that take effect instantly.
+
+---
+
+# Search bars
+
+Find what you need with a clear, keyboard-friendly search.
+
+| | |
+| --- | --- |
+| Slug | `search-bars` |
+| Category | Forms |
+| Kind | `search` |
+| Tags | query, filter, input |
+| Live preview | `/components/search-bars` |
+
+## When to use
+
+Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Searchbars() {
+  return (
+    <label className="flex max-w-md items-center gap-3 rounded-lg border border-zinc-700 bg-zinc-900 px-3 py-2.5 text-zinc-400 focus-within:border-violet-400">
+      <span aria-hidden="true">⌕</span>
+      <input type="search" placeholder="Search anything..." className="min-w-0 flex-1 bg-transparent text-sm text-white outline-none placeholder:text-zinc-500" />
+    </label>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `input`
+- ARIA roles: none
+- ARIA attributes: `aria-hidden`
+- Guidance: Every control needs a programmatically associated `<label>`; announce errors with `role="alert"` or `aria-describedby`.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Login forms](./login-forms.md): A welcoming sign-in experience with all the essentials.
+- [Signup forms](./signup-forms.md): A low-friction first step for your next new user.
+- [Checkboxes](./checkboxes.md): Straightforward selection controls for forms and settings.
+- [Toggles](./toggles.md): A tactile on/off switch for preferences that take effect instantly.
+
+---
+
+# Checkboxes
+
+Straightforward selection controls for forms and settings.
+
+| | |
+| --- | --- |
+| Slug | `checkboxes` |
+| Category | Forms |
+| Kind | `checkbox` |
+| Tags | select, form, control |
+| Live preview | `/components/checkboxes` |
+
+## When to use
+
+Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Checkboxes() {
+  return (
+    <label className="flex items-start gap-3 text-sm text-zinc-200">
+      <input type="checkbox" defaultChecked className="mt-0.5 size-4 accent-violet-400" />
+      <span>Product updates<small className="mt-1 block text-xs text-zinc-500">News, releases, and a little inspiration.</small></span>
+    </label>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `input`
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Every control needs a programmatically associated `<label>`; announce errors with `role="alert"` or `aria-describedby`.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Login forms](./login-forms.md): A welcoming sign-in experience with all the essentials.
+- [Signup forms](./signup-forms.md): A low-friction first step for your next new user.
+- [Search bars](./search-bars.md): Find what you need with a clear, keyboard-friendly search.
+- [Toggles](./toggles.md): A tactile on/off switch for preferences that take effect instantly.
+
+---
+
+# Toggles
+
+A tactile on/off switch for preferences that take effect instantly.
+
+| | |
+| --- | --- |
+| Slug | `toggles` |
+| Category | Forms |
+| Kind | `toggle` |
+| Tags | switch, settings, control |
+| Live preview | `/components/toggles` |
+
+## When to use
+
+Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Toggles() {
+  return (
+    <label className="flex max-w-sm items-center justify-between rounded-lg border border-zinc-800 bg-zinc-900 p-4 text-sm text-zinc-100">
+      <span>Weekly digest<small className="mt-1 block text-xs text-zinc-500">A thoughtful summary, every Monday.</small></span>
+      <input type="checkbox" role="switch" defaultChecked className="size-4 accent-violet-400" />
+    </label>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `input`
+- ARIA roles: `switch`
+- ARIA attributes: none
+- Guidance: Every control needs a programmatically associated `<label>`; announce errors with `role="alert"` or `aria-describedby`.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Login forms](./login-forms.md): A welcoming sign-in experience with all the essentials.
+- [Signup forms](./signup-forms.md): A low-friction first step for your next new user.
+- [Search bars](./search-bars.md): Find what you need with a clear, keyboard-friendly search.
+- [Checkboxes](./checkboxes.md): Straightforward selection controls for forms and settings.
+
+---
+
+# Radio groups
+
+A clear set of mutually exclusive choices.
+
+| | |
+| --- | --- |
+| Slug | `radio-groups` |
+| Category | Forms |
+| Kind | `radio` |
+| Tags | choice, form, control |
+| Live preview | `/components/radio-groups` |
+
+## When to use
+
+Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Radiogroups() {
+  return (
+    <fieldset className="grid max-w-sm gap-2"><legend className="mb-2 text-sm text-zinc-300">Plan cadence</legend><label className="flex items-center gap-2 rounded-lg border border-zinc-700 p-3 text-sm text-zinc-300"><input type="radio" name="plan" defaultChecked />Monthly</label><label className="flex items-center gap-2 rounded-lg border border-zinc-700 p-3 text-sm text-zinc-300"><input type="radio" name="plan" />Yearly</label></fieldset>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `input`
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Every control needs a programmatically associated `<label>`; announce errors with `role="alert"` or `aria-describedby`.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Login forms](./login-forms.md): A welcoming sign-in experience with all the essentials.
+- [Signup forms](./signup-forms.md): A low-friction first step for your next new user.
+- [Search bars](./search-bars.md): Find what you need with a clear, keyboard-friendly search.
+- [Checkboxes](./checkboxes.md): Straightforward selection controls for forms and settings.
+
+---
+
+# Range sliders
+
+Choose a value along a tactile, adjustable scale.
+
+| | |
+| --- | --- |
+| Slug | `range-sliders` |
+| Category | Forms |
+| Kind | `range` |
+| Tags | range, slider, input |
+| Live preview | `/components/range-sliders` |
+
+## When to use
+
+Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Rangesliders() {
+  return (
+    <label className="grid max-w-sm gap-3 text-sm text-zinc-300">Team size <input type="range" min="2" max="24" defaultValue="12" className="accent-violet-400" /><span className="text-xs text-zinc-500">12 people</span></label>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `input`
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Every control needs a programmatically associated `<label>`; announce errors with `role="alert"` or `aria-describedby`.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Login forms](./login-forms.md): A welcoming sign-in experience with all the essentials.
+- [Signup forms](./signup-forms.md): A low-friction first step for your next new user.
+- [Search bars](./search-bars.md): Find what you need with a clear, keyboard-friendly search.
+- [Checkboxes](./checkboxes.md): Straightforward selection controls for forms and settings.
+
+---
+
+# File uploads
+
+A friendly drop zone for selecting and reviewing files.
+
+| | |
+| --- | --- |
+| Slug | `file-uploads` |
+| Category | Forms |
+| Kind | `upload` |
+| Tags | file, dropzone, input |
+| Live preview | `/components/file-uploads` |
+
+## When to use
+
+Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Fileuploads() {
+  return (
+    <button type="button" className="grid min-h-32 w-full max-w-sm place-items-center rounded-xl border border-dashed border-zinc-700 bg-zinc-900 p-5 text-center text-zinc-300"><span className="text-2xl text-violet-300">↗</span><strong className="mt-2 text-sm">Drop files here</strong><small className="mt-1 text-xs text-zinc-500">or click to browse</small></button>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `button`
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Every control needs a programmatically associated `<label>`; announce errors with `role="alert"` or `aria-describedby`.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Login forms](./login-forms.md): A welcoming sign-in experience with all the essentials.
+- [Signup forms](./signup-forms.md): A low-friction first step for your next new user.
+- [Search bars](./search-bars.md): Find what you need with a clear, keyboard-friendly search.
+- [Checkboxes](./checkboxes.md): Straightforward selection controls for forms and settings.
+
+---
+
+# Textareas
+
+Comfortable multiline fields for notes and longer responses.
+
+| | |
+| --- | --- |
+| Slug | `textareas` |
+| Category | Forms |
+| Kind | `textarea` |
+| Tags | message, multiline, form |
+| Live preview | `/components/textareas` |
+
+## When to use
+
+Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Textareas() {
+  return (
+    <label className="grid max-w-sm gap-2 text-sm text-zinc-300">Project notes<textarea rows={4} placeholder="What should the team know?" className="rounded-lg border border-zinc-700 bg-zinc-900 p-3 text-sm text-white placeholder:text-zinc-500" /><small className="text-xs text-zinc-500">Share context with everyone on the project.</small></label>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `textarea`
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Every control needs a programmatically associated `<label>`; announce errors with `role="alert"` or `aria-describedby`.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Login forms](./login-forms.md): A welcoming sign-in experience with all the essentials.
+- [Signup forms](./signup-forms.md): A low-friction first step for your next new user.
+- [Search bars](./search-bars.md): Find what you need with a clear, keyboard-friendly search.
+- [Checkboxes](./checkboxes.md): Straightforward selection controls for forms and settings.
+
+---
+
+# Date pickers
+
+A clear date field that feels familiar and easy to scan.
+
+| | |
+| --- | --- |
+| Slug | `date-pickers` |
+| Category | Forms |
+| Kind | `date` |
+| Tags | date, calendar, input |
+| Live preview | `/components/date-pickers` |
+
+## When to use
+
+Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Datepickers() {
+  return (
+    <label className="grid max-w-xs gap-2 text-sm text-zinc-300">Due date<input type="date" className="h-10 rounded-lg border border-zinc-700 bg-zinc-900 px-3 text-sm text-zinc-100" /></label>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `input`
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Every control needs a programmatically associated `<label>`; announce errors with `role="alert"` or `aria-describedby`.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Login forms](./login-forms.md): A welcoming sign-in experience with all the essentials.
+- [Signup forms](./signup-forms.md): A low-friction first step for your next new user.
+- [Search bars](./search-bars.md): Find what you need with a clear, keyboard-friendly search.
+- [Checkboxes](./checkboxes.md): Straightforward selection controls for forms and settings.
+
+---
+
+# Validation states
+
+Helpful inline feedback that makes correcting a field straightforward.
+
+| | |
+| --- | --- |
+| Slug | `validation-states` |
+| Category | Forms |
+| Kind | `validation` |
+| Tags | error, feedback, form |
+| Live preview | `/components/validation-states` |
+
+## When to use
+
+Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Validationstates() {
+  return (
+    <label className="grid max-w-xs gap-2 text-sm text-zinc-300">Email address<input type="email" aria-invalid="true" aria-describedby="email-error" className="h-10 rounded-lg border border-red-500 bg-zinc-900 px-3 text-sm text-white" /><small id="email-error" className="text-xs text-red-300">Please enter a complete email address.</small></label>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `input`
+- ARIA roles: none
+- ARIA attributes: `aria-invalid`, `aria-describedby`
+- Guidance: Every control needs a programmatically associated `<label>`; announce errors with `role="alert"` or `aria-describedby`.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Login forms](./login-forms.md): A welcoming sign-in experience with all the essentials.
+- [Signup forms](./signup-forms.md): A low-friction first step for your next new user.
+- [Search bars](./search-bars.md): Find what you need with a clear, keyboard-friendly search.
+- [Checkboxes](./checkboxes.md): Straightforward selection controls for forms and settings.
+
+---
+
+# Contact forms
+
+A friendly, focused way to help people get in touch.
+
+| | |
+| --- | --- |
+| Slug | `contact-forms` |
+| Category | Forms |
+| Kind | `contact-form` |
+| Tags | message, email, support |
+| Live preview | `/components/contact-forms` |
+
+## When to use
+
+Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Contactforms() {
+  return (
+    <form className="grid max-w-md gap-4 rounded-xl border border-zinc-800 bg-zinc-900 p-5">
+      <h2 className="text-lg font-medium text-white">Send us a note.</h2>
+      <label className="grid gap-2 text-sm text-zinc-300">Your email<input required type="email" placeholder="you@company.com" className="rounded-lg border border-zinc-700 bg-zinc-950 px-3 py-2.5 text-white" /></label>
+      <label className="grid gap-2 text-sm text-zinc-300">Message<textarea required rows={4} placeholder="How can we help?" className="rounded-lg border border-zinc-700 bg-zinc-950 p-3 text-white" /></label>
+      <button className="rounded-lg bg-violet-300 px-4 py-2.5 text-sm font-medium text-zinc-950">Send message</button>
+    </form>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `form`, `input`, `textarea`, `button`
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Every control needs a programmatically associated `<label>`; announce errors with `role="alert"` or `aria-describedby`.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Login forms](./login-forms.md): A welcoming sign-in experience with all the essentials.
+- [Signup forms](./signup-forms.md): A low-friction first step for your next new user.
+- [Search bars](./search-bars.md): Find what you need with a clear, keyboard-friendly search.
+- [Checkboxes](./checkboxes.md): Straightforward selection controls for forms and settings.
+
+---
+
+# Navbar
+
+A lightweight responsive navigation bar for product interfaces.
+
+| | |
+| --- | --- |
+| Slug | `navbar` |
+| Category | Navigation |
+| Kind | `navbar` |
+| Tags | header, links, navigation |
+| Live preview | `/components/navbar` |
+
+## When to use
+
+Moving between pages or sections. Mark the current location so it is clear where the visitor is.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Navbar() {
+  return (
+    <nav aria-label="Primary navigation" className="relative flex items-center justify-between gap-3 rounded-xl border border-zinc-800 bg-zinc-900 px-5 py-3 text-sm">
+      <a href="/" className="font-serif text-lg text-white">Prism<span className="text-violet-300">®</span></a>
+      <div className="hidden items-center gap-6 text-zinc-400 sm:flex">
+        <a href="/work" aria-current="page" className="hover:text-white">Work</a>
+        <a href="/about" className="hover:text-white">About</a>
+        <a href="/journal" className="hover:text-white">Journal</a>
+      </div>
+      <a href="/contact" className="hidden rounded-lg bg-violet-300 px-3 py-2 font-medium text-zinc-950 sm:inline-flex">Let’s talk ↗</a>
+      <details className="group relative sm:hidden">
+        <summary className="cursor-pointer list-none rounded-lg border border-zinc-700 px-3 py-2 text-zinc-200">Menu</summary>
+        <div className="absolute right-0 top-full z-10 mt-2 grid min-w-40 gap-1 rounded-lg border border-zinc-700 bg-zinc-900 p-2 shadow-xl">
+          <a href="/work" aria-current="page" className="rounded px-3 py-2 text-zinc-200 hover:bg-zinc-800">Work</a>
+          <a href="/about" className="rounded px-3 py-2 text-zinc-300 hover:bg-zinc-800">About</a>
+          <a href="/journal" className="rounded px-3 py-2 text-zinc-300 hover:bg-zinc-800">Journal</a>
+          <a href="/contact" className="mt-1 rounded-lg bg-violet-300 px-3 py-2 text-center font-medium text-zinc-950">Let’s talk ↗</a>
+        </div>
+      </details>
+    </nav>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `nav`, `a`, `details`
+- ARIA roles: none
+- ARIA attributes: `aria-label`, `aria-current`
+- Guidance: Wrap link groups in `<nav aria-label="…">` and use `aria-current` on the active item.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Sidebar](./sidebar.md): A compact, scannable way to move around a larger product.
+- [Breadcrumbs](./breadcrumbs.md): Show people exactly where they are in a nested journey.
+- [Tabs](./tabs.md): Switch between related views without losing your place.
+- [Pagination](./pagination.md): Move through long lists with a clear sense of progress.
+
+---
+
+# Sidebar
+
+A compact, scannable way to move around a larger product.
+
+| | |
+| --- | --- |
+| Slug | `sidebar` |
+| Category | Navigation |
+| Kind | `sidebar` |
+| Tags | menu, dashboard, navigation |
+| Live preview | `/components/sidebar` |
+
+## When to use
+
+Moving between pages or sections. Mark the current location so it is clear where the visitor is.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Sidebar() {
+  return (
+    <aside className="grid max-w-xs gap-1 rounded-xl border border-zinc-800 bg-zinc-900 p-3 text-sm">
+      <a href="/overview" className="rounded-lg bg-violet-950/50 px-3 py-2 text-violet-200">Overview</a>
+      <a href="/projects" className="rounded-lg px-3 py-2 text-zinc-400 hover:bg-zinc-800">Projects <span className="float-right">8</span></a>
+      <a href="/settings" className="rounded-lg px-3 py-2 text-zinc-400 hover:bg-zinc-800">Settings</a>
+    </aside>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `a`
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Wrap link groups in `<nav aria-label="…">` and use `aria-current` on the active item.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Navbar](./navbar.md): A lightweight responsive navigation bar for product interfaces.
+- [Breadcrumbs](./breadcrumbs.md): Show people exactly where they are in a nested journey.
+- [Tabs](./tabs.md): Switch between related views without losing your place.
+- [Pagination](./pagination.md): Move through long lists with a clear sense of progress.
+
+---
+
+# Breadcrumbs
+
+Show people exactly where they are in a nested journey.
+
+| | |
+| --- | --- |
+| Slug | `breadcrumbs` |
+| Category | Navigation |
+| Kind | `breadcrumb` |
+| Tags | path, hierarchy, navigation |
+| Live preview | `/components/breadcrumbs` |
+
+## When to use
+
+Moving between pages or sections. Mark the current location so it is clear where the visitor is.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Breadcrumbs() {
+  return (
+    <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-sm text-zinc-500">
+      <a href="/" className="hover:text-white">Workspace</a><span>/</span>
+      <a href="/projects" className="hover:text-white">Projects</a><span>/</span>
+      <span aria-current="page" className="text-zinc-200">Website refresh</span>
+    </nav>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `nav`, `a`
+- ARIA roles: none
+- ARIA attributes: `aria-label`, `aria-current`
+- Guidance: Wrap link groups in `<nav aria-label="…">` and use `aria-current` on the active item.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Navbar](./navbar.md): A lightweight responsive navigation bar for product interfaces.
+- [Sidebar](./sidebar.md): A compact, scannable way to move around a larger product.
+- [Tabs](./tabs.md): Switch between related views without losing your place.
+- [Pagination](./pagination.md): Move through long lists with a clear sense of progress.
+
+---
+
+# Tabs
+
+Switch between related views without losing your place.
+
+| | |
+| --- | --- |
+| Slug | `tabs` |
+| Category | Navigation |
+| Kind | `tabs` |
+| Tags | toggle, navigation, content |
+| Live preview | `/components/tabs` |
+
+## When to use
+
+Moving between pages or sections. Mark the current location so it is clear where the visitor is.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Tabs() {
+  return (
+    <div role="tablist" aria-label="Project views" className="flex gap-1 border-b border-zinc-800">
+      <button role="tab" aria-selected="true" className="border-b-2 border-violet-300 px-3 py-2 text-sm text-white">Overview</button>
+      <button role="tab" aria-selected="false" className="px-3 py-2 text-sm text-zinc-500">Activity</button>
+      <button role="tab" aria-selected="false" className="px-3 py-2 text-sm text-zinc-500">Settings</button>
+    </div>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `button`
+- ARIA roles: `tablist`, `tab`
+- ARIA attributes: `aria-label`, `aria-selected`
+- Guidance: Wrap link groups in `<nav aria-label="…">` and use `aria-current` on the active item.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Navbar](./navbar.md): A lightweight responsive navigation bar for product interfaces.
+- [Sidebar](./sidebar.md): A compact, scannable way to move around a larger product.
+- [Breadcrumbs](./breadcrumbs.md): Show people exactly where they are in a nested journey.
+- [Pagination](./pagination.md): Move through long lists with a clear sense of progress.
+
+---
+
+# Pagination
+
+Move through long lists with a clear sense of progress.
+
+| | |
+| --- | --- |
+| Slug | `pagination` |
+| Category | Navigation |
+| Kind | `pagination` |
+| Tags | pages, table, navigation |
+| Live preview | `/components/pagination` |
+
+## When to use
+
+Moving between pages or sections. Mark the current location so it is clear where the visitor is.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Pagination() {
+  return (
+    <nav aria-label="Pagination" className="flex items-center gap-1">
+      <button aria-label="Previous page" className="size-8 rounded-md border border-zinc-700 text-zinc-300">←</button>
+      <button aria-current="page" className="size-8 rounded-md bg-violet-300 text-sm text-zinc-950">1</button>
+      <button className="size-8 rounded-md border border-zinc-700 text-sm text-zinc-300">2</button>
+      <button className="size-8 rounded-md border border-zinc-700 text-sm text-zinc-300">3</button>
+      <button aria-label="Next page" className="size-8 rounded-md border border-zinc-700 text-zinc-300">→</button>
+    </nav>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `nav`, `button`
+- ARIA roles: none
+- ARIA attributes: `aria-label`, `aria-current`
+- Guidance: Wrap link groups in `<nav aria-label="…">` and use `aria-current` on the active item.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Navbar](./navbar.md): A lightweight responsive navigation bar for product interfaces.
+- [Sidebar](./sidebar.md): A compact, scannable way to move around a larger product.
+- [Breadcrumbs](./breadcrumbs.md): Show people exactly where they are in a nested journey.
+- [Tabs](./tabs.md): Switch between related views without losing your place.
+
+---
+
+# Steppers
+
+A calm guide through a multi-step process.
+
+| | |
+| --- | --- |
+| Slug | `steppers` |
+| Category | Navigation |
+| Kind | `stepper` |
+| Tags | steps, progress, workflow |
+| Live preview | `/components/steppers` |
+
+## When to use
+
+Moving between pages or sections. Mark the current location so it is clear where the visitor is.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Steppers() {
+  return (
+    <ol className="flex max-w-md items-center"><li className="flex flex-1 items-center text-violet-300"><span className="grid size-7 place-items-center rounded-full border border-violet-400">1</span><span className="mx-2 h-px flex-1 bg-violet-400" /><small>Details</small></li><li className="flex items-center text-zinc-500"><span className="grid size-7 place-items-center rounded-full border border-zinc-700">2</span><small className="ml-2">Review</small></li></ol>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: none
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Wrap link groups in `<nav aria-label="…">` and use `aria-current` on the active item.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Navbar](./navbar.md): A lightweight responsive navigation bar for product interfaces.
+- [Sidebar](./sidebar.md): A compact, scannable way to move around a larger product.
+- [Breadcrumbs](./breadcrumbs.md): Show people exactly where they are in a nested journey.
+- [Tabs](./tabs.md): Switch between related views without losing your place.
+
+---
+
+# Bottom navigation
+
+A compact set of destinations for focused app layouts.
+
+| | |
+| --- | --- |
+| Slug | `bottom-navigation` |
+| Category | Navigation |
+| Kind | `bottom-nav` |
+| Tags | menu, mobile, navigation |
+| Live preview | `/components/bottom-navigation` |
+
+## When to use
+
+Moving between pages or sections. Mark the current location so it is clear where the visitor is.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Bottomnavigation() {
+  return (
+    <nav aria-label="Primary navigation" className="flex max-w-lg items-center justify-around rounded-xl border border-zinc-800 bg-zinc-900 p-3 text-xs text-zinc-400"><a href="/overview" className="grid justify-items-center gap-1 text-violet-300">◈<span>Overview</span></a><a href="/projects" className="grid justify-items-center gap-1">▦<span>Projects</span></a><a href="/updates" className="grid justify-items-center gap-1">◉<span>Updates</span></a><a href="/settings" className="grid justify-items-center gap-1">⚙<span>Settings</span></a></nav>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `nav`, `a`
+- ARIA roles: none
+- ARIA attributes: `aria-label`
+- Guidance: Wrap link groups in `<nav aria-label="…">` and use `aria-current` on the active item.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Navbar](./navbar.md): A lightweight responsive navigation bar for product interfaces.
+- [Sidebar](./sidebar.md): A compact, scannable way to move around a larger product.
+- [Breadcrumbs](./breadcrumbs.md): Show people exactly where they are in a nested journey.
+- [Tabs](./tabs.md): Switch between related views without losing your place.
+
+---
+
+# Modals
+
+A focused layer for decisions that deserve the full attention.
+
+| | |
+| --- | --- |
+| Slug | `modals` |
+| Category | Overlays |
+| Kind | `modal` |
+| Tags | dialog, overlay, focus |
+| Live preview | `/components/modals` |
+
+## When to use
+
+Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Modals() {
+  return (
+    <section role="dialog" aria-labelledby="dialog-title" className="max-w-sm rounded-xl border border-zinc-700 bg-zinc-900 p-6 shadow-2xl">
+      <p className="text-xs uppercase tracking-widest text-violet-300">Quick note</p>
+      <h2 id="dialog-title" className="mt-3 text-xl font-medium text-white">Share a thought</h2>
+      <textarea placeholder="What’s on your mind?" className="mt-4 min-h-24 w-full rounded-lg border border-zinc-700 bg-zinc-950 p-3 text-sm text-white placeholder:text-zinc-500" />
+      <button className="mt-3 rounded-lg bg-violet-300 px-4 py-2 text-sm font-medium text-zinc-950">Save note</button>
+    </section>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `textarea`, `button`
+- ARIA roles: `dialog`
+- ARIA attributes: `aria-labelledby`
+- Guidance: Manage focus on open/close, support `Escape`, and use the correct role (`dialog`, `menu`, `status`, `alert`).
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Dialogs](./dialogs.md): Ask for confirmation with a clear, deliberate prompt.
+- [Dropdowns](./dropdowns.md): A tidy menu for secondary actions and contextual choices.
+- [Tooltips](./tooltips.md): Helpful context, right where it is needed and nowhere else.
+- [Toast notifications](./toast-notifications.md): Brief, reassuring feedback for actions across your product.
+
+---
+
+# Dialogs
+
+Ask for confirmation with a clear, deliberate prompt.
+
+| | |
+| --- | --- |
+| Slug | `dialogs` |
+| Category | Overlays |
+| Kind | `dialog` |
+| Tags | confirm, alert, overlay |
+| Live preview | `/components/dialogs` |
+
+## When to use
+
+Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Dialogs() {
+  return (
+    <section role="alertdialog" aria-labelledby="confirm-title" className="max-w-sm rounded-xl border border-zinc-700 bg-zinc-900 p-6">
+      <h2 id="confirm-title" className="text-lg font-medium text-white">Remove this member?</h2>
+      <p className="mt-2 text-sm text-zinc-400">They’ll lose access to this workspace.</p>
+      <div className="mt-5 flex justify-end gap-2"><button className="rounded-lg border border-zinc-700 px-3 py-2 text-sm text-zinc-300">Cancel</button><button className="rounded-lg bg-red-500 px-3 py-2 text-sm text-white">Remove</button></div>
+    </section>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `button`
+- ARIA roles: `alertdialog`
+- ARIA attributes: `aria-labelledby`
+- Guidance: Manage focus on open/close, support `Escape`, and use the correct role (`dialog`, `menu`, `status`, `alert`).
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Modals](./modals.md): A focused layer for decisions that deserve the full attention.
+- [Dropdowns](./dropdowns.md): A tidy menu for secondary actions and contextual choices.
+- [Tooltips](./tooltips.md): Helpful context, right where it is needed and nowhere else.
+- [Toast notifications](./toast-notifications.md): Brief, reassuring feedback for actions across your product.
+
+---
+
+# Dropdowns
+
+A tidy menu for secondary actions and contextual choices.
+
+| | |
+| --- | --- |
+| Slug | `dropdowns` |
+| Category | Overlays |
+| Kind | `dropdown` |
+| Tags | menu, actions, popover |
+| Live preview | `/components/dropdowns` |
+
+## When to use
+
+Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Dropdowns() {
+  return (
+    <details className="group relative w-48">
+      <summary className="flex cursor-pointer list-none items-center justify-between rounded-lg border border-zinc-700 bg-zinc-900 px-3 py-2.5 text-sm text-zinc-200">More actions <span>⌄</span></summary>
+      <div className="absolute left-0 right-0 top-full z-10 mt-1 grid rounded-lg border border-zinc-700 bg-zinc-900 p-1 shadow-xl">
+        <button className="rounded px-2 py-2 text-left text-sm text-zinc-300 hover:bg-zinc-800">Duplicate</button>
+        <button className="rounded px-2 py-2 text-left text-sm text-zinc-300 hover:bg-zinc-800">Archive</button>
+      </div>
+    </details>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `details`, `button`
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Manage focus on open/close, support `Escape`, and use the correct role (`dialog`, `menu`, `status`, `alert`).
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Modals](./modals.md): A focused layer for decisions that deserve the full attention.
+- [Dialogs](./dialogs.md): Ask for confirmation with a clear, deliberate prompt.
+- [Tooltips](./tooltips.md): Helpful context, right where it is needed and nowhere else.
+- [Toast notifications](./toast-notifications.md): Brief, reassuring feedback for actions across your product.
+
+---
+
+# Tooltips
+
+Helpful context, right where it is needed and nowhere else.
+
+| | |
+| --- | --- |
+| Slug | `tooltips` |
+| Category | Overlays |
+| Kind | `tooltip` |
+| Tags | hint, hover, help |
+| Live preview | `/components/tooltips` |
+
+## When to use
+
+Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Tooltips() {
+  return (
+    <button className="group relative rounded-lg border border-zinc-700 bg-zinc-900 px-3 py-2 text-sm text-zinc-200">
+      Hover for context <span aria-hidden="true">ⓘ</span>
+      <span role="tooltip" className="invisible absolute bottom-full left-1/2 mb-2 -translate-x-1/2 whitespace-nowrap rounded-md bg-zinc-100 px-2 py-1.5 text-xs text-zinc-900 group-hover:visible">Your changes are saved automatically.</span>
+    </button>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `button`
+- ARIA roles: `tooltip`
+- ARIA attributes: `aria-hidden`
+- Guidance: Manage focus on open/close, support `Escape`, and use the correct role (`dialog`, `menu`, `status`, `alert`).
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Modals](./modals.md): A focused layer for decisions that deserve the full attention.
+- [Dialogs](./dialogs.md): Ask for confirmation with a clear, deliberate prompt.
+- [Dropdowns](./dropdowns.md): A tidy menu for secondary actions and contextual choices.
+- [Toast notifications](./toast-notifications.md): Brief, reassuring feedback for actions across your product.
+
+---
+
+# Toast notifications
+
+Brief, reassuring feedback for actions across your product.
+
+| | |
+| --- | --- |
+| Slug | `toast-notifications` |
+| Category | Overlays |
+| Kind | `toast` |
+| Tags | alert, feedback, notification |
+| Live preview | `/components/toast-notifications` |
+
+## When to use
+
+Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Toastnotifications() {
+  return (
+    <div role="status" className="flex max-w-sm items-center gap-3 rounded-xl border border-zinc-700 bg-zinc-900 p-3 shadow-xl">
+      <span className="grid size-7 place-items-center rounded-lg bg-emerald-950 text-emerald-300">✓</span>
+      <span className="flex-1 text-sm text-white">Changes saved<small className="mt-1 block text-xs text-zinc-400">Your work is up to date.</small></span>
+      <button aria-label="Dismiss" className="text-zinc-500">×</button>
+    </div>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `button`
+- ARIA roles: `status`
+- ARIA attributes: `aria-label`
+- Guidance: Manage focus on open/close, support `Escape`, and use the correct role (`dialog`, `menu`, `status`, `alert`).
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `emerald` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Modals](./modals.md): A focused layer for decisions that deserve the full attention.
+- [Dialogs](./dialogs.md): Ask for confirmation with a clear, deliberate prompt.
+- [Dropdowns](./dropdowns.md): A tidy menu for secondary actions and contextual choices.
+- [Tooltips](./tooltips.md): Helpful context, right where it is needed and nowhere else.
+
+---
+
+# Alert banners
+
+High-visibility feedback that stays close to the action.
+
+| | |
+| --- | --- |
+| Slug | `alert-banners` |
+| Category | Overlays |
+| Kind | `alert` |
+| Tags | status, banner, feedback |
+| Live preview | `/components/alert-banners` |
+
+## When to use
+
+Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Alertbanners() {
+  return (
+    <div role="alert" className="flex max-w-xl items-start gap-3 rounded-lg border border-amber-900/60 bg-amber-950/30 p-4 text-amber-100"><span aria-hidden="true">◉</span><span><strong className="text-sm">Maintenance window</strong><small className="mt-1 block text-xs text-amber-200/70">We’ll be making improvements Sunday at 02:00.</small></span></div>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: none
+- ARIA roles: `alert`
+- ARIA attributes: `aria-hidden`
+- Guidance: Manage focus on open/close, support `Escape`, and use the correct role (`dialog`, `menu`, `status`, `alert`).
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `amber` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Modals](./modals.md): A focused layer for decisions that deserve the full attention.
+- [Dialogs](./dialogs.md): Ask for confirmation with a clear, deliberate prompt.
+- [Dropdowns](./dropdowns.md): A tidy menu for secondary actions and contextual choices.
+- [Tooltips](./tooltips.md): Helpful context, right where it is needed and nowhere else.
+
+---
+
+# Accordions
+
+Expandable content that keeps longer pages easy to scan.
+
+| | |
+| --- | --- |
+| Slug | `accordions` |
+| Category | Overlays |
+| Kind | `accordion` |
+| Tags | disclosure, content, details |
+| Live preview | `/components/accordions` |
+
+## When to use
+
+Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Accordions() {
+  return (
+    <div className="grid max-w-xl gap-2"><details open className="rounded-lg border border-zinc-800 bg-zinc-900 p-4"><summary className="cursor-pointer text-sm text-white">Can I customize the components?</summary><p className="mt-3 text-sm leading-6 text-zinc-400">Absolutely. Every component is a starting point for your own design system.</p></details><details className="rounded-lg border border-zinc-800 bg-zinc-900 p-4"><summary className="cursor-pointer text-sm text-white">Do I need extra dependencies?</summary><p className="mt-3 text-sm leading-6 text-zinc-400">No, the examples use familiar React and CSS patterns.</p></details></div>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `details`
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Manage focus on open/close, support `Escape`, and use the correct role (`dialog`, `menu`, `status`, `alert`).
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Modals](./modals.md): A focused layer for decisions that deserve the full attention.
+- [Dialogs](./dialogs.md): Ask for confirmation with a clear, deliberate prompt.
+- [Dropdowns](./dropdowns.md): A tidy menu for secondary actions and contextual choices.
+- [Tooltips](./tooltips.md): Helpful context, right where it is needed and nowhere else.
+
+---
+
+# Command menus
+
+A keyboard-ready starting point for fast actions and navigation.
+
+| | |
+| --- | --- |
+| Slug | `command-menus` |
+| Category | Overlays |
+| Kind | `command-menu` |
+| Tags | search, actions, keyboard |
+| Live preview | `/components/command-menus` |
+
+## When to use
+
+Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Commandmenus() {
+  return (
+    <details open className="max-w-md rounded-xl border border-zinc-700 bg-zinc-900 p-2 text-sm">
+      <summary className="flex list-none items-center gap-2 rounded-lg border border-zinc-700 bg-zinc-950 px-3 py-2.5 text-zinc-400"><span aria-hidden="true">⌕</span><span className="flex-1">Search commands...</span><kbd className="text-xs">ESC</kbd></summary>
+      <p className="px-2 pt-3 text-[10px] tracking-widest text-zinc-500">SUGGESTED</p>
+      <button className="mt-1 flex w-full items-center gap-3 rounded-lg bg-violet-950/50 px-3 py-2.5 text-left text-violet-100">Create a project <span className="ml-auto">↵</span></button>
+      <button className="flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-left text-zinc-300">Invite a teammate <span className="ml-auto">↵</span></button>
+    </details>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `details`, `button`
+- ARIA roles: none
+- ARIA attributes: `aria-hidden`
+- Guidance: Manage focus on open/close, support `Escape`, and use the correct role (`dialog`, `menu`, `status`, `alert`).
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Modals](./modals.md): A focused layer for decisions that deserve the full attention.
+- [Dialogs](./dialogs.md): Ask for confirmation with a clear, deliberate prompt.
+- [Dropdowns](./dropdowns.md): A tidy menu for secondary actions and contextual choices.
+- [Tooltips](./tooltips.md): Helpful context, right where it is needed and nowhere else.
+
+---
+
+# Hero sections
+
+A confident opening for products with something to say.
+
+| | |
+| --- | --- |
+| Slug | `hero-sections` |
+| Category | Sections |
+| Kind | `hero` |
+| Tags | landing page, marketing, headline |
+| Live preview | `/components/hero-sections` |
+
+## When to use
+
+A full-width page section for marketing or product pages. Stack sections to build a page.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Herosections() {
+  return (
+    <section className="mx-auto max-w-2xl py-16 text-center">
+      <p className="text-xs uppercase tracking-[.2em] text-violet-300">A better way to work</p>
+      <h1 className="mt-5 text-5xl font-medium tracking-tight text-white">Make good work<br /><em className="font-serif text-violet-200">feel effortless.</em></h1>
+      <p className="mx-auto mt-4 max-w-md text-sm leading-6 text-zinc-400">A thoughtful workspace for people building what’s next.</p>
+      <a href="/start" className="mt-6 inline-flex rounded-lg bg-violet-300 px-4 py-3 text-sm font-medium text-zinc-950">Find your flow →</a>
+    </section>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `a`
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Use one `<h1>` per page, keep heading levels in order, and make sure link text makes sense out of context.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Pricing tables](./pricing-tables.md): Make the right plan easy to understand and even easier to choose.
+- [Testimonials](./testimonials.md): Put thoughtful customer stories front and center.
+- [Feature grids](./feature-grids.md): A balanced overview of what makes a product worth trying.
+- [Footers](./footers.md): A considered final touch with the links people look for.
+
+---
+
+# Pricing tables
+
+Make the right plan easy to understand and even easier to choose.
+
+| | |
+| --- | --- |
+| Slug | `pricing-tables` |
+| Category | Sections |
+| Kind | `pricing` |
+| Tags | plans, saas, billing |
+| Live preview | `/components/pricing-tables` |
+
+## When to use
+
+A full-width page section for marketing or product pages. Stack sections to build a page.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Pricingtables() {
+  return (
+    <article className="max-w-sm rounded-xl border border-zinc-700 bg-zinc-900 p-6">
+      <p className="text-xs uppercase tracking-widest text-violet-300">Studio</p>
+      <p className="mt-4 text-3xl font-semibold text-white">$24 <small className="text-sm font-normal text-zinc-400">/ seat / month</small></p>
+      <p className="mt-2 text-sm text-zinc-400">Room to do your best work, together.</p>
+      <button className="mt-5 w-full rounded-lg bg-violet-300 py-2.5 text-sm font-medium text-zinc-950">Start your free trial</button>
+      <ul className="mt-5 grid gap-2 border-t border-zinc-800 pt-4 text-sm text-zinc-300"><li>✓ Unlimited projects</li><li>✓ Shared team library</li></ul>
+    </article>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `button`
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Use one `<h1>` per page, keep heading levels in order, and make sure link text makes sense out of context.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Hero sections](./hero-sections.md): A confident opening for products with something to say.
+- [Testimonials](./testimonials.md): Put thoughtful customer stories front and center.
+- [Feature grids](./feature-grids.md): A balanced overview of what makes a product worth trying.
+- [Footers](./footers.md): A considered final touch with the links people look for.
+
+---
+
+# Testimonials
+
+Put thoughtful customer stories front and center.
+
+| | |
+| --- | --- |
+| Slug | `testimonials` |
+| Category | Sections |
+| Kind | `testimonial` |
+| Tags | quote, social proof, reviews |
+| Live preview | `/components/testimonials` |
+
+## When to use
+
+A full-width page section for marketing or product pages. Stack sections to build a page.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Testimonials() {
+  return (
+    <figure className="max-w-lg rounded-xl border border-zinc-800 bg-zinc-900 p-6">
+      <span className="text-5xl leading-none text-violet-300">“</span>
+      <blockquote className="mt-3 font-serif text-xl leading-7 text-white">The first tool that feels like it was made for how our team actually thinks.</blockquote>
+      <figcaption className="mt-5 flex items-center gap-3"><span className="grid size-9 place-items-center rounded-full bg-violet-200 text-xs text-zinc-900">JM</span><span className="text-sm text-white">Jordan Miller<small className="mt-1 block text-xs text-zinc-400">Design lead, Common Ground</small></span></figcaption>
+    </figure>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: none
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Use one `<h1>` per page, keep heading levels in order, and make sure link text makes sense out of context.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Hero sections](./hero-sections.md): A confident opening for products with something to say.
+- [Pricing tables](./pricing-tables.md): Make the right plan easy to understand and even easier to choose.
+- [Feature grids](./feature-grids.md): A balanced overview of what makes a product worth trying.
+- [Footers](./footers.md): A considered final touch with the links people look for.
+
+---
+
+# Feature grids
+
+A balanced overview of what makes a product worth trying.
+
+| | |
+| --- | --- |
+| Slug | `feature-grids` |
+| Category | Sections |
+| Kind | `features` |
+| Tags | benefits, grid, marketing |
+| Live preview | `/components/feature-grids` |
+
+## When to use
+
+A full-width page section for marketing or product pages. Stack sections to build a page.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Featuregrids() {
+  return (
+    <section aria-label="What makes us different" className="grid gap-3 sm:grid-cols-3">
+      <article className="rounded-xl border border-zinc-800 bg-zinc-900 p-4 transition hover:-translate-y-0.5 hover:border-violet-500/60">
+        <span className="grid size-8 place-items-center rounded-lg bg-violet-400/10 text-xs text-violet-300">01</span>
+        <h2 className="mt-4 font-medium text-white">Less busywork</h2>
+        <p className="mt-2 text-sm leading-5 text-zinc-400">Give important work more room to breathe.</p>
+        <span className="mt-4 block text-[10px] tracking-widest text-zinc-500">MADE FOR FOCUS</span>
+      </article>
+      <article className="rounded-xl border border-zinc-800 bg-zinc-900 p-4 transition hover:-translate-y-0.5 hover:border-violet-500/60">
+        <span className="grid size-8 place-items-center rounded-lg bg-violet-400/10 text-xs text-violet-300">02</span>
+        <h2 className="mt-4 font-medium text-white">Better together</h2>
+        <p className="mt-2 text-sm leading-5 text-zinc-400">Bring people into the same conversation.</p>
+        <span className="mt-4 block text-[10px] tracking-widest text-zinc-500">BUILT FOR TEAMS</span>
+      </article>
+      <article className="rounded-xl border border-zinc-800 bg-zinc-900 p-4 transition hover:-translate-y-0.5 hover:border-violet-500/60">
+        <span className="grid size-8 place-items-center rounded-lg bg-violet-400/10 text-xs text-violet-300">03</span>
+        <h2 className="mt-4 font-medium text-white">Made to last</h2>
+        <p className="mt-2 text-sm leading-5 text-zinc-400">A reliable foundation that grows with you.</p>
+        <span className="mt-4 block text-[10px] tracking-widest text-zinc-500">READY TO GROW</span>
+      </article>
+    </section>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: none
+- ARIA roles: none
+- ARIA attributes: `aria-label`
+- Guidance: Use one `<h1>` per page, keep heading levels in order, and make sure link text makes sense out of context.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Hero sections](./hero-sections.md): A confident opening for products with something to say.
+- [Pricing tables](./pricing-tables.md): Make the right plan easy to understand and even easier to choose.
+- [Testimonials](./testimonials.md): Put thoughtful customer stories front and center.
+- [Footers](./footers.md): A considered final touch with the links people look for.
+
+---
+
+# Footers
+
+A considered final touch with the links people look for.
+
+| | |
+| --- | --- |
+| Slug | `footers` |
+| Category | Sections |
+| Kind | `footer` |
+| Tags | links, legal, site map |
+| Live preview | `/components/footers` |
+
+## When to use
+
+A full-width page section for marketing or product pages. Stack sections to build a page.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Footers() {
+  return (
+    <footer className="flex flex-wrap items-center justify-between gap-5 border-t border-zinc-800 py-6">
+      <div><a href="/" className="font-serif text-lg text-white">Prism<span className="text-violet-300">®</span></a><p className="mt-1 text-xs text-zinc-500">Good work deserves a good home.</p></div>
+      <nav className="flex gap-5 text-sm text-zinc-400"><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/contact">Contact</a></nav>
+    </footer>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `a`, `nav`
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Use one `<h1>` per page, keep heading levels in order, and make sure link text makes sense out of context.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Hero sections](./hero-sections.md): A confident opening for products with something to say.
+- [Pricing tables](./pricing-tables.md): Make the right plan easy to understand and even easier to choose.
+- [Testimonials](./testimonials.md): Put thoughtful customer stories front and center.
+- [Feature grids](./feature-grids.md): A balanced overview of what makes a product worth trying.
+
+---
+
+# Logo clouds
+
+A restrained row of trusted names and familiar partners.
+
+| | |
+| --- | --- |
+| Slug | `logo-clouds` |
+| Category | Sections |
+| Kind | `logos` |
+| Tags | brands, social proof, grid |
+| Live preview | `/components/logo-clouds` |
+
+## When to use
+
+A full-width page section for marketing or product pages. Stack sections to build a page.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Logoclouds() {
+  return (
+    <div className="flex max-w-xl flex-wrap items-center justify-between gap-6 border-y border-zinc-800 py-6 text-sm font-medium tracking-wider text-zinc-400"><span>NORTHSTAR</span><span className="font-serif text-lg">Common</span><span>APERTURE</span><span className="font-serif text-lg">Fieldwork</span></div>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: none
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Use one `<h1>` per page, keep heading levels in order, and make sure link text makes sense out of context.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Hero sections](./hero-sections.md): A confident opening for products with something to say.
+- [Pricing tables](./pricing-tables.md): Make the right plan easy to understand and even easier to choose.
+- [Testimonials](./testimonials.md): Put thoughtful customer stories front and center.
+- [Feature grids](./feature-grids.md): A balanced overview of what makes a product worth trying.
+
+---
+
+# FAQ sections
+
+Answer common questions in a tidy, approachable layout.
+
+| | |
+| --- | --- |
+| Slug | `faq-sections` |
+| Category | Sections |
+| Kind | `faq` |
+| Tags | questions, support, content |
+| Live preview | `/components/faq-sections` |
+
+## When to use
+
+A full-width page section for marketing or product pages. Stack sections to build a page.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function FAQsections() {
+  return (
+    <section className="max-w-2xl"><p className="text-xs tracking-widest text-violet-300">GOOD TO KNOW</p><h2 className="my-4 text-2xl font-medium text-white">A few things you might be wondering.</h2><details open className="border-t border-zinc-800 py-4"><summary className="cursor-pointer text-sm text-zinc-200">How do I get started?</summary><p className="mt-2 text-sm text-zinc-400">Choose a component, preview it, and adapt the code.</p></details><details className="border-t border-zinc-800 py-4"><summary className="cursor-pointer text-sm text-zinc-200">Can I use these in my project?</summary><p className="mt-2 text-sm text-zinc-400">Yes. Copy the code and tailor it to your needs.</p></details></section>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `details`
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Use one `<h1>` per page, keep heading levels in order, and make sure link text makes sense out of context.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Hero sections](./hero-sections.md): A confident opening for products with something to say.
+- [Pricing tables](./pricing-tables.md): Make the right plan easy to understand and even easier to choose.
+- [Testimonials](./testimonials.md): Put thoughtful customer stories front and center.
+- [Feature grids](./feature-grids.md): A balanced overview of what makes a product worth trying.
+
+---
+
+# Newsletter signups
+
+A simple invitation to stay in touch and hear what’s next.
+
+| | |
+| --- | --- |
+| Slug | `newsletter-signups` |
+| Category | Sections |
+| Kind | `newsletter` |
+| Tags | email, subscription, marketing |
+| Live preview | `/components/newsletter-signups` |
+
+## When to use
+
+A full-width page section for marketing or product pages. Stack sections to build a page.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Newslettersignups() {
+  return (
+    <form className="grid max-w-md gap-3 rounded-xl border border-zinc-800 bg-zinc-900 p-5"><p className="text-xs tracking-widest text-violet-300">A NOTE NOW AND THEN</p><strong className="text-lg text-white">Good ideas, delivered gently.</strong><p className="text-sm text-zinc-400">Occasional updates, always worth opening.</p><div className="flex gap-2"><input type="email" required placeholder="Email address" className="min-w-0 flex-1 rounded-lg border border-zinc-700 bg-zinc-950 px-3 py-2 text-sm text-white" /><button className="rounded-lg bg-violet-300 px-3 text-zinc-950" aria-label="Subscribe">→</button></div></form>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `form`, `input`, `button`
+- ARIA roles: none
+- ARIA attributes: `aria-label`
+- Guidance: Use one `<h1>` per page, keep heading levels in order, and make sure link text makes sense out of context.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Hero sections](./hero-sections.md): A confident opening for products with something to say.
+- [Pricing tables](./pricing-tables.md): Make the right plan easy to understand and even easier to choose.
+- [Testimonials](./testimonials.md): Put thoughtful customer stories front and center.
+- [Feature grids](./feature-grids.md): A balanced overview of what makes a product worth trying.
+
+---
+
+# Statistics cards
+
+Make the numbers that matter easy to scan at a glance.
+
+| | |
+| --- | --- |
+| Slug | `statistics-cards` |
+| Category | Dashboard |
+| Kind | `stats` |
+| Tags | analytics, metrics, dashboard |
+| Live preview | `/components/statistics-cards` |
+
+## When to use
+
+Showing product data and activity. Prefer clear labels and units over decoration.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Statisticscards() {
+  return (
+    <article className="grid max-w-xs gap-3 rounded-xl border border-zinc-800 bg-zinc-900 p-5">
+      <span className="text-xs tracking-widest text-zinc-500">TOTAL REVENUE</span>
+      <strong className="text-3xl font-medium tracking-tight text-white">$48,294</strong>
+      <span className="text-xs text-emerald-300">↗ 12.8% <span className="text-zinc-500">vs last month</span></span>
+    </article>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: none
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Charts and statistics need a text alternative (`role="img"` with `aria-label`, or a table); do not rely on color alone.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `emerald` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Charts](./charts.md): An understated area chart for trends that tell a story.
+- [Activity feeds](./activity-feeds.md): A useful timeline of the small things moving your team forward.
+- [Data tables](./data-tables.md): Bring rows of real-world information into clear focus.
+- [Progress bars](./progress-bars.md): Show momentum with clear, unobtrusive progress indicators.
+
+---
+
+# Charts
+
+An understated area chart for trends that tell a story.
+
+| | |
+| --- | --- |
+| Slug | `charts` |
+| Category | Dashboard |
+| Kind | `chart` |
+| Tags | analytics, graph, data |
+| Live preview | `/components/charts` |
+
+## When to use
+
+Showing product data and activity. Prefer clear labels and units over decoration.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Charts() {
+  return (
+    <section className="max-w-xl rounded-xl border border-zinc-800 bg-zinc-900 p-5">
+      <style>{".prism-chart-wave { transform-box: fill-box; transform-origin: center bottom; animation: prism-chart-wave 4.2s ease-in-out infinite alternate; } @keyframes prism-chart-wave { from { transform: scaleY(.72); } to { transform: scaleY(1.16); } } @media (prefers-reduced-motion: reduce) { .prism-chart-wave { animation: none; transform: none; } }"}</style>
+      <p className="text-xs tracking-widest text-zinc-500">REVENUE OVER TIME</p><strong className="mt-2 block text-2xl text-white">$24,680</strong>
+      <svg viewBox="0 0 480 150" className="mt-5 w-full text-violet-300" role="img" aria-label="Revenue fluctuating over time"><g className="prism-chart-wave"><path d="M0 122 C32 112 50 78 82 88 S130 124 168 96 S215 36 252 58 S310 111 345 74 S405 35 480 22" fill="none" stroke="currentColor" strokeWidth="3" /></g></svg>
+    </section>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `svg`
+- ARIA roles: `img`
+- ARIA attributes: `aria-label`
+- Guidance: Charts and statistics need a text alternative (`role="img"` with `aria-label`, or a table); do not rely on color alone.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Statistics cards](./statistics-cards.md): Make the numbers that matter easy to scan at a glance.
+- [Activity feeds](./activity-feeds.md): A useful timeline of the small things moving your team forward.
+- [Data tables](./data-tables.md): Bring rows of real-world information into clear focus.
+- [Progress bars](./progress-bars.md): Show momentum with clear, unobtrusive progress indicators.
+
+---
+
+# Activity feeds
+
+A useful timeline of the small things moving your team forward.
+
+| | |
+| --- | --- |
+| Slug | `activity-feeds` |
+| Category | Dashboard |
+| Kind | `activity` |
+| Tags | timeline, updates, dashboard |
+| Live preview | `/components/activity-feeds` |
+
+## When to use
+
+Showing product data and activity. Prefer clear labels and units over decoration.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Activityfeeds() {
+  return (
+    <ol className="grid max-w-md divide-y divide-zinc-800 rounded-xl border border-zinc-800 bg-zinc-900 px-4">
+      <li className="flex items-center gap-3 py-4"><span className="grid size-8 place-items-center rounded-full bg-orange-200 text-xs text-zinc-900">AK</span><span className="text-sm text-white">Avery added a comment<small className="mt-1 block text-xs text-zinc-500">Homepage refresh · 8 min ago</small></span></li>
+      <li className="flex items-center gap-3 py-4"><span className="grid size-8 place-items-center rounded-full bg-sky-200 text-xs text-zinc-900">SL</span><span className="text-sm text-white">New project created<small className="mt-1 block text-xs text-zinc-500">Brand exploration · 2 hours ago</small></span></li>
+    </ol>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: none
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Charts and statistics need a text alternative (`role="img"` with `aria-label`, or a table); do not rely on color alone.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `orange` / `sky` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Statistics cards](./statistics-cards.md): Make the numbers that matter easy to scan at a glance.
+- [Charts](./charts.md): An understated area chart for trends that tell a story.
+- [Data tables](./data-tables.md): Bring rows of real-world information into clear focus.
+- [Progress bars](./progress-bars.md): Show momentum with clear, unobtrusive progress indicators.
+
+---
+
+# Data tables
+
+Bring rows of real-world information into clear focus.
+
+| | |
+| --- | --- |
+| Slug | `data-tables` |
+| Category | Dashboard |
+| Kind | `table` |
+| Tags | rows, columns, dashboard |
+| Live preview | `/components/data-tables` |
+
+## When to use
+
+Showing product data and activity. Prefer clear labels and units over decoration.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Datatables() {
+  return (
+    <div className="overflow-hidden rounded-xl border border-zinc-800 bg-zinc-900">
+      <style>{".prism-data-table tbody tr { animation: prism-data-row-in .48s ease both; } .prism-data-table tbody tr:nth-child(2) { animation-delay: .14s; } @keyframes prism-data-row-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } } @media (prefers-reduced-motion: reduce) { .prism-data-table tbody tr { animation: none; } }"}</style>
+      <table className="w-full table-fixed text-left text-xs text-zinc-300 prism-data-table"><caption className="sr-only">Projects and their current status</caption>
+        <thead className="text-zinc-500"><tr><th scope="col" className="w-[42%] p-2">PROJECT</th><th scope="col" className="w-[28%] p-2">STATUS</th><th scope="col" className="w-[22%] p-2">UPDATED</th><th scope="col" aria-label="Actions" className="w-[8%] p-1" /></tr></thead>
+        <tbody><tr className="border-t border-zinc-800"><td className="break-words p-2 text-white">Website refresh</td><td className="p-2"><span className="inline-flex max-w-full rounded-full bg-emerald-950 px-2 py-1 text-[10px] text-emerald-300">In progress</span></td><td className="break-words p-2 text-zinc-400">2 min ago</td><td className="p-1 text-center text-zinc-500">...</td></tr>
+        <tr className="border-t border-zinc-800"><td className="break-words p-2 text-white">Brand exploration</td><td className="p-2"><span className="inline-flex max-w-full rounded-full bg-violet-950 px-2 py-1 text-[10px] text-violet-300">In review</span></td><td className="break-words p-2 text-zinc-400">Yesterday</td><td className="p-1 text-center text-zinc-500">...</td></tr></tbody>
+      </table>
+    </div>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `table`
+- ARIA roles: none
+- ARIA attributes: `aria-label`
+- Guidance: Charts and statistics need a text alternative (`role="img"` with `aria-label`, or a table); do not rely on color alone.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `emerald` / `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Statistics cards](./statistics-cards.md): Make the numbers that matter easy to scan at a glance.
+- [Charts](./charts.md): An understated area chart for trends that tell a story.
+- [Activity feeds](./activity-feeds.md): A useful timeline of the small things moving your team forward.
+- [Progress bars](./progress-bars.md): Show momentum with clear, unobtrusive progress indicators.
+
+---
+
+# Progress bars
+
+Show momentum with clear, unobtrusive progress indicators.
+
+| | |
+| --- | --- |
+| Slug | `progress-bars` |
+| Category | Dashboard |
+| Kind | `progress` |
+| Tags | progress, status, metric |
+| Live preview | `/components/progress-bars` |
+
+## When to use
+
+Showing product data and activity. Prefer clear labels and units over decoration.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Progressbars() {
+  return (
+    <div className="grid max-w-sm gap-4"><span className="grid gap-2 text-sm text-zinc-300">Product launch<small className="h-2 overflow-hidden rounded-full bg-zinc-800"><i className="block h-full w-[68%] rounded-full bg-violet-400" /></small></span><span className="grid gap-2 text-sm text-zinc-300">Brand system<small className="h-2 overflow-hidden rounded-full bg-zinc-800"><i className="block h-full w-[92%] rounded-full bg-violet-400" /></small></span></div>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: none
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Charts and statistics need a text alternative (`role="img"` with `aria-label`, or a table); do not rely on color alone.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Statistics cards](./statistics-cards.md): Make the numbers that matter easy to scan at a glance.
+- [Charts](./charts.md): An understated area chart for trends that tell a story.
+- [Activity feeds](./activity-feeds.md): A useful timeline of the small things moving your team forward.
+- [Data tables](./data-tables.md): Bring rows of real-world information into clear focus.
+
+---
+
+# Timelines
+
+Present milestones and project history in readable sequence.
+
+| | |
+| --- | --- |
+| Slug | `timelines` |
+| Category | Dashboard |
+| Kind | `timeline` |
+| Tags | history, milestone, timeline |
+| Live preview | `/components/timelines` |
+
+## When to use
+
+Showing product data and activity. Prefer clear labels and units over decoration.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Timelines() {
+  return (
+    <ol className="grid max-w-sm gap-5 border-l border-zinc-700 pl-5"><li><strong className="text-sm text-white">Brief approved</strong><small className="mt-1 block text-xs text-zinc-500">Monday, 10:24 AM</small></li><li><strong className="text-sm text-white">Concepts shared</strong><small className="mt-1 block text-xs text-zinc-500">Wednesday, 3:10 PM</small></li></ol>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: none
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Charts and statistics need a text alternative (`role="img"` with `aria-label`, or a table); do not rely on color alone.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Statistics cards](./statistics-cards.md): Make the numbers that matter easy to scan at a glance.
+- [Charts](./charts.md): An understated area chart for trends that tell a story.
+- [Activity feeds](./activity-feeds.md): A useful timeline of the small things moving your team forward.
+- [Data tables](./data-tables.md): Bring rows of real-world information into clear focus.
+
+---
+
+# Kanban boards
+
+Keep work moving with a clear, flexible board of tasks.
+
+| | |
+| --- | --- |
+| Slug | `kanban-boards` |
+| Category | Dashboard |
+| Kind | `kanban` |
+| Tags | tasks, workflow, projects |
+| Live preview | `/components/kanban-boards` |
+
+## When to use
+
+Showing product data and activity. Prefer clear labels and units over decoration.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Kanbanboards() {
+  return (
+    <div className="grid max-w-3xl grid-cols-3 gap-3"><section className="rounded-lg bg-zinc-900 p-3"><h3 className="mb-3 text-xs tracking-widest text-zinc-400">TO DO</h3><article className="mb-2 rounded-md border border-zinc-800 bg-zinc-950 p-3 text-sm text-zinc-200">Outline project brief</article><article className="rounded-md border border-zinc-800 bg-zinc-950 p-3 text-sm text-zinc-200">Review references</article></section><section className="rounded-lg bg-zinc-900 p-3"><h3 className="mb-3 text-xs tracking-widest text-zinc-400">IN PROGRESS</h3><article className="rounded-md border border-zinc-800 bg-zinc-950 p-3 text-sm text-zinc-200">Build first concept</article></section><section className="rounded-lg bg-zinc-900 p-3"><h3 className="mb-3 text-xs tracking-widest text-zinc-400">DONE</h3><article className="rounded-md border border-zinc-800 bg-zinc-950 p-3 text-sm text-zinc-200">Kickoff meeting</article></section></div>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: none
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Charts and statistics need a text alternative (`role="img"` with `aria-label`, or a table); do not rely on color alone.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Statistics cards](./statistics-cards.md): Make the numbers that matter easy to scan at a glance.
+- [Charts](./charts.md): An understated area chart for trends that tell a story.
+- [Activity feeds](./activity-feeds.md): A useful timeline of the small things moving your team forward.
+- [Data tables](./data-tables.md): Bring rows of real-world information into clear focus.
+
+---
+
+# Notification panels
+
+Bring recent updates together in one quiet, useful panel.
+
+| | |
+| --- | --- |
+| Slug | `notification-panels` |
+| Category | Dashboard |
+| Kind | `notifications` |
+| Tags | inbox, updates, dashboard |
+| Live preview | `/components/notification-panels` |
+
+## When to use
+
+Showing product data and activity. Prefer clear labels and units over decoration.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Notificationpanels() {
+  return (
+    <section className="max-w-md divide-y divide-zinc-800 rounded-xl border border-zinc-800 bg-zinc-900 p-4"><h2 className="mb-2 text-sm font-medium text-white">Notifications</h2><article className="flex gap-3 py-3 text-sm text-zinc-200"><span className="grid size-8 place-items-center rounded-full bg-orange-200 text-xs text-zinc-900">AK</span><span>Avery mentioned you<small className="mt-1 block text-xs text-zinc-500">In Website refresh · 8 min ago</small></span></article><article className="flex gap-3 py-3 text-sm text-zinc-200"><span className="grid size-8 place-items-center rounded-full bg-sky-200 text-xs text-zinc-900">SL</span><span>A review is ready<small className="mt-1 block text-xs text-zinc-500">Brand exploration · 2 hours ago</small></span></article></section>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: none
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Charts and statistics need a text alternative (`role="img"` with `aria-label`, or a table); do not rely on color alone.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `orange` / `sky` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Statistics cards](./statistics-cards.md): Make the numbers that matter easy to scan at a glance.
+- [Charts](./charts.md): An understated area chart for trends that tell a story.
+- [Activity feeds](./activity-feeds.md): A useful timeline of the small things moving your team forward.
+- [Data tables](./data-tables.md): Bring rows of real-world information into clear focus.
+
+---
+
+# Empty states
+
+Turn a blank space into a clear, encouraging next step.
+
+| | |
+| --- | --- |
+| Slug | `empty-states` |
+| Category | Dashboard |
+| Kind | `empty-state` |
+| Tags | onboarding, zero data, guidance |
+| Live preview | `/components/empty-states` |
+
+## When to use
+
+Showing product data and activity. Prefer clear labels and units over decoration.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Emptystates() {
+  return (
+    <section className="grid max-w-sm justify-items-center rounded-xl border border-dashed border-zinc-700 bg-zinc-900/60 p-8 text-center">
+      <span className="grid size-11 place-items-center rounded-xl bg-violet-400/10 text-violet-300">▧</span>
+      <h2 className="mt-4 text-base font-medium text-white">Nothing here just yet.</h2>
+      <p className="mt-2 text-sm leading-5 text-zinc-400">Start a project to bring your next good idea to life.</p>
+      <button className="mt-5 rounded-lg bg-violet-300 px-4 py-2 text-sm font-medium text-zinc-950">Create a project</button>
+    </section>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `button`
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Charts and statistics need a text alternative (`role="img"` with `aria-label`, or a table); do not rely on color alone.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Statistics cards](./statistics-cards.md): Make the numbers that matter easy to scan at a glance.
+- [Charts](./charts.md): An understated area chart for trends that tell a story.
+- [Activity feeds](./activity-feeds.md): A useful timeline of the small things moving your team forward.
+- [Data tables](./data-tables.md): Bring rows of real-world information into clear focus.
+
+---
+
+# Animated buttons
+
+Subtle motion that makes a familiar interaction feel delightful.
+
+| | |
+| --- | --- |
+| Slug | `animated-buttons` |
+| Category | Animations |
+| Kind | `animated-button` |
+| Tags | motion, hover, button |
+| Live preview | `/components/animated-buttons` |
+
+## When to use
+
+Motion and loading states that support the interface rather than decorate it.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Animatedbuttons() {
+  return (
+    <button className="group inline-flex items-center gap-2 rounded-full bg-violet-300 px-5 py-3 text-sm font-medium text-zinc-950 transition hover:-translate-y-0.5 hover:bg-violet-200">
+      <span>Let’s build something</span><span className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1">↗</span>
+    </button>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `button`
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Respect `prefers-reduced-motion` (Tailwind: `motion-reduce:`) and keep loading states announced with `role="status"`.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Hover effects](./hover-effects.md): A little depth and response when a card catches the cursor.
+- [Loading animations](./loading-animations.md): A calm, lightweight indicator while something is on its way.
+- [Gradient effects](./gradient-effects.md): A soft, shifting color accent without the visual noise.
+- [Background animations](./background-animations.md): A slow-moving ambient glow for moments that need a little magic.
+
+---
+
+# Hover effects
+
+A little depth and response when a card catches the cursor.
+
+| | |
+| --- | --- |
+| Slug | `hover-effects` |
+| Category | Animations |
+| Kind | `hover` |
+| Tags | motion, card, interaction |
+| Live preview | `/components/hover-effects` |
+
+## When to use
+
+Motion and loading states that support the interface rather than decorate it.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Hovereffects() {
+  return (
+    <article className="group max-w-sm rounded-xl border border-zinc-800 bg-zinc-900 p-6 transition duration-300 hover:-translate-y-1 hover:border-violet-400/50 hover:shadow-xl">
+      <p className="text-xs uppercase tracking-widest text-zinc-500">A little inspiration</p>
+      <h2 className="mt-8 font-serif text-3xl text-white">Make room for<br />the unexpected.</h2>
+      <a href="/collection" className="mt-7 inline-flex items-center gap-2 text-sm text-violet-300">Explore the collection <span className="transition-transform group-hover:translate-x-1">→</span></a>
+    </article>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: `a`
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Respect `prefers-reduced-motion` (Tailwind: `motion-reduce:`) and keep loading states announced with `role="status"`.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Animated buttons](./animated-buttons.md): Subtle motion that makes a familiar interaction feel delightful.
+- [Loading animations](./loading-animations.md): A calm, lightweight indicator while something is on its way.
+- [Gradient effects](./gradient-effects.md): A soft, shifting color accent without the visual noise.
+- [Background animations](./background-animations.md): A slow-moving ambient glow for moments that need a little magic.
+
+---
+
+# Loading animations
+
+A calm, lightweight indicator while something is on its way.
+
+| | |
+| --- | --- |
+| Slug | `loading-animations` |
+| Category | Animations |
+| Kind | `loading` |
+| Tags | spinner, progress, motion |
+| Live preview | `/components/loading-animations` |
+
+## When to use
+
+Motion and loading states that support the interface rather than decorate it.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Loadinganimations() {
+  return (
+    <div role="status" className="flex items-center gap-3 text-sm text-zinc-400">
+      <span className="size-5 animate-spin rounded-full border-2 border-zinc-700 border-t-violet-300" />
+      <span>Finding your next idea...</span>
+    </div>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: none
+- ARIA roles: `status`
+- ARIA attributes: none
+- Guidance: Respect `prefers-reduced-motion` (Tailwind: `motion-reduce:`) and keep loading states announced with `role="status"`.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Animated buttons](./animated-buttons.md): Subtle motion that makes a familiar interaction feel delightful.
+- [Hover effects](./hover-effects.md): A little depth and response when a card catches the cursor.
+- [Gradient effects](./gradient-effects.md): A soft, shifting color accent without the visual noise.
+- [Background animations](./background-animations.md): A slow-moving ambient glow for moments that need a little magic.
+
+---
+
+# Gradient effects
+
+A soft, shifting color accent without the visual noise.
+
+| | |
+| --- | --- |
+| Slug | `gradient-effects` |
+| Category | Animations |
+| Kind | `gradient` |
+| Tags | color, motion, background |
+| Live preview | `/components/gradient-effects` |
+
+## When to use
+
+Motion and loading states that support the interface rather than decorate it.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Gradienteffects() {
+  return (
+    <div className="relative grid min-h-48 max-w-sm content-center overflow-hidden rounded-xl bg-gradient-to-br from-violet-300 via-fuchsia-200 to-orange-100 p-6 text-zinc-900">
+      <span className="text-xs tracking-widest">COLOR STUDY 01</span>
+      <strong className="mt-5 font-serif text-4xl leading-none">Quiet<br />confidence.</strong>
+      <span className="absolute bottom-4 right-5 text-xs">IRIS · 04 / 08</span>
+    </div>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: none
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Respect `prefers-reduced-motion` (Tailwind: `motion-reduce:`) and keep loading states announced with `role="status"`.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` / `orange` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Animated buttons](./animated-buttons.md): Subtle motion that makes a familiar interaction feel delightful.
+- [Hover effects](./hover-effects.md): A little depth and response when a card catches the cursor.
+- [Loading animations](./loading-animations.md): A calm, lightweight indicator while something is on its way.
+- [Background animations](./background-animations.md): A slow-moving ambient glow for moments that need a little magic.
+
+---
+
+# Background animations
+
+A slow-moving ambient glow for moments that need a little magic.
+
+| | |
+| --- | --- |
+| Slug | `background-animations` |
+| Category | Animations |
+| Kind | `background` |
+| Tags | ambient, motion, glow |
+| Live preview | `/components/background-animations` |
+
+## When to use
+
+Motion and loading states that support the interface rather than decorate it.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Backgroundanimations() {
+  return (
+    <div className="relative isolate grid min-h-48 max-w-md content-center overflow-hidden rounded-xl border border-zinc-800 bg-zinc-950 p-6">
+      <span className="absolute -right-10 -top-20 -z-10 size-56 rounded-full bg-violet-500/30 blur-3xl" />
+      <p className="text-xs tracking-widest text-violet-200">A MOMENT OF CALM</p>
+      <strong className="mt-4 font-serif text-3xl leading-tight text-white">Take a breath.<br />Then make something.</strong>
+      <span className="mt-3 text-xs text-zinc-400">A little space to think clearly.</span>
+    </div>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: none
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Respect `prefers-reduced-motion` (Tailwind: `motion-reduce:`) and keep loading states announced with `role="status"`.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Animated buttons](./animated-buttons.md): Subtle motion that makes a familiar interaction feel delightful.
+- [Hover effects](./hover-effects.md): A little depth and response when a card catches the cursor.
+- [Loading animations](./loading-animations.md): A calm, lightweight indicator while something is on its way.
+- [Gradient effects](./gradient-effects.md): A soft, shifting color accent without the visual noise.
+
+---
+
+# Skeleton loaders
+
+Preserve layout while content arrives without a jarring shift.
+
+| | |
+| --- | --- |
+| Slug | `skeleton-loaders` |
+| Category | Animations |
+| Kind | `skeleton` |
+| Tags | loading, placeholder, motion |
+| Live preview | `/components/skeleton-loaders` |
+
+## When to use
+
+Motion and loading states that support the interface rather than decorate it.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Skeletonloaders() {
+  return (
+    <div className="flex max-w-sm animate-pulse items-center gap-3 rounded-xl border border-zinc-800 p-4"><span className="size-10 rounded-full bg-zinc-800" /><span className="grid flex-1 gap-2"><i className="h-3 w-2/3 rounded bg-zinc-800" /><i className="h-2 w-1/2 rounded bg-zinc-800" /></span></div>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: none
+- ARIA roles: none
+- ARIA attributes: none
+- Guidance: Respect `prefers-reduced-motion` (Tailwind: `motion-reduce:`) and keep loading states announced with `role="status"`.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Animated buttons](./animated-buttons.md): Subtle motion that makes a familiar interaction feel delightful.
+- [Hover effects](./hover-effects.md): A little depth and response when a card catches the cursor.
+- [Loading animations](./loading-animations.md): A calm, lightweight indicator while something is on its way.
+- [Gradient effects](./gradient-effects.md): A soft, shifting color accent without the visual noise.
+
+---
+
+# Marquee text
+
+A gentle moving text ribbon for a touch of ambient motion.
+
+| | |
+| --- | --- |
+| Slug | `marquee-text` |
+| Category | Animations |
+| Kind | `marquee` |
+| Tags | motion, ticker, type |
+| Live preview | `/components/marquee-text` |
+
+## When to use
+
+Motion and loading states that support the interface rather than decorate it.
+
+## Requirements
+
+- React 19 and TypeScript
+- Tailwind CSS 4 (all styling is utility classes; there is no extra CSS to copy)
+- No state or extra dependencies: the example is a pure presentational component.
+
+## Code
+
+```tsx
+export function Marqueetext() {
+  return (
+    <div className="overflow-hidden border-y border-zinc-800 py-4 text-xs tracking-[.2em] text-violet-200"><div className="flex w-max animate-[marquee_18s_linear_infinite] gap-8"><span>MAKE SOMETHING GOOD ✳ KEEP IT THOUGHTFUL ✳</span><span aria-hidden="true">MAKE SOMETHING GOOD ✳ KEEP IT THOUGHTFUL ✳</span></div></div>
+  );
+}
+```
+
+## Structure and accessibility
+
+- Elements used: none
+- ARIA roles: none
+- ARIA attributes: `aria-hidden`
+- Guidance: Respect `prefers-reduced-motion` (Tailwind: `motion-reduce:`) and keep loading states announced with `role="status"`.
+
+## Customizing
+
+- Colors use Tailwind's `zinc` neutrals with a `violet` accent. Swap the palette name to re-theme it; keep the shade numbers to preserve contrast.
+- Corner radius comes from the `rounded-*` classes. The preview on the site lets you try an accent color, radius, and light/dark theme before you copy.
+- Prefer editing classes in place over wrapping the component in overrides.
+
+## Related
+
+- [Animated buttons](./animated-buttons.md): Subtle motion that makes a familiar interaction feel delightful.
+- [Hover effects](./hover-effects.md): A little depth and response when a card catches the cursor.
+- [Loading animations](./loading-animations.md): A calm, lightweight indicator while something is on its way.
+- [Gradient effects](./gradient-effects.md): A soft, shifting color accent without the visual noise.
+
+---
+
+# Studio dashboard
+
+A calm home for your team's work, metrics, and recent activity.
+
+| | |
+| --- | --- |
+| Slug | `studio-dashboard` |
+| Category | Dashboard |
+| Kind | `dashboard` |
+| Tags | Analytics, Workspace |
+| Live preview | `/templates/studio-dashboard` |
+
+## Requirements
+
+- React 19, TypeScript and Tailwind CSS 4.
+- A full-page layout: render it as the page's main content and replace the placeholder copy and links with your own.
+
+## Code
+
+```tsx
+export function StudiodashboardTemplate() {
+  return (
+    <div className="grid min-h-screen grid-cols-[220px_1fr] bg-zinc-950 text-white">
+      <aside className="border-r border-zinc-800 p-5">Workspace<nav className="mt-8 grid gap-2 text-sm text-zinc-400"><a href="/overview">Overview</a><a href="/projects">Projects</a><a href="/settings">Settings</a></nav></aside>
+      <main className="p-8"><p className="text-xs text-zinc-500">TUESDAY, MAY 21, 2025</p><h1 className="mt-2 text-2xl">Good morning, Jordan ✳</h1><p className="mt-2 text-sm text-zinc-400">Here’s what’s happening across your studio.</p>
+        <section className="mt-7 grid gap-4 sm:grid-cols-3">{["$48,294", "24", "08"].map((value) => <article key={value} className="rounded-xl border border-zinc-800 bg-zinc-900 p-5"><p className="text-xs text-zinc-500">OVERVIEW</p><strong className="mt-3 block text-2xl">{value}</strong></article>)}</section>
+      </main>
+    </div>
+  );
+}
+```
+
+---
+
+# Northstar
+
+An editorial landing page for a product with a clear point of view.
+
+| | |
+| --- | --- |
+| Slug | `northstar-saas` |
+| Category | SaaS landing page |
+| Kind | `landing` |
+| Tags | Marketing, SaaS |
+| Live preview | `/templates/northstar-saas` |
+
+## Requirements
+
+- React 19, TypeScript and Tailwind CSS 4.
+- A full-page layout: render it as the page's main content and replace the placeholder copy and links with your own.
+
+## Code
+
+```tsx
+export function NorthstarTemplate() {
+  return (
+    <main className="bg-[#e6e1d5] text-zinc-900">
+      <header className="flex items-center justify-between border-b border-zinc-400/50 px-8 py-5"><a href="/" className="font-serif text-xl">northstar.</a><nav className="flex gap-6 text-sm"><a href="#approach">Approach</a><a href="#stories">Stories</a></nav><a href="mailto:hello@northstar.studio">Let’s talk ↗</a></header>
+      <section className="px-8 py-24"><p className="text-xs tracking-widest">INDEPENDENT DIGITAL STUDIO</p><h1 className="mt-6 font-serif text-6xl">Ideas that<br />find their <em>people.</em></h1><p className="mt-5 max-w-md text-sm leading-6">We make thoughtful things for a world that needs more of them.</p><a href="#approach" className="mt-7 inline-block rounded-full border border-zinc-700 px-5 py-3 text-sm">Explore our work →</a></section>
+      <section id="approach" className="grid gap-8 border-t border-zinc-400/50 px-8 py-12 md:grid-cols-3">Thoughtful strategy · Considered design · The good kind of details</section>
+    </main>
+  );
+}
+```
+
+---
+
+# Quiet sign in
+
+A focused, welcoming entry point for your next product.
+
+| | |
+| --- | --- |
+| Slug | `quiet-signin` |
+| Category | Authentication |
+| Kind | `auth` |
+| Tags | Auth, Minimal |
+| Live preview | `/templates/quiet-signin` |
+
+## Requirements
+
+- React 19, TypeScript and Tailwind CSS 4.
+- A full-page layout: render it as the page's main content and replace the placeholder copy and links with your own.
+
+## Code
+
+```tsx
+export function QuietsigninTemplate() {
+  return (
+    <main className="grid min-h-screen bg-zinc-950 text-white md:grid-cols-2">
+      <section className="flex flex-col justify-between bg-violet-950/30 p-10"><a href="/" className="text-sm">◈ &nbsp; SOMETHING GOOD</a><div><h1 className="font-serif text-5xl">A quieter place<br />to do your <em>best work.</em></h1><p className="mt-5 max-w-sm text-sm leading-6 text-zinc-400">A little more space for the thoughts that matter.</p></div><small className="text-xs text-zinc-500">GOOD WORK, WELL MADE.</small></section>
+      <section className="grid place-items-center p-8"><form className="grid w-full max-w-sm gap-4"><h2 className="text-2xl">Welcome back</h2><p className="text-sm text-zinc-400">Let’s pick up right where you left off.</p><input type="email" placeholder="Email address" className="rounded-lg border border-zinc-700 bg-transparent px-3 py-3" /><input type="password" placeholder="Password" className="rounded-lg border border-zinc-700 bg-transparent px-3 py-3" /><button className="rounded-lg bg-violet-300 py-3 text-sm font-medium text-zinc-950">Sign in →</button></form></section>
+    </main>
+  );
+}
+```
+
+---
+
+# Clear pricing
+
+A transparent pricing page that helps customers choose with confidence.
+
+| | |
+| --- | --- |
+| Slug | `clear-pricing` |
+| Category | Pricing |
+| Kind | `pricing` |
+| Tags | Plans, Conversion |
+| Live preview | `/templates/clear-pricing` |
+
+## Requirements
+
+- React 19, TypeScript and Tailwind CSS 4.
+- A full-page layout: render it as the page's main content and replace the placeholder copy and links with your own.
+
+## Code
+
+```tsx
+export function ClearpricingTemplate() {
+  return (
+    <main className="bg-[#f0ede6] px-8 py-10 text-zinc-900">
+      <header className="flex items-center justify-between"><a href="/" className="font-serif text-xl">commonground</a><nav className="flex gap-6 text-sm"><a href="#plans">Plans</a><a href="#faq">FAQ</a></nav></header>
+      <section className="mx-auto max-w-2xl py-16 text-center"><p className="text-xs tracking-widest">MADE FOR SMALL TEAMS</p><h1 className="mt-5 font-serif text-5xl">Simple plans.<br />Serious <em>momentum.</em></h1><p className="mt-4 text-sm">Everything you need to do your best work.</p></section>
+      <section id="plans" className="mx-auto grid max-w-5xl gap-4 md:grid-cols-3">{["STARTER", "STUDIO", "COLLECTIVE"].map((plan) => <article key={plan} className="rounded-xl border border-zinc-300 bg-white p-6"><p className="text-xs tracking-widest">{plan}</p><h2 className="mt-4 font-serif text-3xl">$24 <small className="text-sm">/ seat / month</small></h2><button className="mt-5 w-full rounded-lg bg-zinc-900 py-3 text-sm text-white">Get started →</button></article>)}</section>
+    </main>
+  );
+}
+```
+
+---
+
+# Atelier portfolio
+
+A tactile creative portfolio for showing selected work and thoughtful process.
+
+| | |
+| --- | --- |
+| Slug | `atelier-portfolio` |
+| Category | Portfolio |
+| Kind | `portfolio` |
+| Tags | Creative, Editorial |
+| Live preview | `/templates/atelier-portfolio` |
+
+## Requirements
+
+- React 19, TypeScript and Tailwind CSS 4.
+- A full-page layout: render it as the page's main content and replace the placeholder copy and links with your own.
+
+## Code
+
+```tsx
+export function AtelierportfolioTemplate() {
+  return (
+    <main className="min-h-screen bg-[#ded7c8] text-stone-900">
+      <header className="flex items-center justify-between px-8 py-6"><a href="/" className="font-serif text-2xl">Mara Studio</a><nav className="flex gap-6 text-sm"><a href="#work">Work</a><a href="#about">About</a></nav></header>
+      <section className="px-8 pb-16 pt-20"><p className="text-xs tracking-widest">INDEPENDENT DESIGN STUDIO</p><h1 className="mt-6 max-w-3xl font-serif text-6xl leading-tight">Objects, identities, and spaces with a point of view.</h1></section>
+      <section id="work" className="grid gap-5 px-8 md:grid-cols-2">{["Hinterland", "Still Life", "Common Form"].map((project) => <article key={project} className="aspect-[4/3] rounded-sm bg-stone-500/20 p-6"><span className="text-xs tracking-widest">SELECTED PROJECT</span><h2 className="mt-3 font-serif text-3xl">{project}</h2></article>)}</section>
+    </main>
+  );
+}
+```
+
+---
+
+# Fieldstore
+
+A refined storefront for products that deserve room to tell their story.
+
+| | |
+| --- | --- |
+| Slug | `fieldstore-commerce` |
+| Category | E-commerce |
+| Kind | `commerce` |
+| Tags | Shop, Retail |
+| Live preview | `/templates/fieldstore-commerce` |
+
+## Requirements
+
+- React 19, TypeScript and Tailwind CSS 4.
+- A full-page layout: render it as the page's main content and replace the placeholder copy and links with your own.
+
+## Code
+
+```tsx
+export function FieldstoreTemplate() {
+  return (
+    <main className="min-h-screen bg-[#f3f0e8] text-stone-900">
+      <header className="flex items-center justify-between border-b border-stone-300 px-8 py-5"><a href="/" className="font-serif text-xl">fieldstore</a><nav className="flex gap-5 text-sm"><a href="#shop">Shop</a><a href="#journal">Journal</a><button>Bag (0)</button></nav></header>
+      <section className="px-8 py-14"><p className="text-xs tracking-widest">THE EVERYDAY COLLECTION</p><h1 className="mt-4 font-serif text-5xl">Made for daily rituals.</h1></section>
+      <section id="shop" className="grid gap-5 px-8 md:grid-cols-3">{[["Stoneware Cup", "$38"], ["Linen Throw", "$84"], ["Field Notes", "$16"]].map(([name, price]) => <article key={name}><div className="aspect-square bg-stone-300" /><h2 className="mt-4 font-serif text-xl">{name}</h2><p className="text-sm text-stone-600">{price}</p></article>)}</section>
+    </main>
+  );
+}
+```
+
+---
+
+# The Sunday Edit
+
+An inviting journal for essays, field notes, and considered recommendations.
+
+| | |
+| --- | --- |
+| Slug | `the-sunday-edit` |
+| Category | Editorial |
+| Kind | `editorial` |
+| Tags | Blog, Magazine |
+| Live preview | `/templates/the-sunday-edit` |
+
+## Requirements
+
+- React 19, TypeScript and Tailwind CSS 4.
+- A full-page layout: render it as the page's main content and replace the placeholder copy and links with your own.
+
+## Code
+
+```tsx
+export function TheSundayEditTemplate() {
+  return (
+    <main className="min-h-screen bg-[#eeeae1] text-stone-900">
+      <header className="flex items-center justify-between border-b border-stone-400 px-8 py-6"><a href="/" className="font-serif text-2xl">The Sunday Edit</a><nav className="flex gap-5 text-sm"><a href="#stories">Stories</a><a href="#culture">Culture</a><button>Subscribe</button></nav></header>
+      <section id="stories" className="grid gap-10 px-8 py-16 md:grid-cols-[1.4fr_.6fr]"><article><p className="text-xs tracking-widest">PLACES · ISSUE 18</p><h1 className="mt-5 max-w-2xl font-serif text-6xl">A slower weekend by the water.</h1><p className="mt-5 max-w-xl text-sm leading-6">Notes on a coastal town, good company, and learning to leave room in the itinerary.</p></article><aside className="border-l border-stone-400 pl-8"><p className="text-xs tracking-widest">FROM THE EDITORS</p>{["The shape of a good room", "Five things worth keeping", "A letter from Lisbon"].map((title) => <a key={title} className="mt-5 block border-b border-stone-300 pb-5 font-serif text-xl" href="#">{title}</a>)}</aside></section>
+    </main>
+  );
+}
+```
+
+---
+
+# Early access
+
+A warm launch page that turns anticipation into an engaged early audience.
+
+| | |
+| --- | --- |
+| Slug | `early-access` |
+| Category | Waitlist |
+| Kind | `waitlist` |
+| Tags | Launch, Signup |
+| Live preview | `/templates/early-access` |
+
+## Requirements
+
+- React 19, TypeScript and Tailwind CSS 4.
+- A full-page layout: render it as the page's main content and replace the placeholder copy and links with your own.
+
+## Code
+
+```tsx
+export function EarlyaccessTemplate() {
+  return (
+    <main className="grid min-h-screen place-items-center bg-[#17151c] px-6 text-white">
+      <section className="max-w-xl text-center"><p className="text-xs tracking-[.2em] text-violet-200">COMING SOON</p><h1 className="mt-6 font-serif text-6xl leading-none">Make more room for <em>good work.</em></h1><p className="mx-auto mt-6 max-w-md text-sm leading-6 text-zinc-400">A calmer place to plan, create, and share with the people who matter.</p><form className="mx-auto mt-8 flex max-w-md gap-2"><input required type="email" placeholder="you@company.com" className="min-w-0 flex-1 rounded-lg border border-zinc-700 bg-zinc-900 px-4 py-3 text-sm" /><button className="rounded-lg bg-violet-300 px-5 py-3 text-sm font-medium text-zinc-950">Join waitlist</button></form></section>
+    </main>
+  );
+}
+```
+
+---
+
+# Fieldnotes Summit
+
+A lively, editorial home for a gathering of curious people and good ideas.
+
+| | |
+| --- | --- |
+| Slug | `fieldnotes-summit` |
+| Category | Event |
+| Kind | `event` |
+| Tags | Conference, Schedule |
+| Live preview | `/templates/fieldnotes-summit` |
+
+## Requirements
+
+- React 19, TypeScript and Tailwind CSS 4.
+- A full-page layout: render it as the page's main content and replace the placeholder copy and links with your own.
+
+## Code
+
+```tsx
+export function FieldnotesSummitTemplate() {
+  return (
+    <main className="min-h-screen bg-[#f0eee7] text-zinc-900">
+      <header className="flex items-center justify-between border-b border-zinc-300 px-8 py-5"><a href="/" className="font-serif text-xl">FIELDNOTES <small>/ SUMMIT 2026</small></a><nav className="flex gap-6 text-sm"><a href="#speakers">Speakers</a><a href="#schedule">Schedule</a><a href="#tickets">Tickets</a></nav></header>
+      <section className="px-8 py-20"><p className="text-xs tracking-widest">SEPTEMBER 18–19 · COPENHAGEN</p><h1 className="mt-6 font-serif text-6xl">Better questions.<br /><em>Brighter futures.</em></h1><p className="mt-5 text-sm">Two days for the people shaping what comes next.</p><a id="tickets" href="#schedule" className="mt-7 inline-block rounded-lg bg-zinc-900 px-5 py-3 text-sm text-white">Save your seat ↗</a></section>
+      <section id="schedule" className="grid gap-4 border-t border-zinc-300 px-8 py-8 md:grid-cols-3">{["A more human internet", "Making space for better ideas", "The things we build together"].map((talk) => <article key={talk} className="border-l border-violet-400 pl-4"><p className="text-xs text-zinc-500">09:30 · MAIN STAGE</p><h2 className="mt-2 font-serif text-xl">{talk}</h2></article>)}</section>
+    </main>
+  );
+}
+```
+
+---
+
+# Olive & Oak
+
+A welcoming restaurant site for seasonal menus and memorable evenings.
+
+| | |
+| --- | --- |
+| Slug | `olive-and-oak` |
+| Category | Restaurant |
+| Kind | `restaurant` |
+| Tags | Dining, Reservations |
+| Live preview | `/templates/olive-and-oak` |
+
+## Requirements
+
+- React 19, TypeScript and Tailwind CSS 4.
+- A full-page layout: render it as the page's main content and replace the placeholder copy and links with your own.
+
+## Code
+
+```tsx
+export function OliveOakTemplate() {
+  return (
+    <main className="min-h-screen bg-[#f1eee5] text-stone-900">
+      <header className="flex items-center justify-between border-b border-stone-300 px-8 py-5"><a href="/" className="font-serif text-xl">OLIVE <span>&</span> OAK</a><nav className="flex gap-5 text-sm"><a href="#menu">Our menu</a><a href="#story">Our story</a><a href="#reserve">Reservations</a></nav></header>
+      <section className="px-8 py-20"><p className="text-xs tracking-widest">SEASONAL COOKING · COPENHAGEN</p><h1 className="mt-5 font-serif text-6xl">A good table<br />brings us <em>together.</em></h1><p className="mt-5 text-sm text-stone-600">Ingredients from nearby. A little fire. Plenty of time.</p><a id="reserve" href="mailto:hello@oliveandoak.example" className="mt-7 inline-block rounded-full border border-stone-500 px-5 py-3 text-sm">Book your evening ↗</a></section>
+      <section id="menu" className="border-t border-stone-300 px-8 py-8"><p className="text-xs tracking-widest">TONIGHT’S FAVORITES</p>{[["Charred carrots", "Hazelnut, herbs, cultured cream", "$16"], ["Roast chicken", "Lemon, garden greens, pan jus", "$29"]].map(([dish, note, price]) => <article key={dish} className="flex justify-between border-b border-stone-300 py-4"><span><strong className="font-serif text-lg">{dish}</strong><small className="mt-1 block text-xs text-stone-600">{note}</small></span><span>{price}</span></article>)}</section>
+    </main>
+  );
+}
+```
+
+---
+
+# Learn at your pace
+
+A clear course landing page that turns a big skill into a practical next step.
+
+| | |
+| --- | --- |
+| Slug | `learn-at-your-pace` |
+| Category | Online course |
+| Kind | `course` |
+| Tags | Education, Learning |
+| Live preview | `/templates/learn-at-your-pace` |
+
+## Requirements
+
+- React 19, TypeScript and Tailwind CSS 4.
+- A full-page layout: render it as the page's main content and replace the placeholder copy and links with your own.
+
+## Code
+
+```tsx
+export function LearnatyourpaceTemplate() {
+  return (
+    <main className="min-h-screen bg-[#eeeaf2] text-zinc-900">
+      <header className="flex items-center justify-between border-b border-violet-200 px-8 py-5"><a href="/" className="text-xs font-semibold tracking-widest">COMMON SCHOOL</a><nav className="flex gap-5 text-sm"><a href="#curriculum">Curriculum</a><a href="#instructor">Instructor</a></nav></header>
+      <section className="grid gap-10 px-8 py-16 md:grid-cols-[1.2fr_.8fr]"><div><p className="text-xs tracking-widest">THE PRACTICE OF CREATIVE WORK · 6 WEEKS</p><h1 className="mt-5 font-serif text-6xl">Make your next<br />big idea <em>happen.</em></h1><p className="mt-5 max-w-lg text-sm leading-6 text-zinc-600">A practical course for moving from a spark to something real, one good step at a time.</p><a href="#curriculum" className="mt-7 inline-block rounded-lg bg-violet-900 px-5 py-3 text-sm text-white">Join the next cohort →</a></div><aside className="grid content-center rounded-2xl bg-violet-200 p-8"><p className="text-xs tracking-widest">01 — 06</p><strong className="mt-6 font-serif text-4xl">From rough thought to <em>real work.</em></strong><small className="mt-6 text-xs tracking-widest">SELF-PACED · START ANYTIME</small></aside></section>
+      <section id="curriculum" className="grid gap-3 px-8 pb-12">{["Find the real question", "Make a small first version", "Share it, learn, refine"].map((lesson, index) => <article key={lesson} className="flex items-center gap-4 border-t border-violet-200 py-4"><span className="text-xs text-violet-700">0{index + 1}</span><strong className="font-serif text-lg">{lesson}</strong></article>)}</section>
+    </main>
+  );
+}
+```
+
+---
+
+# Orbit
+
+A focused product introduction with a crisp story and clear feature highlights.
+
+| | |
+| --- | --- |
+| Slug | `orbit-product` |
+| Category | Product launch |
+| Kind | `product` |
+| Tags | Product, Launch |
+| Live preview | `/templates/orbit-product` |
+
+## Requirements
+
+- React 19, TypeScript and Tailwind CSS 4.
+- A full-page layout: render it as the page's main content and replace the placeholder copy and links with your own.
+
+## Code
+
+```tsx
+export function OrbitTemplate() {
+  return (
+    <main className="min-h-screen bg-[#f3f1ec] text-zinc-900">
+      <header className="flex items-center justify-between border-b border-zinc-200 px-8 py-5"><a href="/" className="font-semibold"><span className="text-violet-600">◉</span> orbit</a><nav className="flex gap-5 text-sm"><a href="#features">Product</a><a href="#stories">Stories</a><a href="#early-access">Get early access</a></nav></header>
+      <section className="px-8 py-16 text-center"><p className="text-xs tracking-widest">LESS SCATTER. MORE SIGNAL.</p><h1 className="mt-5 font-serif text-6xl">Your team’s work,<br />in <em>one orbit.</em></h1><p className="mx-auto mt-5 max-w-md text-sm leading-6 text-zinc-600">Bring plans, conversations, and next steps into a calmer shared space.</p><a id="early-access" href="mailto:hello@orbit.example" className="mt-7 inline-block rounded-lg bg-zinc-900 px-5 py-3 text-sm text-white">Meet Orbit ↗</a></section>
+      <section id="features" className="mx-auto grid max-w-4xl gap-3 px-8 pb-12 md:grid-cols-3">{["See the whole picture", "Keep good work moving", "Make space to focus"].map((feature, index) => <article key={feature} className="rounded-xl border border-zinc-200 bg-white p-5"><span className="text-xs text-violet-600">0{index + 1}</span><h2 className="mt-8 font-medium">{feature}</h2></article>)}</section>
+    </main>
+  );
+}
+```
+
+---
+
+# Small Hours
+
+A calm launch page for an app that helps make room for better daily habits.
+
+| | |
+| --- | --- |
+| Slug | `small-hours-app` |
+| Category | Mobile app |
+| Kind | `mobile-app` |
+| Tags | Mobile, Wellness |
+| Live preview | `/templates/small-hours-app` |
+
+## Requirements
+
+- React 19, TypeScript and Tailwind CSS 4.
+- A full-page layout: render it as the page's main content and replace the placeholder copy and links with your own.
+
+## Code
+
+```tsx
+export function SmallHoursTemplate() {
+  return (
+    <main className="min-h-screen bg-[#171823] text-white">
+      <header className="flex items-center justify-between border-b border-white/10 px-8 py-5"><a href="/" className="font-medium">◒ small hours</a><nav className="flex gap-6 text-sm text-zinc-300"><a href="#rituals">Our approach</a><a href="#app">The app</a></nav><a href="#early-access" className="rounded-full bg-violet-200 px-4 py-2 text-sm text-zinc-900">Get the app</a></header>
+      <section className="grid items-center gap-12 px-8 py-20 md:grid-cols-2"><div><p className="text-xs tracking-widest text-violet-200">A LITTLE SPACE FOR YOU</p><h1 className="mt-6 font-serif text-6xl">Find your<br /><em>own rhythm.</em></h1><p className="mt-5 max-w-md text-sm leading-6 text-zinc-300">Gentle routines for a fuller, calmer day. Start small and make the space your own.</p><form id="early-access" className="mt-7 flex max-w-md gap-2"><input required type="email" placeholder="Email address" className="min-w-0 flex-1 rounded-lg border border-white/20 bg-white/5 px-4 py-3 text-sm" /><button className="rounded-lg bg-violet-200 px-4 py-3 text-sm text-zinc-900">Get early access →</button></form></div><aside className="mx-auto w-full max-w-xs rounded-[2rem] border border-white/15 bg-[#222330] p-6"><p className="text-xs text-violet-200">MONDAY · A FRESH START</p><h2 className="mt-8 font-serif text-3xl">Take today one breath at a time.</h2><p className="mt-8 rounded-xl bg-white/5 p-4 text-sm">✓ &nbsp; Step outside <span className="block pl-6 text-xs text-zinc-400">Five minutes is enough</span></p></aside></section>
+      <section id="rituals" className="grid gap-4 border-t border-white/10 px-8 py-10 md:grid-cols-3">{["Start where you are", "Keep it gentle", "Notice the difference"].map((item, index) => <article key={item} className="rounded-xl border border-white/10 p-5"><span className="text-xs text-violet-200">0{index + 1}</span><h2 className="mt-6">{item}</h2></article>)}</section>
+    </main>
+  );
+}
+```
+
+---
+
+# Good Ground Fund
+
+A hopeful giving page that turns community support into local action.
+
+| | |
+| --- | --- |
+| Slug | `good-ground-fund` |
+| Category | Nonprofit |
+| Kind | `nonprofit` |
+| Tags | Community, Giving |
+| Live preview | `/templates/good-ground-fund` |
+
+## Requirements
+
+- React 19, TypeScript and Tailwind CSS 4.
+- A full-page layout: render it as the page's main content and replace the placeholder copy and links with your own.
+
+## Code
+
+```tsx
+export function GoodGroundFundTemplate() {
+  return (
+    <main className="min-h-screen bg-[#f4f2e9] text-[#26352c]">
+      <header className="flex items-center justify-between border-b border-[#d8ddcf] px-8 py-5"><a href="/" className="text-sm font-semibold tracking-widest">GOOD GROUND <span className="text-[#829775]">FUND</span></a><nav className="flex gap-6 text-sm"><a href="#impact">Our work</a><a href="#stories">Stories</a><a href="#give">Give</a></nav></header>
+      <section className="grid gap-10 px-8 py-16 md:grid-cols-[1.2fr_.8fr]"><div><p className="text-xs tracking-widest text-[#71866b]">GROWING CHANGE, TOGETHER</p><h1 className="mt-6 font-serif text-6xl">Small gifts.<br /><em>Lasting roots.</em></h1><p className="mt-5 max-w-md text-sm leading-6 text-[#68746a]">We back the neighbors building a brighter future, one block at a time.</p><a href="#impact" className="mt-7 inline-block text-sm">See what we’re growing →</a></div><form id="give" className="rounded-2xl border border-[#d8ddcf] bg-white p-6"><p className="text-xs tracking-widest">MAKE A DIFFERENCE</p><h2 className="mt-3 font-serif text-2xl">Choose your gift</h2><p className="mt-2 text-sm text-[#68746a]">Every contribution helps local ideas grow.</p><div className="mt-5 flex gap-2">{["$25", "$50", "$100"].map((amount) => <button type="button" key={amount} className="rounded-lg border border-[#cbd4c6] px-4 py-2">{amount}</button>)}</div><button className="mt-4 w-full rounded-lg bg-[#36523d] py-3 text-sm text-white">Give today →</button></form></section>
+      <section id="impact" className="grid gap-5 border-t border-[#d8ddcf] px-8 py-9 sm:grid-cols-3"><article><strong className="block font-serif text-3xl">18</strong><span className="text-sm">Neighborhood projects</span></article><article><strong className="block font-serif text-3xl">240</strong><span className="text-sm">Local volunteers</span></article><article><strong className="block font-serif text-3xl">6</strong><span className="text-sm">Communities supported</span></article></section>
+    </main>
+  );
+}
+```
+
+---
+
+# Stillwater Homes
+
+A considered property showcase for finding a place to feel at home.
+
+| | |
+| --- | --- |
+| Slug | `stillwater-homes` |
+| Category | Real estate |
+| Kind | `real-estate` |
+| Tags | Property, Listings |
+| Live preview | `/templates/stillwater-homes` |
+
+## Requirements
+
+- React 19, TypeScript and Tailwind CSS 4.
+- A full-page layout: render it as the page's main content and replace the placeholder copy and links with your own.
+
+## Code
+
+```tsx
+export function StillwaterHomesTemplate() {
+  return (
+    <main className="min-h-screen bg-[#f2efe8] text-[#2c302d]">
+      <header className="flex items-center justify-between border-b border-[#ded9cf] px-8 py-5"><a href="/" className="text-sm font-medium tracking-widest">STILLWATER HOMES</a><nav className="flex gap-6 text-sm"><a href="#homes">Find a home</a><a href="#approach">Our approach</a><a href="#contact">Talk to us</a></nav></header>
+      <section className="grid items-center gap-10 px-8 py-16 md:grid-cols-2"><div><p className="text-xs tracking-widest text-[#83755f]">ROOM TO LIVE A LITTLE MORE</p><h1 className="mt-6 font-serif text-6xl">Find your<br /><em>kind of home.</em></h1><p className="mt-5 max-w-md text-sm leading-6 text-[#77766e]">Thoughtful homes in the places you love, chosen for the life you want to live.</p><a id="contact" href="mailto:hello@stillwater.example" className="mt-7 inline-block rounded-lg bg-[#39473d] px-5 py-3 text-sm text-white">Talk with an advisor →</a></div><article className="flex min-h-72 flex-col justify-end rounded-2xl bg-gradient-to-br from-[#c9c4b1] via-[#dfd8c8] to-[#9b9d88] p-6"><span className="text-xs tracking-widest">FEATURED HOME · NORTH SHORE</span><h2 className="mt-3 font-serif text-3xl">The Willow House</h2><p className="mt-2 text-sm">3 beds · 2 baths · 1,840 sq ft</p></article></section>
+      <section id="homes" className="border-t border-[#ded9cf] px-8 py-8"><h2 className="font-serif text-2xl">A few places to begin</h2>{["A home among the trees", "Light over the water", "A little room to grow"].map((home) => <article key={home} className="flex justify-between border-b border-[#ded9cf] py-4"><strong>{home}</strong><span className="text-sm text-[#77766e]">Explore home →</span></article>)}</section>
+    </main>
+  );
+}
+```
+
+---
+
+# Still Wellness
+
+A welcoming studio site for mindful movement, classes, and new beginnings.
+
+| | |
+| --- | --- |
+| Slug | `still-wellness` |
+| Category | Wellness |
+| Kind | `wellness` |
+| Tags | Movement, Studio |
+| Live preview | `/templates/still-wellness` |
+
+## Requirements
+
+- React 19, TypeScript and Tailwind CSS 4.
+- A full-page layout: render it as the page's main content and replace the placeholder copy and links with your own.
+
+## Code
+
+```tsx
+export function StillWellnessTemplate() {
+  return (
+    <main className="min-h-screen bg-[#f3f0f3] text-[#342f3b]">
+      <header className="flex items-center justify-between border-b border-[#e1dae4] px-8 py-5"><a href="/" className="text-sm font-medium tracking-widest">STILL WELLNESS</a><nav className="flex gap-6 text-sm"><a href="#classes">Classes</a><a href="#teachers">Our teachers</a><a href="#visit">Visit</a></nav><a href="#classes" className="rounded-full bg-[#4e4359] px-4 py-2 text-sm text-white">Book a class</a></header>
+      <section className="px-8 py-20 text-center"><p className="text-xs tracking-widest text-[#80718d]">MOVE AT YOUR OWN PACE</p><h1 className="mt-6 font-serif text-6xl">Come back<br /><em>to yourself.</em></h1><p className="mx-auto mt-5 max-w-md text-sm leading-6 text-[#77717b]">Mindful movement for wherever you are today. No perfect poses required.</p><a id="visit" href="#classes" className="mt-7 inline-block rounded-lg bg-[#4e4359] px-5 py-3 text-sm text-white">Find your class →</a></section>
+      <section id="classes" className="mx-auto max-w-4xl border-t border-[#e1dae4] px-8 py-8"><h2 className="mb-5 font-serif text-2xl">This week at Still</h2>{[["MON", "Slow flow", "9:30", "Mina"], ["WED", "Restore", "18:00", "Jo"], ["SAT", "Open practice", "10:00", "Sam"]].map(([day, name, time, teacher]) => <article key={day} className="flex items-center gap-5 border-b border-[#e1dae4] py-4"><span className="text-xs text-[#80718d]">{day}</span><strong className="flex-1">{name}<small className="block font-normal text-[#77717b]">{teacher} · All levels</small></strong><time className="text-sm">{time}</time><a href="#visit" className="text-sm">Join →</a></article>)}</section>
+    </main>
+  );
+}
+```
