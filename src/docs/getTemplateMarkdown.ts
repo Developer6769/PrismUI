@@ -1,9 +1,8 @@
-import { templates } from "../data/templates";
+import type { Template } from "../types/Template";
 import { getTemplateCode } from "../utils/templateCode";
 import { inspect } from "./helpers/inspect";
 import { withImports } from "./helpers/withImports";
 
-type Template = (typeof templates)[number];
 
 export function getTemplateMarkdown(template: Template) {
   const code = getTemplateCode(template);

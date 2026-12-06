@@ -1,4 +1,6 @@
-export const templates = [
+import type { Template } from "../types/Template";
+
+export const templates: Template[] = [
   { slug: "studio-dashboard", category: "Dashboard", title: "Studio dashboard", description: "A calm home for your team's work, metrics, and recent activity.", tags: ["Analytics", "Workspace"], kind: "dashboard" },
   { slug: "northstar-saas", category: "SaaS landing page", title: "Northstar", description: "An editorial landing page for a product with a clear point of view.", tags: ["Marketing", "SaaS"], kind: "landing" },
   { slug: "quiet-signin", category: "Authentication", title: "Quiet sign in", description: "A focused, welcoming entry point for your next product.", tags: ["Auth", "Minimal"], kind: "auth" },
