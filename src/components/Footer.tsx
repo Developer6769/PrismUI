@@ -1,9 +1,18 @@
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
+import { components, templates } from "../data/components";
 
 export default function Footer() {
   const aboutDialog = useRef<HTMLDialogElement>(null);
+  const [sourceStats, setSourceStats] = useState<{ files: number; lines: number } | null>(null);
+
+  async function openAbout() {
+    aboutDialog.current?.showModal();
+    if (sourceStats) return;
+    const { getSourceStats } = await import("../utils/siteStats");
+    setSourceStats(await getSourceStats());
+  }
 
   return (
     <footer className="site-footer">
@@ -14,7 +23,7 @@ export default function Footer() {
       <div className="footer-bottom">
         <span>© 2025 Prism UI. Made by Angel Angelov.</span>
         <div className="footer-bottom-meta">
-          <button type="button" onClick={() => aboutDialog.current?.showModal()}>About this site</button>
+          <button type="button" onClick={() => void openAbout()}>About this site</button>
           <span>Designed with intention <span className="footer-spark">✳</span></span>
         </div>
       </div>
@@ -38,9 +47,9 @@ export default function Footer() {
           Made by Angel Angelov.
         </p>
         <div className="about-site-stats">
-          <div><strong>2,510</strong><span>lines across 19 files</span></div>
-          <div><strong>59</strong><span>UI components</span></div>
-          <div><strong>16</strong><span>page templates</span></div>
+          <div><strong>{sourceStats ? sourceStats.lines.toLocaleString("en-US") : "…"}</strong><span>lines across {sourceStats ? sourceStats.files : "…"} files</span></div>
+          <div><strong>{components.length}</strong><span>UI components</span></div>
+          <div><strong>{templates.length}</strong><span>page templates</span></div>
         </div>
         <div className="about-technologies">
           <span className="eyebrow">TECHNOLOGIES</span>
