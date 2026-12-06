@@ -1,4 +1,4 @@
-import { cn } from "../cn";
+import { cn } from "../../utils/cn";
 
 /** Briefly lifts an element while autoplay is pointing at it. */
 export const highlight = (on: boolean) => cn(on && "ring-2 ring-demo/60 ring-offset-2 ring-offset-d-bg");

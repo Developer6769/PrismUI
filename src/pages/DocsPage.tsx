@@ -1,8 +1,11 @@
 import { useState, type ReactNode } from "react";
 import { ArrowRight, Check, Copy, ExternalLink, Package, Sparkles, Terminal } from "lucide-react";
 import { Link } from "react-router-dom";
-import { Breadcrumbs, DisplayHeading, Eyebrow } from "../components/ui";
-import { cn, container } from "../components/cn";
+import { Breadcrumbs } from "../components/ui/Breadcrumbs";
+import { DisplayHeading } from "../components/ui/DisplayHeading";
+import { Eyebrow } from "../components/ui/Eyebrow";
+import { cn } from "../utils/cn";
+import { container } from "../classes/container";
 import { ISSUES_URL } from "../data/site";
 import { useCopyToClipboard } from "../hooks/useCopyToClipboard";
 import { useDocumentTitle } from "../hooks/useDocumentTitle";

@@ -1,9 +1,12 @@
 import { ArrowRight, ArrowUpRight, Check, Layers3 } from "lucide-react";
 import { Link } from "react-router-dom";
-import { templates } from "../data/components";
-import TemplateThumb from "../components/TemplateThumb";
-import { Breadcrumbs, ButtonLink, Eyebrow, PageHero } from "../components/ui";
-import { container } from "../components/cn";
+import { templates } from "../data/templates";
+import TemplateThumb from "../components/templates/TemplateThumb";
+import { Breadcrumbs } from "../components/ui/Breadcrumbs";
+import { ButtonLink } from "../components/ui/ButtonLink";
+import { Eyebrow } from "../components/ui/Eyebrow";
+import { PageHero } from "../components/ui/PageHero";
+import { container } from "../classes/container";
 import { useDocumentTitle } from "../hooks/useDocumentTitle";
 
 export default function TemplatesPage() {

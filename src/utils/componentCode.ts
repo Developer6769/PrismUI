@@ -1,5 +1,5 @@
-import type { LibraryComponent } from "../data/components";
-import { componentSnippets } from "../snippets/components";
+import type { LibraryComponent } from "../types/LibraryComponent";
+import { componentSnippets } from "../snippets/components/index";
 
 export function getComponentCode(component: LibraryComponent) {
   const source = componentSnippets[component.kind] ?? `<div className="rounded-lg border border-zinc-800 bg-zinc-900 p-4 text-white">${component.name}</div>`;

@@ -1,5 +1,5 @@
-import type { templates } from "../data/components";
-import { templateSnippets } from "../snippets/templates";
+import type { templates } from "../data/templates";
+import { templateSnippets } from "../snippets/templates/index";
 
 type Template = (typeof templates)[number];
 

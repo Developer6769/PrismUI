@@ -2,11 +2,14 @@ import { useState, type FormEvent } from "react";
 import { motion } from "framer-motion";
 import { ArrowDownRight, ArrowRight, ArrowUpRight, Layers3, Search, Sparkles, WandSparkles } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
-import { categories, components, templates, type ComponentCategory } from "../data/components";
-import ComponentCard from "../components/ComponentCard";
-import { Eyebrow } from "../components/ui";
-import { ButtonLink } from "../components/ui";
-import { container } from "../components/cn";
+import { categories } from "../data/categories";
+import { components } from "../data/components";
+import { templates } from "../data/templates";
+import { type ComponentCategory } from "../types/ComponentCategory";
+import ComponentCard from "../components/library/ComponentCard";
+import { Eyebrow } from "../components/ui/Eyebrow";
+import { ButtonLink } from "../components/ui/ButtonLink";
+import { container } from "../classes/container";
 import { useDocumentTitle } from "../hooks/useDocumentTitle";
 
 const categoryDescriptions: Record<ComponentCategory, string> = {

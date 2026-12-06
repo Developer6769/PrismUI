@@ -2,16 +2,22 @@ import { useState, type CSSProperties, type FormEvent } from "react";
 import { ArrowLeft, ArrowRight, ArrowUpRight, Bot, Check, ChevronDown, Code2, Moon, Sun } from "lucide-react";
 import { Link, useParams } from "react-router-dom";
 import { components } from "../data/components";
-import ComponentDemo from "../components/ComponentDemo";
-import CodeBlock from "../components/CodeBlock";
-import { Workbench, NotFoundView } from "../components/Workbench";
-import { viewportPx, viewportWidths, type Viewport, type WorkbenchTab } from "../components/workbenchConfig";
-import { Breadcrumbs, Eyebrow } from "../components/ui";
-import { cn, container } from "../components/cn";
+import ComponentDemo from "../components/demos/ComponentDemo";
+import CodeBlock from "../components/code/CodeBlock";
+import { Workbench } from "../components/workbench/Workbench";
+import { NotFoundView } from "../components/feedback/NotFoundView";
+import { viewportPx } from "../components/workbench/viewportPx";
+import { viewportWidths } from "../components/workbench/viewportWidths";
+import { type Viewport } from "../components/workbench/Viewport";
+import { type WorkbenchTab } from "../components/workbench/WorkbenchTab";
+import { Breadcrumbs } from "../components/ui/Breadcrumbs";
+import { Eyebrow } from "../components/ui/Eyebrow";
+import { cn } from "../utils/cn";
+import { container } from "../classes/container";
 import { useCopyToClipboard } from "../hooks/useCopyToClipboard";
 import { useDocumentTitle } from "../hooks/useDocumentTitle";
 import { getComponentCode } from "../utils/componentCode";
-import { getComponentPrompt } from "../utils/componentDocs";
+import { getComponentPrompt } from "../docs/getComponentPrompt";
 
 const accents = [
   { name: "Iris", value: "#a78bfa" },

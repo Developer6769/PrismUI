@@ -2,10 +2,14 @@ import { useMemo, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowDownWideNarrow, Search, SlidersHorizontal, X } from "lucide-react";
 import { useSearchParams } from "react-router-dom";
-import { categories, components, type ComponentCategory } from "../data/components";
-import ComponentCard from "../components/ComponentCard";
-import { Breadcrumbs, PageHero } from "../components/ui";
-import { cn, container } from "../components/cn";
+import { categories } from "../data/categories";
+import { components } from "../data/components";
+import { type ComponentCategory } from "../types/ComponentCategory";
+import ComponentCard from "../components/library/ComponentCard";
+import { Breadcrumbs } from "../components/ui/Breadcrumbs";
+import { PageHero } from "../components/ui/PageHero";
+import { cn } from "../utils/cn";
+import { container } from "../classes/container";
 import { useDocumentTitle } from "../hooks/useDocumentTitle";
 
 export default function LibraryPage() {

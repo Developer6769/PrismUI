@@ -7,8 +7,13 @@
  */
 import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
-import { components, templates } from "../src/data/components.ts";
-import { getComponentMarkdown, getLlmsFullTxt, getLlmsTxt, getRegistry, getTemplateMarkdown } from "../src/utils/componentDocs.ts";
+import { components } from "../src/data/components.ts";
+import { templates } from "../src/data/templates.ts";
+import { getComponentMarkdown } from "../src/docs/getComponentMarkdown.ts";
+import { getLlmsFullTxt } from "../src/docs/getLlmsFullTxt.ts";
+import { getLlmsTxt } from "../src/docs/getLlmsTxt.ts";
+import { getRegistry } from "../src/docs/getRegistry.ts";
+import { getTemplateMarkdown } from "../src/docs/getTemplateMarkdown.ts";
 
 const check = process.argv.includes("--check");
 const files = new Map<string, string>();

@@ -1,7 +1,7 @@
 import { lazy, Suspense, useEffect } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
-import AppLayout from "./layouts/AppLayout";
-import { NotFoundView } from "./components/Workbench";
+import AppLayout from "./components/layout/AppLayout";
+import { NotFoundView } from "./components/feedback/NotFoundView";
 import { useTheme } from "./hooks/useTheme";
 import { useDocumentTitle } from "./hooks/useDocumentTitle";
 
