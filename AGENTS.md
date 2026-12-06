@@ -14,10 +14,11 @@ Prism UI is a React 19 + TypeScript + Tailwind CSS 4 showcase site for 59 copy-p
 | Dev server | `npm run dev` |
 | Type-check + production build | `npm run build` |
 | Lint | `npm run lint` |
+| End-to-end tests | `npm test` (first time: `npm run test:install`) |
 | Regenerate AI docs | `npm run docs:generate` |
 | Verify AI docs are current | `npm run docs:check` |
 
-Before finishing a change, run `npx tsc`, `npm run lint`, and `npm run docs:check`. There is no test runner; verify UI changes by loading the page.
+Before finishing a change, run `npx tsc`, `npm run lint`, `npm run docs:check` and `npm test`. Tests live in `e2e/` (Playwright, one spec per feature area, including an axe accessibility scan); add or update one when behavior changes.
 
 ## Where things live
 
@@ -45,6 +46,7 @@ src/
     demos/<category>/<Name>Demo.tsx  Live demos, one per file; registry.ts maps `kind` -> demo
     demos/{context,kit,data}/        Demo context, tiny demo UI kit, demo sample data
     templates/designs/<Name>.tsx     The 16 live templates; templates/shared/ holds their helpers
+e2e/                                 Playwright specs (start the dev server themselves)
 scripts/generate-ai-docs.ts          Writes docs/ and public/llms*.txt, public/registry.json
 docs/                                GENERATED. One Markdown file per component and template
 ```

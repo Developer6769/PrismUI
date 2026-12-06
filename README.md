@@ -36,6 +36,7 @@ Vite prints the local development URL in the terminal.
 | `npm run lint` | Lint the project with ESLint. |
 | `npm run docs:generate` | Regenerate `docs/` and the `llms.txt` / `registry.json` files. |
 | `npm run docs:check` | Fail if the generated docs are out of date. |
+| `npm test` | Run the Playwright end-to-end and accessibility tests (first time: `npm run test:install`). |
 | `npm run preview` | Preview the production build locally. |
 | `npm run preview:host` | Preview the production build on all network interfaces. |
 
