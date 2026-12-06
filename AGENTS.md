@@ -21,18 +21,32 @@ Before finishing a change, run `npx tsc`, `npm run lint`, and `npm run docs:chec
 
 ## Where things live
 
+One purpose per file: a component, hook, helper, constant or type each gets its own file, named after what it exports.
+
 ```text
-src/data/components.ts       Catalog: components[] and templates[] (slug, name, category, tags, kind)
-src/data/site.ts             Repo / changelog / issues URLs
-src/utils/componentCode.ts   Copyable TSX snippet per component `kind`   <- source of truth for the "Code" tab
-src/utils/templateCode.ts    Copyable TSX snippet per template `kind`
-src/utils/componentDocs.ts   Builds the Markdown docs, llms.txt, registry.json, and the "Copy for AI" prompt
-src/components/demos/        Live demos, one file per category; registry.ts maps `kind` -> demo
-src/components/templates/    The 16 live templates
-src/components/ComponentDemo.tsx  Stage that owns autoplay + accent/radius/theme variables
-src/pages/                   Routes: Home, Library, Detail, Docs, Templates, TemplateDetail
-scripts/generate-ai-docs.ts  Writes docs/ and public/llms*.txt, public/registry.json
-docs/                        GENERATED. One Markdown file per component and template
+src/
+  main.tsx, App.tsx, AppRoutes.tsx   Entry, theme + layout shell, route table
+  styles.css                         Tailwind entry: design tokens and keyframes only
+  data/                              Catalog and static data (components, templates, categories, accents, site URLs)
+  types/                             Shared types (LibraryComponent, Template, ComponentCategory, SortOption)
+  snippets/components/<kind>.ts      Copyable TSX for each component `kind`   <- source of truth for the "Code" tab
+  snippets/templates/<kind>.ts       Copyable TSX for each template `kind`
+  classes/                           Shared Tailwind class helpers (container, buttonClass, surfaceCard)
+  utils/                             Pure helpers (cn, componentCode, templateCode, filterComponents, ...)
+  hooks/                             useTheme, useCopyToClipboard, useDocumentTitle, useScrollOnNavigate, useSourceStats
+  docs/                              Builders for the Markdown docs, llms.txt, registry.json and the "Copy for AI" prompt
+  pages/<route>/                     One folder per route: <Route>Page.tsx composes small section components
+  components/
+    ui/                              Primitives (ButtonLink, Eyebrow, Breadcrumbs, DisplayHeading, PageHero)
+    layout/                          AppLayout, Header (+ header/), Footer (+ footer/)
+    brand/  code/  feedback/         Logo, code viewer, not-found and loading views
+    library/                         Component cards and their lazy preview
+    workbench/                       Preview/Code frame shared by the detail pages
+    demos/<category>/<Name>Demo.tsx  Live demos, one per file; registry.ts maps `kind` -> demo
+    demos/{context,kit,data}/        Demo context, tiny demo UI kit, demo sample data
+    templates/designs/<Name>.tsx     The 16 live templates; templates/shared/ holds their helpers
+scripts/generate-ai-docs.ts          Writes docs/ and public/llms*.txt, public/registry.json
+docs/                                GENERATED. One Markdown file per component and template
 ```
 
 ## Conventions
@@ -41,13 +55,14 @@ docs/                        GENERATED. One Markdown file per component and temp
 - **Responsive demos use container queries** (`@container`, `@sm:`), not viewport breakpoints, because they render inside resizable preview frames.
 - **Demos are driven by `DemoContext`** (`step`, `playing`, `variation`). Use `useAuto(...)` for values that follow the autoplay script until the visitor interacts.
 - **Avoid synchronous `setState` in effects** (the `react-hooks/set-state-in-effect` rule is on).
+- **One purpose per file.** Do not add a second component, hook or unrelated constant to an existing file; create a new file next to it. Pages stay thin: they compose section components from their own folder.
 - Keep every interactive element accessible: labels, `aria-*`, visible focus, `prefers-reduced-motion`.
 
 ## Adding or changing a component
 
 1. Add the entry to `components` in `src/data/components.ts` (unique `slug`, `kind`).
-2. Add its copyable snippet to `snippets` in `src/utils/componentCode.ts` under the same `kind`. Snippets that need state start with `const [x, setX] = useState(...)` lines, then the JSX.
-3. Add a live demo in the matching `src/components/demos/<Category>.tsx` and register it in `demos/registry.ts`.
+2. Add `src/snippets/components/<kind>.ts` (default export: the JSX string) and register it in `src/snippets/components/index.ts`. Snippets that need state start with `const [x, setX] = useState(...)` lines, then the JSX.
+3. Add a live demo `src/components/demos/<category>/<Name>Demo.tsx` and register it in `demos/registry.ts`.
 4. Run `npm run docs:generate` and commit the changed `docs/` and `public/` files. `docs:check` fails if you forget.
 
 Never edit `docs/**`, `public/llms.txt`, `public/llms-full.txt` or `public/registry.json` by hand; they are overwritten.

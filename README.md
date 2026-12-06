@@ -61,18 +61,20 @@ The docs are generated from the catalog and example code. After changing either,
 
 ## Project structure
 
+Every file has one purpose: one component, hook, helper, constant or type per file.
+
 ```text
 src/
-  components/
-    demos/        Live demos for each library component (one file per collection)
-    templates/    The 16 starter templates (container-query based, so they respond to the preview width)
-    ui.tsx        Shared UI primitives (buttons, headings, breadcrumbs)
-  data/           Component and template catalog
-  hooks/          Theme, clipboard, and document-title hooks
-  pages/          Application routes
-  utils/          Code snippets for copyable examples
-  styles.css      Tailwind entry: design tokens (light/dark) and a few keyframes
+  pages/<route>/    One folder per route; the page file composes small section components
+  components/       ui, layout, library, workbench, demos (one per component), templates (one per design)
+  snippets/         Copyable code, one file per component and template
+  data/  types/     Catalog, static data and shared types
+  hooks/  utils/    Hooks and pure helpers
+  docs/             Builders for the generated Markdown docs
+  styles.css        Tailwind entry: design tokens (light/dark) and a few keyframes
 ```
+
+See [`AGENTS.md`](AGENTS.md) for the full map.
 
 ## Styling
 
