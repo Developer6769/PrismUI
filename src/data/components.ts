@@ -18,16 +18,6 @@ export interface LibraryComponent {
   added?: boolean;
 }
 
-export const categories: { name: ComponentCategory; count: number }[] = [
-  { name: "Basic", count: 8 },
-  { name: "Forms", count: 12 },
-  { name: "Navigation", count: 7 },
-  { name: "Overlays", count: 8 },
-  { name: "Sections", count: 8 },
-  { name: "Dashboard", count: 9 },
-  { name: "Animations", count: 7 },
-];
-
 export const components: LibraryComponent[] = [
   { slug: "buttons", name: "Buttons", category: "Basic", kind: "button", description: "A considered collection of button styles for every action and state.", tags: ["action", "interactive", "cta"], featured: true },
   { slug: "badges", name: "Badges", category: "Basic", kind: "badge", description: "Small status indicators with just the right amount of personality.", tags: ["label", "status", "pill"], featured: true },
@@ -108,3 +98,10 @@ export const templates = [
   { slug: "stillwater-homes", category: "Real estate", title: "Stillwater Homes", description: "A considered property showcase for finding a place to feel at home.", tags: ["Property", "Listings"], kind: "real-estate" },
   { slug: "still-wellness", category: "Wellness", title: "Still Wellness", description: "A welcoming studio site for mindful movement, classes, and new beginnings.", tags: ["Movement", "Studio"], kind: "wellness" },
 ];
+
+const categoryNames: ComponentCategory[] = ["Basic", "Forms", "Navigation", "Overlays", "Sections", "Dashboard", "Animations"];
+
+export const categories: { name: ComponentCategory; count: number }[] = categoryNames.map((name) => ({
+  name,
+  count: components.filter((component) => component.category === name).length,
+}));
