@@ -32,7 +32,7 @@ Vite prints the local development URL in the terminal.
 | --- | --- |
 | `npm run dev` | Start the Vite development server. |
 | `npm run dev:host` | Start the dev server on all network interfaces (for testing on other devices). |
-| `npm run build` | Run the TypeScript build and create a production bundle. |
+| `npm run build` | Type-check and create a production bundle. |
 | `npm run preview` | Preview the production build locally. |
 | `npm run preview:host` | Preview the production build on all network interfaces. |
 
