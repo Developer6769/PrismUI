@@ -1,11 +1,16 @@
 import { useState, type CSSProperties, type FormEvent } from "react";
-import { ArrowLeft, ArrowRight, ArrowUpRight, Check, ChevronDown, Code2, Copy, Monitor, Moon, Smartphone, Tablet, Sun } from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight, Check, ChevronDown, Code2, Moon, Sun } from "lucide-react";
 import { Link, useParams } from "react-router-dom";
 import { components } from "../data/components";
 import ComponentDemo from "../components/ComponentDemo";
+import CodeBlock from "../components/CodeBlock";
+import { Workbench, NotFoundView } from "../components/Workbench";
+import { viewportPx, viewportWidths, type Viewport, type WorkbenchTab } from "../components/workbenchConfig";
+import { Breadcrumbs, Eyebrow } from "../components/ui";
+import { cn, container } from "../components/cn";
 import { useCopyToClipboard } from "../hooks/useCopyToClipboard";
-import { getComponentCode } from "../utils/componentCode";
 import { useDocumentTitle } from "../hooks/useDocumentTitle";
+import { getComponentCode } from "../utils/componentCode";
 
 const accents = [
   { name: "Iris", value: "#a78bfa" },
@@ -34,8 +39,8 @@ function DetailPageContent({ slug }: { slug?: string }) {
   const component = components.find((item) => item.slug === slug);
   useDocumentTitle(component?.name ?? "Component not found");
   const { copied, copy } = useCopyToClipboard();
-  const [tab, setTab] = useState<"preview" | "code">("preview");
-  const [viewport, setViewport] = useState<"desktop" | "tablet" | "mobile">("desktop");
+  const [tab, setTab] = useState<WorkbenchTab>("preview");
+  const [viewport, setViewport] = useState<Viewport>("desktop");
   const [light, setLight] = useState(false);
   const [accent, setAccent] = useState(accents[0].value);
   const [accentCode, setAccentCode] = useState(accents[0].value);
@@ -43,7 +48,7 @@ function DetailPageContent({ slug }: { slug?: string }) {
   const [radius, setRadius] = useState(12);
   const [variation, setVariation] = useState("Default");
 
-  if (!component) return <main className="not-found page-width flex min-h-[520px] flex-col items-start justify-center"><span className="eyebrow">NOTHING TO SEE HERE</span><h1>That component<br /><span>has wandered off.</span></h1><Link to="/components" className="button-primary mt-2.5">Back to the library <ArrowLeft size={15} /></Link></main>;
+  if (!component) return <NotFoundView eyebrow="Nothing to see here" title="That component" accent="has wandered off." to="/components" label="Back to the library" />;
   const code = getComponentCode(component);
 
   function applyCustomAccent(event: FormEvent<HTMLFormElement>) {
@@ -58,22 +63,124 @@ function DetailPageContent({ slug }: { slug?: string }) {
     setAccentError("");
   }
 
+  const related = components.filter((item) => item.category === component.category && item.slug !== component.slug).slice(0, 3);
+  const settingRow = "flex flex-col gap-3 border-b border-line py-5 last:border-0 sm:flex-row sm:items-center sm:justify-between";
+  const segment = (active: boolean) => cn("inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-sm transition", active ? "bg-surface-3 text-fg" : "text-muted hover:text-fg");
+
   return (
-    <main className="detail-page page-width">
-      <div className="breadcrumbs page-breadcrumb"><Link to="/">Home</Link><span>/</span><Link to="/components">Components</Link><span>/</span><strong>{component.name}</strong></div>
-      <Link to="/components" className="back-library"><ArrowLeft size={14} /> ALL COMPONENTS</Link>
-      <section className="detail-heading"><div><span className="eyebrow"><span className="eyebrow-dot" /> {component.category.toUpperCase()} COMPONENT</span><h1>{component.name}<span className="detail-period">.</span></h1><p>{component.description}</p></div><div className="detail-heading-meta"><span>PRISM COMPONENT</span><strong>NO. {String(components.indexOf(component) + 1).padStart(3, "0")}</strong><span>RELEASED MAY 2025</span></div></section>
-      <section className="detail-workbench">
-        <div className="workbench-toolbar"><div className="workbench-tabs"><button className={tab === "preview" ? "active" : ""} aria-pressed={tab === "preview"} onClick={() => setTab("preview")}><Monitor size={14} /> Preview</button><button className={tab === "code" ? "active" : ""} aria-pressed={tab === "code"} onClick={() => setTab("code")}><Code2 size={14} /> Code</button></div><div className="workbench-toolbar-right">{tab === "preview" && <div className="viewport-control"><button className={viewport === "desktop" ? "active" : ""} aria-pressed={viewport === "desktop"} onClick={() => setViewport("desktop")} aria-label="Desktop preview"><Monitor size={14} /></button><button className={viewport === "tablet" ? "active" : ""} aria-pressed={viewport === "tablet"} onClick={() => setViewport("tablet")} aria-label="Tablet preview"><Tablet size={14} /></button><button className={viewport === "mobile" ? "active" : ""} aria-pressed={viewport === "mobile"} onClick={() => setViewport("mobile")} aria-label="Mobile preview"><Smartphone size={14} /></button></div>}<button className="workbench-copy" onClick={() => void copy(code)}>{copied ? <Check size={14} /> : <Copy size={14} />}{copied ? "Copied" : "Copy code"}</button></div></div>
-        {tab === "preview" ? <div className={`detail-preview-canvas viewport-${viewport} ${light ? "light-canvas" : ""}`}><div className="canvas-grid" /><div className="viewport-size-label">{viewport === "desktop" ? "1440" : viewport === "tablet" ? "768" : "390"} PX</div><div className="preview-frame"><ComponentDemo kind={component.kind} accent={accent} radius={radius} light={light} variation={variation} /></div></div> : <div className="detail-code-panel"><div className="code-panel-top"><div><span className="code-file-icon"><Code2 size={13} /></span><span>component.tsx</span><span className="code-language">TSX</span></div><span>REACT · TYPESCRIPT</span></div><pre className="code-editor"><code>{code.split(/("(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*'|<\/?[A-Za-z][\w.-]*|<\/?|\b(?:import|from|export|function|return|className|const)\b)/g).map((token, index) => {
-          const className = token.startsWith("\"") || token.startsWith("'") ? "syntax-string" : token.startsWith("<") ? "syntax-tag" : /^(import|from|export|function|return|className|const)$/.test(token) ? "syntax-keyword" : "";
-          return <span className={className} key={`${token}-${index}`}>{token}</span>;
-        })}</code></pre><div className="code-editor-footer"><span><i /> All systems look good</span><span>UTF-8&nbsp;&nbsp; TypeScript JSX</span></div></div>}
+    <main className={`${container} pb-8`}>
+      <Breadcrumbs items={[{ label: "Home", to: "/" }, { label: "Components", to: "/components" }, { label: component.name }]} />
+      <Link to="/components" className="mb-6 inline-flex items-center gap-2 text-xs font-medium uppercase tracking-[.14em] text-muted transition hover:text-fg"><ArrowLeft size={14} /> All components</Link>
+
+      <section className="mb-8 flex flex-col justify-between gap-6 md:flex-row md:items-end">
+        <div className="max-w-2xl">
+          <Eyebrow dot>{component.category} component</Eyebrow>
+          <h1 className="mt-4 text-[clamp(2.5rem,5vw,4rem)] font-medium leading-none tracking-[-0.045em]">{component.name}<span className="text-accent">.</span></h1>
+          <p className="mt-4 text-base leading-7 text-muted">{component.description}</p>
+        </div>
+        <div className="hidden text-right text-[11px] uppercase tracking-[.14em] text-muted-2 md:block">
+          <span>Prism component</span>
+          <strong className="block text-2xl font-medium tracking-normal text-fg">No. {String(components.indexOf(component) + 1).padStart(3, "0")}</strong>
+          <span>Released May 2025</span>
+        </div>
       </section>
-      <section className="detail-lower"><div className="detail-settings"><div className="detail-section-title"><div><span className="eyebrow">MAKE IT YOURS</span><h2>Play with the details.</h2></div><span className="settings-count">01 — 04</span></div><div className="setting-row theme-setting"><span><strong>Preview theme</strong><small>See how it looks in your interface.</small></span><div className="segmented-control"><button className={!light ? "selected" : ""} onClick={() => setLight(false)}><Moon size={13} /> Dark</button><button className={light ? "selected" : ""} onClick={() => setLight(true)}><Sun size={13} /> Light</button></div></div><div className="setting-row accent-setting"><span><strong>Accent color</strong><small>Set a new tone for this piece.</small></span><div className="accent-controls"><div className="accent-options">{accents.map((color) => <button key={color.value} className={accent === color.value ? "selected" : ""} onClick={() => { setAccent(color.value); setAccentCode(color.value); setAccentError(""); }} style={{ "--swatch": color.value } as CSSProperties} aria-label={`${color.name} accent`} title={color.name}>{accent === color.value && <Check size={12} />}</button>)}</div><form className="accent-code-form" onSubmit={applyCustomAccent}><input value={accentCode} onChange={(event) => { setAccentCode(event.target.value); setAccentError(""); }} maxLength={7} placeholder="#A78BFA" aria-label="Custom accent color hex code" aria-invalid={Boolean(accentError)} aria-describedby={accentError ? "accent-code-error" : undefined} /><button type="submit">Apply</button></form>{accentError && <small className="accent-code-error" id="accent-code-error" role="alert">{accentError}</small>}</div></div><div className="setting-row radius-setting"><span><strong>Corner radius</strong><small>Find the right amount of softness.</small></span><div className="radius-control"><input type="range" min="4" max="24" step="2" value={radius} onChange={(event) => setRadius(Number(event.target.value))} aria-label="Corner radius" /><span>{radius}px</span></div></div><div className="setting-row variation-setting"><span><strong>Starting point</strong><small>Pick a variation that feels like you.</small></span><label className="variation-select"><select value={variation} onChange={(event) => setVariation(event.target.value)} aria-label="Component variation"><option>Default</option><option>Soft</option><option>Outline</option></select><ChevronDown size={13} /></label></div></div>
-        <aside className="detail-side-note"><span className="side-note-top"><span className="eyebrow"><Code2 size={12} /> A QUICK NOTE</span><ArrowUpRight size={14} /></span><h3>Good design<br />is in the details.</h3><p>This piece is a starting point, not a finish line. Make it fit your product, your people, and the way you like to work.</p><div className="component-tags">{component.tags.map((tag) => <span key={tag}>{tag}</span>)}</div><div className="detail-install"><span>REQUIRES</span><code>Tailwind CSS v4+</code></div></aside></section>
-      <section className="detail-related"><div><span className="eyebrow">A FEW MORE GOOD THINGS</span><h2>Keep the good ideas going.</h2></div><Link to="/components" className="section-arrow-link">Browse everything <ArrowRight size={14} /></Link></section>
-      <div className="detail-related-links">{components.filter((item) => item.category === component.category && item.slug !== component.slug).slice(0, 3).map((item) => <Link key={item.slug} to={`/components/${item.slug}`}><span>{item.category}</span><strong>{item.name}</strong><ArrowUpRight size={15} /></Link>)}</div>
+
+      <Workbench tab={tab} onTab={setTab} viewport={viewport} onViewport={setViewport} copied={copied} onCopy={() => void copy(code)}>
+        {tab === "preview" ? (
+          <div className={cn(
+            `viewport-${viewport}`,
+            "relative flex min-h-[26rem] items-center justify-center overflow-hidden p-6 transition-colors sm:p-10",
+            "bg-[#0c0c0f] bg-[radial-gradient(#ffffff0a_1px,transparent_1px)] bg-[size:17px_17px]",
+            light && "light-canvas bg-[#f0eef2] bg-[radial-gradient(#2118300d_1px,transparent_1px)]",
+          )}>
+            <span className={cn("absolute right-4 top-3 text-[10px] font-medium tracking-[.14em]", light ? "text-black/40" : "text-white/35")}>{viewportPx[viewport]} PX</span>
+            <div className={cn("preview-frame mx-auto transition-[max-width] duration-300", viewportWidths[viewport])}>
+              <ComponentDemo kind={component.kind} accent={accent} radius={radius} light={light} variation={variation} />
+            </div>
+          </div>
+        ) : <CodeBlock code={code} filename="component.tsx" />}
+      </Workbench>
+
+      <section className="mt-12 grid gap-10 lg:grid-cols-[1.6fr_1fr]">
+        <div>
+          <div className="mb-2 flex items-end justify-between">
+            <div><Eyebrow>Make it yours</Eyebrow><h2 className="mt-2 text-2xl font-medium tracking-tight">Play with the details.</h2></div>
+            <span className="text-xs text-muted-2">01 — 04</span>
+          </div>
+          <div className="rounded-xl border border-line bg-surface px-5">
+            <div className={settingRow}>
+              <span><strong className="block text-sm font-medium">Preview theme</strong><small className="text-xs text-muted">See how it looks in your interface.</small></span>
+              <div className="inline-flex rounded-lg border border-line bg-surface-2 p-0.5">
+                <button className={segment(!light)} onClick={() => setLight(false)}><Moon size={13} /> Dark</button>
+                <button className={segment(light)} onClick={() => setLight(true)}><Sun size={13} /> Light</button>
+              </div>
+            </div>
+            <div className={settingRow}>
+              <span><strong className="block text-sm font-medium">Accent color</strong><small className="text-xs text-muted">Set a new tone for this piece.</small></span>
+              <div className="flex flex-col gap-2 sm:items-end">
+                <div className="flex flex-wrap gap-1.5">
+                  {accents.map((color) => (
+                    <button key={color.value} onClick={() => { setAccent(color.value); setAccentCode(color.value); setAccentError(""); }}
+                      style={{ "--swatch": color.value } as CSSProperties} aria-label={`${color.name} accent`} title={color.name}
+                      className={cn("grid size-7 place-items-center rounded-full bg-[var(--swatch)] text-black/70 ring-offset-2 ring-offset-surface transition hover:scale-110", accent === color.value && "ring-2 ring-fg")}>
+                      {accent === color.value && <Check size={12} />}
+                    </button>
+                  ))}
+                </div>
+                <form className="flex gap-2" onSubmit={applyCustomAccent}>
+                  <input value={accentCode} onChange={(event) => { setAccentCode(event.target.value); setAccentError(""); }} maxLength={7} placeholder="#A78BFA"
+                    aria-label="Custom accent color hex code" aria-invalid={Boolean(accentError)} aria-describedby={accentError ? "accent-code-error" : undefined}
+                    className="h-8 w-28 rounded-md border border-line bg-surface-2 px-2.5 font-mono text-xs outline-none focus:border-accent" />
+                  <button type="submit" className="h-8 rounded-md border border-line px-3 text-xs text-muted transition hover:text-fg">Apply</button>
+                </form>
+                {accentError && <small className="text-xs text-red-400" id="accent-code-error" role="alert">{accentError}</small>}
+              </div>
+            </div>
+            <div className={settingRow}>
+              <span><strong className="block text-sm font-medium">Corner radius</strong><small className="text-xs text-muted">Find the right amount of softness.</small></span>
+              <div className="flex items-center gap-3">
+                <input type="range" min="4" max="24" step="2" value={radius} onChange={(event) => setRadius(Number(event.target.value))} aria-label="Corner radius" className="w-40 accent-[var(--purple)]" />
+                <span className="w-10 text-right font-mono text-xs text-muted">{radius}px</span>
+              </div>
+            </div>
+            <div className={settingRow}>
+              <span><strong className="block text-sm font-medium">Starting point</strong><small className="text-xs text-muted">Pick a variation that feels like you.</small></span>
+              <label className="relative inline-flex">
+                <select value={variation} onChange={(event) => setVariation(event.target.value)} aria-label="Component variation"
+                  className="h-9 appearance-none rounded-lg border border-line bg-surface-2 pl-3 pr-8 text-sm outline-none focus:border-accent [&>option]:bg-surface">
+                  <option>Default</option><option>Soft</option><option>Outline</option>
+                </select>
+                <ChevronDown size={13} className="pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2 text-muted" />
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <aside className="self-start rounded-xl border border-line bg-surface p-6">
+          <div className="flex items-center justify-between"><Eyebrow><Code2 size={12} /> A quick note</Eyebrow><ArrowUpRight size={14} className="text-muted-2" /></div>
+          <h3 className="mt-4 text-2xl font-medium leading-tight tracking-tight">Good design<br />is in the details.</h3>
+          <p className="mt-3 text-sm leading-6 text-muted">This piece is a starting point, not a finish line. Make it fit your product, your people, and the way you like to work.</p>
+          <div className="mt-5 flex flex-wrap gap-2">{component.tags.map((tag) => <span key={tag} className="rounded-full border border-line bg-surface-2 px-3 py-1 text-xs text-muted">{tag}</span>)}</div>
+          <div className="mt-5 flex items-center justify-between rounded-lg border border-line bg-surface-2 px-3 py-2.5 text-xs"><span className="text-muted-2">Requires</span><code className="text-accent">Tailwind CSS v4+</code></div>
+        </aside>
+      </section>
+
+      {related.length > 0 && (
+        <section className="mt-16 border-t border-line pt-10">
+          <div className="mb-5 flex items-end justify-between">
+            <div><Eyebrow>A few more good things</Eyebrow><h2 className="mt-2 text-2xl font-medium tracking-tight">Keep the good ideas going.</h2></div>
+            <Link to="/components" className="inline-flex items-center gap-2 text-sm text-muted transition hover:text-accent">Browse everything <ArrowRight size={14} /></Link>
+          </div>
+          <div className="grid gap-3 sm:grid-cols-3">
+            {related.map((item) => (
+              <Link key={item.slug} to={`/components/${item.slug}`} className="group flex items-center justify-between gap-3 rounded-xl border border-line bg-surface p-4 transition hover:border-accent/40 hover:bg-surface-2">
+                <span><span className="block text-xs text-accent">{item.category}</span><strong className="mt-0.5 block text-base font-medium">{item.name}</strong></span>
+                <ArrowUpRight size={15} className="text-muted-2 transition group-hover:text-accent" />
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
     </main>
   );
 }
