@@ -4,7 +4,6 @@ const sources = import.meta.glob("../**/*.{ts,tsx,css}", { query: "?raw", import
 export async function getSourceStats() {
   const files = Object.values(sources);
   const contents = await Promise.all(files.map((load) => load()));
-  const lines = contents.reduce((total, text) => total + text.trimEnd().split("
-").length, 0);
+  const lines = contents.reduce((total, text) => total + text.trimEnd().split(/\r?\n/).length, 0);
   return { files: files.length, lines };
 }
