@@ -12,7 +12,10 @@ Comfortable multiline fields for notes and longer responses.
 
 ## When to use
 
-Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+Longer free-form text such as messages and notes.
+
+- **Avoid:** Fixed heights that hide what was typed.
+- **Tip:** Show a character counter only when there is a real limit, and announce it politely.
 
 ## Requirements
 

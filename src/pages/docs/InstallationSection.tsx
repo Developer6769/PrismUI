@@ -10,7 +10,7 @@ export function InstallationSection() {
       <DocsSection id="installation" step="02 — Get set up" title="Make yourself at home.">
         <p>Use a component directly in your React project. Prism components are built with familiar patterns and are ready to adapt to your own design system.</p>
         <div className="overflow-hidden rounded-xl border border-line bg-[#0e0e11] text-[#d9d6de]">
-          <div className="flex items-center gap-2 border-b border-white/10 px-4 py-2 text-[11px] uppercase tracking-[.14em] text-white/45">
+          <div className="flex items-center gap-2 border-b border-white/10 px-4 py-2 text-[11px] uppercase tracking-[.14em] text-white/60">
             <Terminal size={14} /><span className="flex-1">Terminal</span>
             <button onClick={() => void copy(installCommand)} aria-label="Copy install command" className="grid size-7 place-items-center rounded-md text-white/60 transition hover:bg-white/10 hover:text-white">
               {copied ? <Check size={14} /> : <Copy size={14} />}

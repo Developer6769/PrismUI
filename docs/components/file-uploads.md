@@ -12,7 +12,10 @@ A friendly drop zone for selecting and reviewing files.
 
 ## When to use
 
-Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+Letting people attach files via drop zone or file picker.
+
+- **Avoid:** Accepting files without stating limits (type, size) up front.
+- **Tip:** Keep the real `<input type="file">` reachable by keyboard; the drop zone must not be the only way.
 
 ## Requirements
 

@@ -12,7 +12,10 @@ A restrained row of trusted names and familiar partners.
 
 ## When to use
 
-A full-width page section for marketing or product pages. Stack sections to build a page.
+Showing the customers or partners you work with.
+
+- **Avoid:** Logos you do not have permission to show.
+- **Tip:** Give each logo an accessible name and keep a consistent visual height.
 
 ## Requirements
 

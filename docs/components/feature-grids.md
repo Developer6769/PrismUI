@@ -12,7 +12,10 @@ A balanced overview of what makes a product worth trying.
 
 ## When to use
 
-A full-width page section for marketing or product pages. Stack sections to build a page.
+Summarising three to six benefits side by side.
+
+- **Avoid:** Long lists; they stop being scannable.
+- **Tip:** Lead each item with a benefit in the heading, then one line of detail.
 
 ## Requirements
 

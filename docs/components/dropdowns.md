@@ -12,7 +12,10 @@ A tidy menu for secondary actions and contextual choices.
 
 ## When to use
 
-Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+A menu of actions or links opened from a button.
+
+- **Avoid:** Using it for choosing a form value (use a select).
+- **Tip:** Use `aria-haspopup` and `aria-expanded`, support arrow keys, and close on Escape and outside click.
 
 ## Requirements
 

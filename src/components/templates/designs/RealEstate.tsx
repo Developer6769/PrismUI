@@ -21,12 +21,12 @@ export default function RealEstate() {
         <span className={cn(overline, "text-teal-700")}>Your next chapter starts here</span>
         <h2 className="mt-4 text-5xl font-medium leading-none tracking-[-0.045em] @2xl:text-7xl">Find a place to land.</h2>
         <div className="mt-8 grid gap-2 rounded-2xl bg-white p-3 shadow-lg shadow-[#2c302d]/10 @2xl:grid-cols-[1fr_1fr_1fr_auto]">
-          {filters.map(([label, value]) => <label key={label} className="rounded-xl px-4 py-2 transition hover:bg-[#2c302d]/5"><span className={cn(overline, "block text-[#2c302d]/50")}>{label}</span><strong className="font-medium">{value}</strong></label>)}
+          {filters.map(([label, value]) => <label key={label} className="rounded-xl px-4 py-2 transition hover:bg-[#2c302d]/5"><span className={cn(overline, "block text-[#2c302d]/75")}>{label}</span><strong className="font-medium">{value}</strong></label>)}
           <button className="inline-flex items-center justify-center gap-2 rounded-xl bg-teal-800 px-6 py-3 text-xs font-medium text-white">Search homes <ArrowRight size={14} /></button>
         </div>
       </section>
       <section id="homes" className="px-5 pb-14 @2xl:px-10">
-        <header className="mb-5 flex items-end justify-between"><div><span className={cn(overline, "text-[#2c302d]/50")}>Curated for you</span><h3 className="mt-1 text-2xl font-medium tracking-tight">Homes with room to grow</h3></div><span className="hidden items-center gap-1 text-xs @md:inline-flex">Map view <ArrowUpRight size={13} /></span></header>
+        <header className="mb-5 flex items-end justify-between"><div><span className={cn(overline, "text-[#2c302d]/75")}>Curated for you</span><h3 className="mt-1 text-2xl font-medium tracking-tight">Homes with room to grow</h3></div><span className="hidden items-center gap-1 text-xs @md:inline-flex">Map view <ArrowUpRight size={13} /></span></header>
         <div className="grid gap-4 @2xl:grid-cols-3">
           {homes.map(([title, area, price, tone], index) => (
             <article key={title}>
@@ -35,7 +35,7 @@ export default function RealEstate() {
                 <button aria-label="Save home" aria-pressed={saved.includes(title)} onClick={() => setSaved(saved.includes(title) ? saved.filter((item) => item !== title) : [...saved, title])} className="absolute right-3 top-3 grid size-8 place-items-center rounded-full bg-white/90"><Heart size={14} className={cn(saved.includes(title) && "fill-rose-500 text-rose-500")} /></button>
               </div>
               <strong className="mt-3 block font-medium">{title}</strong>
-              <small className="text-[#2c302d]/60">{area} · {index + 2} bed · {index + 1} bath</small>
+              <small className="text-[#2c302d]/75">{area} · {index + 2} bed · {index + 1} bath</small>
               <b className="mt-1 block font-medium">{price}</b>
             </article>
           ))}

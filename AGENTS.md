@@ -65,6 +65,8 @@ docs/                                GENERATED. One Markdown file per component 
 3. Add a live demo `src/components/demos/<category>/<Name>Demo.tsx` and register it in `demos/registry.ts`.
 4. Run `npm run docs:generate` and commit the changed `docs/` and `public/` files. `docs:check` fails if you forget.
 
+`npm run docs:generate` links `llms.txt` to the docs on GitHub. Set `DOCS_BASE_URL` (no trailing slash) when generating to point those links at your own host.
+
 Never edit `docs/**`, `public/llms.txt`, `public/llms-full.txt` or `public/registry.json` by hand; they are overwritten.
 
 ## Machine-readable surface (for tools that consume Prism)

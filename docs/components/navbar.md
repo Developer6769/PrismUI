@@ -12,7 +12,10 @@ A lightweight responsive navigation bar for product interfaces.
 
 ## When to use
 
-Moving between pages or sections. Mark the current location so it is clear where the visitor is.
+Top-level navigation on every page, with a collapsing menu on small screens.
+
+- **Avoid:** More than about 6 items or hiding the primary action in a menu.
+- **Tip:** Use `<nav aria-label>`, mark the current page with `aria-current`, and make the menu button `aria-expanded`.
 
 ## Requirements
 

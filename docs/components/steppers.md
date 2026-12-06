@@ -12,7 +12,10 @@ A calm guide through a multi-step process.
 
 ## When to use
 
-Moving between pages or sections. Mark the current location so it is clear where the visitor is.
+Showing progress through a known multi-step flow such as checkout or onboarding.
+
+- **Avoid:** Flows with branching or an unknown number of steps.
+- **Tip:** Announce the current step ("Step 2 of 4") in text, not only by color.
 
 ## Requirements
 

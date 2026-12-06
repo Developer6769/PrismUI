@@ -12,7 +12,10 @@ A friendly, focused way to help people get in touch.
 
 ## When to use
 
-Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+Letting visitors send a message with a few fields.
+
+- **Avoid:** Long forms; every extra field lowers completion.
+- **Tip:** Confirm success on the page, and keep the entered text if sending fails.
 
 ## Requirements
 

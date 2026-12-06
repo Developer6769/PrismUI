@@ -22,7 +22,7 @@ export function AuthDemo({ signup }: { signup?: boolean }) {
   return (
     <form className={cn(panel, "grid gap-3")} onSubmit={(event) => { event.preventDefault(); setDone(true); }}>
       <span className="grid size-9 place-items-center rounded-lg bg-demo/15 text-demo"><Sparkles size={17} /></span>
-      <h3 className="text-xl font-medium tracking-tight">{signup ? "Create your account" : "Welcome back"}</h3>
+      <h2 className="text-xl font-medium tracking-tight">{signup ? "Create your account" : "Welcome back"}</h2>
       <p className="-mt-1 text-sm text-d-muted">{signup ? "Start building something wonderful." : "Sign in to pick up where you left off."}</p>
       {signup && <input value={name} onChange={(event) => setName(event.target.value)} placeholder="Full name" className={field} />}
       <input type="email" value={email} onChange={(event) => setEmail(event.target.value)} placeholder="Work email" required className={field} />

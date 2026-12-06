@@ -12,7 +12,10 @@ Flexible containers for bringing related content together.
 
 ## When to use
 
-A small building block. Compose it inside larger layouts instead of restyling it per screen.
+Grouping related content (title, text, one action) into a scannable container.
+
+- **Avoid:** Nesting cards inside cards or giving a card more than one primary action.
+- **Tip:** Make the whole card or its heading the single link target to avoid duplicate tab stops.
 
 ## Requirements
 

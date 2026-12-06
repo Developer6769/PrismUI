@@ -12,7 +12,10 @@ Ask for confirmation with a clear, deliberate prompt.
 
 ## When to use
 
-Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+Confirming a consequential or destructive action.
+
+- **Avoid:** Confirming harmless actions, which trains people to click through.
+- **Tip:** Name the action on the confirm button ("Delete project") and make the safe choice the default focus.
 
 ## Requirements
 
@@ -28,7 +31,7 @@ export function Dialogs() {
     <section role="alertdialog" aria-labelledby="confirm-title" className="max-w-sm rounded-xl border border-zinc-700 bg-zinc-900 p-6">
       <h2 id="confirm-title" className="text-lg font-medium text-white">Remove this member?</h2>
       <p className="mt-2 text-sm text-zinc-400">They’ll lose access to this workspace.</p>
-      <div className="mt-5 flex justify-end gap-2"><button className="rounded-lg border border-zinc-700 px-3 py-2 text-sm text-zinc-300">Cancel</button><button className="rounded-lg bg-red-500 px-3 py-2 text-sm text-white">Remove</button></div>
+      <div className="mt-5 flex justify-end gap-2"><button className="rounded-lg border border-zinc-700 px-3 py-2 text-sm text-zinc-300">Cancel</button><button className="rounded-lg bg-red-600 px-3 py-2 text-sm text-white">Remove</button></div>
     </section>
   );
 }

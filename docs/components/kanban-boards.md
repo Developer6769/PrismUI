@@ -12,7 +12,10 @@ Keep work moving with a clear, flexible board of tasks.
 
 ## When to use
 
-Showing product data and activity. Prefer clear labels and units over decoration.
+Tracking work across stages such as To do, In progress, Done.
+
+- **Avoid:** Drag-and-drop as the only way to move a card.
+- **Tip:** Provide a keyboard path to change a card's column; the example shows layout, not drag logic.
 
 ## Requirements
 

@@ -12,7 +12,10 @@ A clear date field that feels familiar and easy to scan.
 
 ## When to use
 
-Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+Entering a calendar date with a familiar format.
+
+- **Avoid:** Custom formats that differ from the visitor's locale.
+- **Tip:** Allow typing as well as picking, and validate the typed value.
 
 ## Requirements
 

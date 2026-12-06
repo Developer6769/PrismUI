@@ -11,7 +11,7 @@ export function CardDemo() {
   return (
     <article className={panel}>
       <div className="flex items-center justify-between"><DEyebrow>Your workspace</DEyebrow><Menu label="More workspace actions"><button className={menuItem}>Duplicate workspace</button><button className={menuItem}>Share workspace</button></Menu></div>
-      <h3 className="mt-5 text-xl font-medium tracking-tight">Make room for good work.</h3>
+      <h2 className="mt-5 text-xl font-medium tracking-tight">Make room for good work.</h2>
       <p className={cn(helper, "mt-2 text-sm")}>Everything your team needs, in one thoughtful place.</p>
       <button onClick={() => setOpened(!opened)} className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-demo">{opened ? "Workspace opened" : "Explore workspace"} <ArrowRight size={14} /></button>
     </article>

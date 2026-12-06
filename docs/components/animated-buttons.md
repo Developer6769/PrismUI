@@ -12,7 +12,10 @@ Subtle motion that makes a familiar interaction feel delightful.
 
 ## When to use
 
-Motion and loading states that support the interface rather than decorate it.
+Adding feedback to primary actions with small motion.
+
+- **Avoid:** Motion that delays the action or never stops.
+- **Tip:** Wrap decorative animation in `motion-reduce:` variants.
 
 ## Requirements
 

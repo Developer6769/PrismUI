@@ -12,7 +12,10 @@ Expandable content that keeps longer pages easy to scan.
 
 ## When to use
 
-Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+Progressively revealing secondary content such as FAQs.
+
+- **Avoid:** Hiding content most visitors need.
+- **Tip:** Built on `<details>`/`<summary>` or buttons with `aria-expanded`; keep headings in the right order.
 
 ## Requirements
 

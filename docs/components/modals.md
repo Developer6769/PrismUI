@@ -12,7 +12,10 @@ A focused layer for decisions that deserve the full attention.
 
 ## When to use
 
-Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+A focused task that must be finished or dismissed before continuing.
+
+- **Avoid:** Showing information that could live in the page.
+- **Tip:** Trap focus, close on Escape, return focus to the trigger, and label with `aria-labelledby`.
 
 ## Requirements
 

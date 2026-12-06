@@ -12,7 +12,10 @@ A confident opening for products with something to say.
 
 ## When to use
 
-A full-width page section for marketing or product pages. Stack sections to build a page.
+The opening of a landing page: one clear promise and one primary action.
+
+- **Avoid:** More than one `<h1>` or competing calls to action.
+- **Tip:** Keep the headline short and make sure text contrast holds over any background image.
 
 ## Requirements
 

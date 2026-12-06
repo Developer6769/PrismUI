@@ -12,7 +12,10 @@ Quiet separators that give related content a clear boundary.
 
 ## When to use
 
-A small building block. Compose it inside larger layouts instead of restyling it per screen.
+A quiet boundary between groups of content, optionally with a label.
+
+- **Avoid:** Using dividers to fix spacing problems or between every list item.
+- **Tip:** Decorative lines should be `aria-hidden` or an `<hr>`; labelled dividers need real text.
 
 ## Requirements
 

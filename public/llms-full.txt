@@ -123,7 +123,10 @@ A considered collection of button styles for every action and state.
 
 ## When to use
 
-A small building block. Compose it inside larger layouts instead of restyling it per screen.
+Any action a person triggers: submit, continue, create. One primary button per view; use secondary or ghost for the rest.
+
+- **Avoid:** Using a button for navigation to another page (use a link styled as a button) or stacking several primary buttons.
+- **Tip:** Keep labels as verbs ("Save changes") and keep the visible focus ring.
 
 ## Requirements
 
@@ -179,7 +182,10 @@ Small status indicators with just the right amount of personality.
 
 ## When to use
 
-A small building block. Compose it inside larger layouts instead of restyling it per screen.
+Short, read-only status or category labels such as "New" or "Draft".
+
+- **Avoid:** Making badges clickable or packing sentences into them.
+- **Tip:** Never rely on color alone: pair the color with a word.
 
 ## Requirements
 
@@ -236,7 +242,10 @@ A simple way to put a face to a name, from solo to stacked.
 
 ## When to use
 
-A small building block. Compose it inside larger layouts instead of restyling it per screen.
+Representing a person or account, from a single face to an overlapping stack with a +N overflow.
+
+- **Avoid:** Showing initials only when a profile photo is available.
+- **Tip:** Give image avatars an `alt` with the person's name; keep initials avatars readable at the smallest size.
 
 ## Requirements
 
@@ -295,7 +304,10 @@ Flexible containers for bringing related content together.
 
 ## When to use
 
-A small building block. Compose it inside larger layouts instead of restyling it per screen.
+Grouping related content (title, text, one action) into a scannable container.
+
+- **Avoid:** Nesting cards inside cards or giving a card more than one primary action.
+- **Tip:** Make the whole card or its heading the single link target to avoid duplicate tab stops.
 
 ## Requirements
 
@@ -354,7 +366,10 @@ Accessible text fields with labels, hints, and validation states.
 
 ## When to use
 
-A small building block. Compose it inside larger layouts instead of restyling it per screen.
+Single-line text such as names, emails and search terms.
+
+- **Avoid:** Placeholder text as the only label, or using it for long answers (use a textarea).
+- **Tip:** Always render a real `<label>`, and associate hint and error text with `aria-describedby`.
 
 ## Requirements
 
@@ -412,7 +427,10 @@ Quiet separators that give related content a clear boundary.
 
 ## When to use
 
-A small building block. Compose it inside larger layouts instead of restyling it per screen.
+A quiet boundary between groups of content, optionally with a label.
+
+- **Avoid:** Using dividers to fix spacing problems or between every list item.
+- **Tip:** Decorative lines should be `aria-hidden` or an `<hr>`; labelled dividers need real text.
 
 ## Requirements
 
@@ -466,7 +484,10 @@ A compact choice control for short, familiar option lists.
 
 ## When to use
 
-A small building block. Compose it inside larger layouts instead of restyling it per screen.
+Choosing one option from a short, familiar list (about 3 to 12 items).
+
+- **Avoid:** Long searchable lists (use a command menu or combobox) or two options (use radios or a toggle).
+- **Tip:** The native `<select>` already works with keyboards and screen readers; keep it that way.
 
 ## Requirements
 
@@ -520,7 +541,10 @@ A simple rating control for collecting quick, human feedback.
 
 ## When to use
 
-A small building block. Compose it inside larger layouts instead of restyling it per screen.
+Collecting a quick 1 to 5 score of satisfaction.
+
+- **Avoid:** Asking for a rating without a way to explain it when the score is low.
+- **Tip:** Expose each star as a button with `aria-pressed` and a text label, as the example does.
 
 ## Requirements
 
@@ -588,7 +612,10 @@ A welcoming sign-in experience with all the essentials.
 
 ## When to use
 
-Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+Signing returning users in with email and password.
+
+- **Avoid:** Hiding the error reason; say what failed without revealing whether an account exists.
+- **Tip:** Set `autocomplete="email"` and `"current-password"` so password managers work.
 
 ## Requirements
 
@@ -648,7 +675,10 @@ A low-friction first step for your next new user.
 
 ## When to use
 
-Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+A short first step to create an account.
+
+- **Avoid:** Asking for anything you do not need yet.
+- **Tip:** Use `autocomplete="new-password"` and show password rules before the person submits.
 
 ## Requirements
 
@@ -708,7 +738,10 @@ Find what you need with a clear, keyboard-friendly search.
 
 ## When to use
 
-Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+Finding items in a known set: a library, a docs site, a list.
+
+- **Avoid:** Searching on every keystroke against a slow backend without debouncing.
+- **Tip:** Label the field (`aria-label` if no visible label) and support Enter to submit and Escape to clear.
 
 ## Requirements
 
@@ -765,7 +798,10 @@ Straightforward selection controls for forms and settings.
 
 ## When to use
 
-Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+Independent yes/no choices and multi-select lists, including consent.
+
+- **Avoid:** Using a checkbox for an action that takes effect immediately (use a toggle).
+- **Tip:** Wrap the control and its text in one `<label>` so the whole row is clickable.
 
 ## Requirements
 
@@ -822,7 +858,10 @@ A tactile on/off switch for preferences that take effect instantly.
 
 ## When to use
 
-Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+Settings that apply instantly, such as notifications on or off.
+
+- **Avoid:** Toggles inside forms that need a Save button.
+- **Tip:** Expose it as a switch (`role="switch"` and `aria-checked`) and name what it controls.
 
 ## Requirements
 
@@ -879,7 +918,10 @@ A clear set of mutually exclusive choices.
 
 ## When to use
 
-Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+Choosing exactly one option from a small, visible set.
+
+- **Avoid:** More than about 6 options, which fit a select better.
+- **Tip:** Group with `<fieldset>` and `<legend>`; arrow keys should move the selection.
 
 ## Requirements
 
@@ -933,7 +975,10 @@ Choose a value along a tactile, adjustable scale.
 
 ## When to use
 
-Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+Picking a value on a continuous or stepped scale, like volume or price.
+
+- **Avoid:** Needing an exact number without also showing it or allowing typing.
+- **Tip:** Show the current value as text and keep a visible label tied to the input.
 
 ## Requirements
 
@@ -987,7 +1032,10 @@ A friendly drop zone for selecting and reviewing files.
 
 ## When to use
 
-Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+Letting people attach files via drop zone or file picker.
+
+- **Avoid:** Accepting files without stating limits (type, size) up front.
+- **Tip:** Keep the real `<input type="file">` reachable by keyboard; the drop zone must not be the only way.
 
 ## Requirements
 
@@ -1041,7 +1089,10 @@ Comfortable multiline fields for notes and longer responses.
 
 ## When to use
 
-Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+Longer free-form text such as messages and notes.
+
+- **Avoid:** Fixed heights that hide what was typed.
+- **Tip:** Show a character counter only when there is a real limit, and announce it politely.
 
 ## Requirements
 
@@ -1095,7 +1146,10 @@ A clear date field that feels familiar and easy to scan.
 
 ## When to use
 
-Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+Entering a calendar date with a familiar format.
+
+- **Avoid:** Custom formats that differ from the visitor's locale.
+- **Tip:** Allow typing as well as picking, and validate the typed value.
 
 ## Requirements
 
@@ -1149,7 +1203,10 @@ Helpful inline feedback that makes correcting a field straightforward.
 
 ## When to use
 
-Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+Showing inline success, warning and error feedback next to the field.
+
+- **Avoid:** Validating before the person has finished typing.
+- **Tip:** Connect messages with `aria-describedby` and set `aria-invalid` on failing fields.
 
 ## Requirements
 
@@ -1203,7 +1260,10 @@ A friendly, focused way to help people get in touch.
 
 ## When to use
 
-Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+Letting visitors send a message with a few fields.
+
+- **Avoid:** Long forms; every extra field lowers completion.
+- **Tip:** Confirm success on the page, and keep the entered text if sending fails.
 
 ## Requirements
 
@@ -1262,7 +1322,10 @@ A lightweight responsive navigation bar for product interfaces.
 
 ## When to use
 
-Moving between pages or sections. Mark the current location so it is clear where the visitor is.
+Top-level navigation on every page, with a collapsing menu on small screens.
+
+- **Avoid:** More than about 6 items or hiding the primary action in a menu.
+- **Tip:** Use `<nav aria-label>`, mark the current page with `aria-current`, and make the menu button `aria-expanded`.
 
 ## Requirements
 
@@ -1333,7 +1396,10 @@ A compact, scannable way to move around a larger product.
 
 ## When to use
 
-Moving between pages or sections. Mark the current location so it is clear where the visitor is.
+Persistent navigation in app-like layouts with many sections.
+
+- **Avoid:** Marketing pages, where a top navbar is lighter.
+- **Tip:** Highlight the active item and keep the list in a `<nav>` landmark.
 
 ## Requirements
 
@@ -1391,7 +1457,10 @@ Show people exactly where they are in a nested journey.
 
 ## When to use
 
-Moving between pages or sections. Mark the current location so it is clear where the visitor is.
+Showing where a page sits in a hierarchy and offering a way back up.
+
+- **Avoid:** Pages that are only one level deep.
+- **Tip:** Wrap in `<nav aria-label="Breadcrumb">` and mark the last item `aria-current="page"`.
 
 ## Requirements
 
@@ -1449,7 +1518,10 @@ Switch between related views without losing your place.
 
 ## When to use
 
-Moving between pages or sections. Mark the current location so it is clear where the visitor is.
+Switching between peer views of the same content without leaving the page.
+
+- **Avoid:** Using tabs for steps in a sequence (use a stepper).
+- **Tip:** Implement the tab pattern: `role="tablist"`, arrow-key movement, and panels linked with `aria-controls`.
 
 ## Requirements
 
@@ -1507,7 +1579,10 @@ Move through long lists with a clear sense of progress.
 
 ## When to use
 
-Moving between pages or sections. Mark the current location so it is clear where the visitor is.
+Moving through long result sets in pages.
+
+- **Avoid:** Infinite lists where position and totals do not matter.
+- **Tip:** Label previous and next, mark the current page with `aria-current`, and disable at the ends.
 
 ## Requirements
 
@@ -1567,7 +1642,10 @@ A calm guide through a multi-step process.
 
 ## When to use
 
-Moving between pages or sections. Mark the current location so it is clear where the visitor is.
+Showing progress through a known multi-step flow such as checkout or onboarding.
+
+- **Avoid:** Flows with branching or an unknown number of steps.
+- **Tip:** Announce the current step ("Step 2 of 4") in text, not only by color.
 
 ## Requirements
 
@@ -1621,7 +1699,10 @@ A compact set of destinations for focused app layouts.
 
 ## When to use
 
-Moving between pages or sections. Mark the current location so it is clear where the visitor is.
+Primary destinations in mobile-first apps, reachable with the thumb.
+
+- **Avoid:** More than 5 destinations or desktop-only layouts.
+- **Tip:** Give each icon a text label and mark the active destination with `aria-current`.
 
 ## Requirements
 
@@ -1675,7 +1756,10 @@ A focused layer for decisions that deserve the full attention.
 
 ## When to use
 
-Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+A focused task that must be finished or dismissed before continuing.
+
+- **Avoid:** Showing information that could live in the page.
+- **Tip:** Trap focus, close on Escape, return focus to the trigger, and label with `aria-labelledby`.
 
 ## Requirements
 
@@ -1734,7 +1818,10 @@ Ask for confirmation with a clear, deliberate prompt.
 
 ## When to use
 
-Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+Confirming a consequential or destructive action.
+
+- **Avoid:** Confirming harmless actions, which trains people to click through.
+- **Tip:** Name the action on the confirm button ("Delete project") and make the safe choice the default focus.
 
 ## Requirements
 
@@ -1750,7 +1837,7 @@ export function Dialogs() {
     <section role="alertdialog" aria-labelledby="confirm-title" className="max-w-sm rounded-xl border border-zinc-700 bg-zinc-900 p-6">
       <h2 id="confirm-title" className="text-lg font-medium text-white">Remove this member?</h2>
       <p className="mt-2 text-sm text-zinc-400">They’ll lose access to this workspace.</p>
-      <div className="mt-5 flex justify-end gap-2"><button className="rounded-lg border border-zinc-700 px-3 py-2 text-sm text-zinc-300">Cancel</button><button className="rounded-lg bg-red-500 px-3 py-2 text-sm text-white">Remove</button></div>
+      <div className="mt-5 flex justify-end gap-2"><button className="rounded-lg border border-zinc-700 px-3 py-2 text-sm text-zinc-300">Cancel</button><button className="rounded-lg bg-red-600 px-3 py-2 text-sm text-white">Remove</button></div>
     </section>
   );
 }
@@ -1792,7 +1879,10 @@ A tidy menu for secondary actions and contextual choices.
 
 ## When to use
 
-Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+A menu of actions or links opened from a button.
+
+- **Avoid:** Using it for choosing a form value (use a select).
+- **Tip:** Use `aria-haspopup` and `aria-expanded`, support arrow keys, and close on Escape and outside click.
 
 ## Requirements
 
@@ -1852,7 +1942,10 @@ Helpful context, right where it is needed and nowhere else.
 
 ## When to use
 
-Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+Short, non-essential hints for icons or truncated text.
+
+- **Avoid:** Putting essential information or interactive content in a tooltip.
+- **Tip:** Show on focus as well as hover and link it with `aria-describedby`.
 
 ## Requirements
 
@@ -1909,7 +2002,10 @@ Brief, reassuring feedback for actions across your product.
 
 ## When to use
 
-Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+Brief, non-blocking confirmation of something that just happened.
+
+- **Avoid:** Errors that need action; keep those inline.
+- **Tip:** Use `role="status"`, leave it visible long enough to read, and let people dismiss it.
 
 ## Requirements
 
@@ -1967,7 +2063,10 @@ High-visibility feedback that stays close to the action.
 
 ## When to use
 
-Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+Page-level messages about status, warnings or maintenance.
+
+- **Avoid:** Stacking many banners or showing them permanently.
+- **Tip:** Use `role="alert"` only for urgent messages; use `role="status"` for the rest.
 
 ## Requirements
 
@@ -2021,7 +2120,10 @@ Expandable content that keeps longer pages easy to scan.
 
 ## When to use
 
-Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+Progressively revealing secondary content such as FAQs.
+
+- **Avoid:** Hiding content most visitors need.
+- **Tip:** Built on `<details>`/`<summary>` or buttons with `aria-expanded`; keep headings in the right order.
 
 ## Requirements
 
@@ -2075,7 +2177,10 @@ A keyboard-ready starting point for fast actions and navigation.
 
 ## When to use
 
-Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+A keyboard-first launcher for jumping to pages and actions in large apps.
+
+- **Avoid:** Small sites where plain navigation is enough.
+- **Tip:** Open with Ctrl or Cmd K, keep focus in the input, and support arrow keys and Enter.
 
 ## Requirements
 
@@ -2134,7 +2239,10 @@ A confident opening for products with something to say.
 
 ## When to use
 
-A full-width page section for marketing or product pages. Stack sections to build a page.
+The opening of a landing page: one clear promise and one primary action.
+
+- **Avoid:** More than one `<h1>` or competing calls to action.
+- **Tip:** Keep the headline short and make sure text contrast holds over any background image.
 
 ## Requirements
 
@@ -2193,7 +2301,10 @@ Make the right plan easy to understand and even easier to choose.
 
 ## When to use
 
-A full-width page section for marketing or product pages. Stack sections to build a page.
+Comparing plans so a visitor can choose with confidence.
+
+- **Avoid:** Hiding what is included or the billing period.
+- **Tip:** Show the price unit ("per seat / month") and make the recommended plan clear in text, not only by highlight.
 
 ## Requirements
 
@@ -2253,7 +2364,10 @@ Put thoughtful customer stories front and center.
 
 ## When to use
 
-A full-width page section for marketing or product pages. Stack sections to build a page.
+Social proof from a real, named person.
+
+- **Avoid:** Anonymous or invented quotes.
+- **Tip:** Use `<figure>` and `<blockquote>` with a `<figcaption>` for the author.
 
 ## Requirements
 
@@ -2311,7 +2425,10 @@ A balanced overview of what makes a product worth trying.
 
 ## When to use
 
-A full-width page section for marketing or product pages. Stack sections to build a page.
+Summarising three to six benefits side by side.
+
+- **Avoid:** Long lists; they stop being scannable.
+- **Tip:** Lead each item with a benefit in the heading, then one line of detail.
 
 ## Requirements
 
@@ -2384,7 +2501,10 @@ A considered final touch with the links people look for.
 
 ## When to use
 
-A full-width page section for marketing or product pages. Stack sections to build a page.
+Closing navigation, legal links and contact points on every page.
+
+- **Avoid:** Putting the primary call to action only in the footer.
+- **Tip:** Wrap in `<footer>` and group links with clear headings.
 
 ## Requirements
 
@@ -2441,7 +2561,10 @@ A restrained row of trusted names and familiar partners.
 
 ## When to use
 
-A full-width page section for marketing or product pages. Stack sections to build a page.
+Showing the customers or partners you work with.
+
+- **Avoid:** Logos you do not have permission to show.
+- **Tip:** Give each logo an accessible name and keep a consistent visual height.
 
 ## Requirements
 
@@ -2495,7 +2618,10 @@ Answer common questions in a tidy, approachable layout.
 
 ## When to use
 
-A full-width page section for marketing or product pages. Stack sections to build a page.
+Answering the questions people ask before they buy or sign up.
+
+- **Avoid:** Using it to hide important terms.
+- **Tip:** Write questions as people ask them, and keep answers short with a link to more.
 
 ## Requirements
 
@@ -2549,7 +2675,10 @@ A simple invitation to stay in touch and hear what’s next.
 
 ## When to use
 
-A full-width page section for marketing or product pages. Stack sections to build a page.
+Collecting an email address with a clear promise of what they will get.
+
+- **Avoid:** Pre-ticked consent or vague promises.
+- **Tip:** Confirm success in text and explain how often you will write.
 
 ## Requirements
 
@@ -2603,7 +2732,10 @@ Make the numbers that matter easy to scan at a glance.
 
 ## When to use
 
-Showing product data and activity. Prefer clear labels and units over decoration.
+Surfacing a few key numbers with their change over time.
+
+- **Avoid:** Numbers without a time range or unit.
+- **Tip:** Show the trend in text ("+12.8%") as well as color.
 
 ## Requirements
 
@@ -2661,7 +2793,10 @@ An understated area chart for trends that tell a story.
 
 ## When to use
 
-Showing product data and activity. Prefer clear labels and units over decoration.
+Showing how one measure changes over time.
+
+- **Avoid:** Decorative charts with no axis or labels.
+- **Tip:** Give the SVG `role="img"` and an `aria-label` summarising the trend, and offer the data as a table when precision matters.
 
 ## Requirements
 
@@ -2719,7 +2854,10 @@ A useful timeline of the small things moving your team forward.
 
 ## When to use
 
-Showing product data and activity. Prefer clear labels and units over decoration.
+A chronological list of what happened and who did it.
+
+- **Avoid:** Infinite feeds without a way to filter or jump.
+- **Tip:** Use an ordered list and relative times with the exact time in a `title` or `<time>`.
 
 ## Requirements
 
@@ -2776,7 +2914,10 @@ Bring rows of real-world information into clear focus.
 
 ## When to use
 
-Showing product data and activity. Prefer clear labels and units over decoration.
+Comparing rows of structured data across several attributes.
+
+- **Avoid:** Layouts that only need a list of a few items.
+- **Tip:** Use real `<table>`, `<th scope>` and a caption; hide secondary columns on small screens, not the key one.
 
 ## Requirements
 
@@ -2837,7 +2978,10 @@ Show momentum with clear, unobtrusive progress indicators.
 
 ## When to use
 
-Showing product data and activity. Prefer clear labels and units over decoration.
+Showing completion of a task or goal.
+
+- **Avoid:** Indeterminate waits that deserve a spinner.
+- **Tip:** Expose the value with `role="progressbar"` plus `aria-valuenow`, or print the percentage.
 
 ## Requirements
 
@@ -2891,7 +3035,10 @@ Present milestones and project history in readable sequence.
 
 ## When to use
 
-Showing product data and activity. Prefer clear labels and units over decoration.
+Showing ordered events or stages in a process.
+
+- **Avoid:** Events without clear order or dates.
+- **Tip:** Use an ordered list; mark completed and current steps in text.
 
 ## Requirements
 
@@ -2945,7 +3092,10 @@ Keep work moving with a clear, flexible board of tasks.
 
 ## When to use
 
-Showing product data and activity. Prefer clear labels and units over decoration.
+Tracking work across stages such as To do, In progress, Done.
+
+- **Avoid:** Drag-and-drop as the only way to move a card.
+- **Tip:** Provide a keyboard path to change a card's column; the example shows layout, not drag logic.
 
 ## Requirements
 
@@ -2999,7 +3149,10 @@ Bring recent updates together in one quiet, useful panel.
 
 ## When to use
 
-Showing product data and activity. Prefer clear labels and units over decoration.
+A central list of recent updates with read and unread state.
+
+- **Avoid:** Marking everything as important.
+- **Tip:** Show unread with text or an icon as well as color, and offer "Mark all read".
 
 ## Requirements
 
@@ -3053,7 +3206,10 @@ Turn a blank space into a clear, encouraging next step.
 
 ## When to use
 
-Showing product data and activity. Prefer clear labels and units over decoration.
+Explaining what a blank area is for and offering the first action.
+
+- **Avoid:** Blaming the visitor or leaving it blank.
+- **Tip:** One sentence of reassurance and one clear button.
 
 ## Requirements
 
@@ -3112,7 +3268,10 @@ Subtle motion that makes a familiar interaction feel delightful.
 
 ## When to use
 
-Motion and loading states that support the interface rather than decorate it.
+Adding feedback to primary actions with small motion.
+
+- **Avoid:** Motion that delays the action or never stops.
+- **Tip:** Wrap decorative animation in `motion-reduce:` variants.
 
 ## Requirements
 
@@ -3168,7 +3327,10 @@ A little depth and response when a card catches the cursor.
 
 ## When to use
 
-Motion and loading states that support the interface rather than decorate it.
+Giving interactive cards and links a sense of depth on hover.
+
+- **Avoid:** Hover as the only way to reveal important content.
+- **Tip:** Mirror hover styles on `:focus-visible` so keyboard users see them too.
 
 ## Requirements
 
@@ -3226,7 +3388,10 @@ A calm, lightweight indicator while something is on its way.
 
 ## When to use
 
-Motion and loading states that support the interface rather than decorate it.
+Telling people something is in progress when a wait is unavoidable.
+
+- **Avoid:** Spinners for waits under about 300 ms.
+- **Tip:** Add `role="status"` with a text label such as "Loading".
 
 ## Requirements
 
@@ -3283,7 +3448,10 @@ A soft, shifting color accent without the visual noise.
 
 ## When to use
 
-Motion and loading states that support the interface rather than decorate it.
+Adding color and depth to hero areas and feature panels.
+
+- **Avoid:** Placing text where gradient contrast drops below 4.5:1.
+- **Tip:** Test text contrast at the lightest part of the gradient.
 
 ## Requirements
 
@@ -3341,7 +3509,10 @@ A slow-moving ambient glow for moments that need a little magic.
 
 ## When to use
 
-Motion and loading states that support the interface rather than decorate it.
+Subtle ambient motion behind hero content.
+
+- **Avoid:** Strong movement behind readable text.
+- **Tip:** Mark it `aria-hidden`, keep it slow, and disable it under `prefers-reduced-motion`.
 
 ## Requirements
 
@@ -3400,7 +3571,10 @@ Preserve layout while content arrives without a jarring shift.
 
 ## When to use
 
-Motion and loading states that support the interface rather than decorate it.
+Reserving layout space while content loads so the page does not jump.
+
+- **Avoid:** Skeletons that do not match the final layout.
+- **Tip:** Set `aria-busy="true"` on the region and remove the skeleton when data arrives.
 
 ## Requirements
 
@@ -3454,7 +3628,10 @@ A gentle moving text ribbon for a touch of ambient motion.
 
 ## When to use
 
-Motion and loading states that support the interface rather than decorate it.
+A short, repeating banner for announcements or brand words.
+
+- **Avoid:** Carrying information people need to read; moving text is hard to read.
+- **Tip:** Pause on hover and stop entirely for `prefers-reduced-motion`.
 
 ## Requirements
 

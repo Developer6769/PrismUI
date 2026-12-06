@@ -12,7 +12,10 @@ Show people exactly where they are in a nested journey.
 
 ## When to use
 
-Moving between pages or sections. Mark the current location so it is clear where the visitor is.
+Showing where a page sits in a hierarchy and offering a way back up.
+
+- **Avoid:** Pages that are only one level deep.
+- **Tip:** Wrap in `<nav aria-label="Breadcrumb">` and mark the last item `aria-current="page"`.
 
 ## Requirements
 

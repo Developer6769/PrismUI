@@ -12,7 +12,10 @@ Bring rows of real-world information into clear focus.
 
 ## When to use
 
-Showing product data and activity. Prefer clear labels and units over decoration.
+Comparing rows of structured data across several attributes.
+
+- **Avoid:** Layouts that only need a list of a few items.
+- **Tip:** Use real `<table>`, `<th scope>` and a caption; hide secondary columns on small screens, not the key one.
 
 ## Requirements
 

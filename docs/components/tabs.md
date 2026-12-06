@@ -12,7 +12,10 @@ Switch between related views without losing your place.
 
 ## When to use
 
-Moving between pages or sections. Mark the current location so it is clear where the visitor is.
+Switching between peer views of the same content without leaving the page.
+
+- **Avoid:** Using tabs for steps in a sequence (use a stepper).
+- **Tip:** Implement the tab pattern: `role="tablist"`, arrow-key movement, and panels linked with `aria-controls`.
 
 ## Requirements
 

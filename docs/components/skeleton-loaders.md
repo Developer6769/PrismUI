@@ -12,7 +12,10 @@ Preserve layout while content arrives without a jarring shift.
 
 ## When to use
 
-Motion and loading states that support the interface rather than decorate it.
+Reserving layout space while content loads so the page does not jump.
+
+- **Avoid:** Skeletons that do not match the final layout.
+- **Tip:** Set `aria-busy="true"` on the region and remove the skeleton when data arrives.
 
 ## Requirements
 

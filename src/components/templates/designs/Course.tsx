@@ -19,14 +19,14 @@ export default function Course() {
         action={<PillButton onClick={() => setEnrolled(true)} className="bg-violet-700 text-white">{enrolled ? "You’re enrolled" : "Enroll now"} <ArrowUpRight size={13} /></PillButton>} />
       <section className="grid gap-6 p-5 @3xl:grid-cols-[15rem_1fr] @2xl:p-10">
         <aside className="rounded-2xl border border-violet-900/10 bg-white/60 p-4">
-          <span className={cn(overline, "text-zinc-500")}>Course contents</span>
+          <span className={cn(overline, "text-zinc-600")}>Course contents</span>
           <strong className="mb-3 mt-1 block text-lg font-medium">Creative work</strong>
           {lessons.map((lesson, index) => (
             <button key={lesson} onClick={() => setCurrent(index)} className={cn("flex w-full items-center gap-3 rounded-lg px-3 py-2 text-left text-xs transition", current === index ? "bg-violet-700 text-white" : "hover:bg-violet-900/5")}>
-              <i className="font-mono not-italic opacity-60">0{index + 1}</i>{lesson}
+              <i className="font-mono not-italic opacity-80">0{index + 1}</i>{lesson}
             </button>
           ))}
-          <small className="mt-4 flex justify-between text-[10px] tracking-[.14em] text-zinc-500">YOUR PROGRESS <b>{current + 1} OF 6</b></small>
+          <small className="mt-4 flex justify-between text-[10px] tracking-[.14em] text-zinc-600">YOUR PROGRESS <b>{current + 1} OF 6</b></small>
           <div className="mt-2 h-1 rounded-full bg-violet-900/10"><i className="block h-full rounded-full bg-violet-700 transition-all" style={{ width: `${((current + 1) / 6) * 100}%` }} /></div>
         </aside>
         <article id="curriculum">

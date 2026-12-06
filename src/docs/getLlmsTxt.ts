@@ -2,9 +2,10 @@ import { components } from "../data/components";
 import { templates } from "../data/templates";
 import { type ComponentCategory } from "../types/ComponentCategory";
 import { REPO_URL } from "../data/site";
+import { docsBaseUrl } from "./docsBaseUrl";
 import { unique } from "./helpers/unique";
 
-const docUrl = (path: string) => `${REPO_URL}/blob/main/docs/${path}`;
+const docUrl = (path: string) => `${docsBaseUrl}/${path}`;
 
 /** The compact index served at /llms.txt, following the llms.txt convention. */
 export function getLlmsTxt() {

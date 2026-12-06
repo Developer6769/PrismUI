@@ -16,7 +16,7 @@ export default function CodeBlock({ code, filename }: { code: string; filename: 
       <pre className="max-h-[34rem] overflow-auto p-5 font-mono text-[13px] leading-6"><code>
         {code.split(tokenPattern).map((token, index) => <span className={tokenClass(token)} key={`${token}-${index}`}>{token}</span>)}
       </code></pre>
-      <div className="flex items-center justify-between border-t border-white/10 px-4 py-2 text-[11px] text-white/40">
+      <div className="flex items-center justify-between border-t border-white/10 px-4 py-2 text-[11px] text-white/60">
         <span className="inline-flex items-center gap-2"><i className="size-1.5 rounded-full bg-emerald-400" /> All systems look good</span>
         <span>UTF-8 · TypeScript JSX</span>
       </div>

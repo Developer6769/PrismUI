@@ -20,7 +20,7 @@ export function DButton({ kind = "primary", small, className, ...props }: Compon
         small ? "h-8 px-3 text-xs" : "h-10 px-4 text-sm",
         kind === "primary" && primary,
         kind === "secondary" && "border border-d-line bg-d-bg text-d-fg hover:bg-d-soft",
-        kind === "danger" && "bg-red-500 text-white hover:bg-red-400",
+        kind === "danger" && "bg-red-600 text-white hover:bg-red-500",
         className,
       )}
       {...props}

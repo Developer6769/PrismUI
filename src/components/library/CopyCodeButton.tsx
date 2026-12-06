@@ -14,7 +14,7 @@ export function CopyCodeButton({ component }: { component: LibraryComponent }) {
       <button
         className="inline-flex items-center gap-1.5 text-muted transition hover:text-accent"
         onClick={() => void copyCode()}
-        aria-label={`Copy ${component.name} code`}
+        aria-label={`Copy code for ${component.name}`}
       >
         {copied ? <Check size={14} /> : <Copy size={14} />}
         {copied ? "Copied" : "Copy code"}

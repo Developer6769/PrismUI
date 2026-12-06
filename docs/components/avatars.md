@@ -12,7 +12,10 @@ A simple way to put a face to a name, from solo to stacked.
 
 ## When to use
 
-A small building block. Compose it inside larger layouts instead of restyling it per screen.
+Representing a person or account, from a single face to an overlapping stack with a +N overflow.
+
+- **Avoid:** Showing initials only when a profile photo is available.
+- **Tip:** Give image avatars an `alt` with the person's name; keep initials avatars readable at the smallest size.
 
 ## Requirements
 

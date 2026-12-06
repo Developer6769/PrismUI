@@ -9,7 +9,7 @@ export function TableDemo() {
     <div className="w-full max-w-lg overflow-hidden rounded-xl border border-d-line bg-d-bg">
       <table className="w-full text-left text-sm">
         <caption className="sr-only">Projects and their current status</caption>
-        <thead><tr className="border-b border-d-line text-[10px] uppercase tracking-[.14em] text-d-muted"><th scope="col" className="px-4 py-3 font-medium">Project</th><th scope="col" className="px-4 py-3 font-medium">Status</th><th scope="col" className="hidden px-4 py-3 font-medium @sm:table-cell">Updated</th><th scope="col" aria-label="Actions" /></tr></thead>
+        <thead><tr className="border-b border-d-line text-[10px] uppercase tracking-[.14em] text-d-muted"><th scope="col" className="px-4 py-3 font-medium">Project</th><th scope="col" className="px-4 py-3 font-medium">Status</th><th scope="col" className="hidden px-4 py-3 font-medium @sm:table-cell">Updated</th><th scope="col"><span className="sr-only">Actions</span></th></tr></thead>
         <tbody>
           {rows.map(([icon, name, status, updated, badge, iconTone], index) => (
             <tr key={name} className={cn("border-b border-d-line last:border-0 transition", step === index + 1 && "bg-d-soft")}>

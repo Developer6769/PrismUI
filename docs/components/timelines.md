@@ -12,7 +12,10 @@ Present milestones and project history in readable sequence.
 
 ## When to use
 
-Showing product data and activity. Prefer clear labels and units over decoration.
+Showing ordered events or stages in a process.
+
+- **Avoid:** Events without clear order or dates.
+- **Tip:** Use an ordered list; mark completed and current steps in text.
 
 ## Requirements
 

@@ -12,7 +12,10 @@ Make the right plan easy to understand and even easier to choose.
 
 ## When to use
 
-A full-width page section for marketing or product pages. Stack sections to build a page.
+Comparing plans so a visitor can choose with confidence.
+
+- **Avoid:** Hiding what is included or the billing period.
+- **Tip:** Show the price unit ("per seat / month") and make the recommended plan clear in text, not only by highlight.
 
 ## Requirements
 

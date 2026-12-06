@@ -12,7 +12,10 @@ Bring recent updates together in one quiet, useful panel.
 
 ## When to use
 
-Showing product data and activity. Prefer clear labels and units over decoration.
+A central list of recent updates with read and unread state.
+
+- **Avoid:** Marking everything as important.
+- **Tip:** Show unread with text or an icon as well as color, and offer "Mark all read".
 
 ## Requirements
 

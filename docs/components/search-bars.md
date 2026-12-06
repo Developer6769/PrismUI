@@ -12,7 +12,10 @@ Find what you need with a clear, keyboard-friendly search.
 
 ## When to use
 
-Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+Finding items in a known set: a library, a docs site, a list.
+
+- **Avoid:** Searching on every keystroke against a slow backend without debouncing.
+- **Tip:** Label the field (`aria-label` if no visible label) and support Enter to submit and Escape to clear.
 
 ## Requirements
 

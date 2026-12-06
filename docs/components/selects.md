@@ -12,7 +12,10 @@ A compact choice control for short, familiar option lists.
 
 ## When to use
 
-A small building block. Compose it inside larger layouts instead of restyling it per screen.
+Choosing one option from a short, familiar list (about 3 to 12 items).
+
+- **Avoid:** Long searchable lists (use a command menu or combobox) or two options (use radios or a toggle).
+- **Tip:** The native `<select>` already works with keyboards and screen readers; keep it that way.
 
 ## Requirements
 

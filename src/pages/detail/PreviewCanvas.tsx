@@ -22,7 +22,7 @@ export function PreviewCanvas({ component, viewport, light, accent, radius, vari
       "bg-[#0c0c0f] bg-[radial-gradient(#ffffff0a_1px,transparent_1px)] bg-[size:17px_17px]",
       light && "light-canvas bg-[#f0eef2] bg-[radial-gradient(#2118300d_1px,transparent_1px)]",
     )}>
-      <span className={cn("absolute right-4 top-3 text-[10px] font-medium tracking-[.14em]", light ? "text-black/40" : "text-white/35")}>{viewportPx[viewport]} PX</span>
+      <span className={cn("absolute right-4 top-3 text-[10px] font-medium tracking-[.14em]", light ? "text-black/40" : "text-white/60")}>{viewportPx[viewport]} PX</span>
       <div className={cn("preview-frame mx-auto transition-[max-width] duration-300", viewportWidths[viewport])}>
         <ComponentDemo kind={component.kind} accent={accent} radius={radius} light={light} variation={variation} />
       </div>

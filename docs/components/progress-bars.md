@@ -12,7 +12,10 @@ Show momentum with clear, unobtrusive progress indicators.
 
 ## When to use
 
-Showing product data and activity. Prefer clear labels and units over decoration.
+Showing completion of a task or goal.
+
+- **Avoid:** Indeterminate waits that deserve a spinner.
+- **Tip:** Expose the value with `role="progressbar"` plus `aria-valuenow`, or print the percentage.
 
 ## Requirements
 

@@ -1,6 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
-import { CHANGELOG_URL, REPO_URL } from "../../../data/site";
+import { CHANGELOG_URL, ISSUES_URL, REPO_URL } from "../../../data/site";
 import { FooterColumn } from "./FooterColumn";
 import { footerLink } from "./footerLink";
 
@@ -18,7 +18,7 @@ export function FooterLinks() {
         <Link to="/docs#support" className={footerLink}>Support</Link>
       </FooterColumn>
       <FooterColumn title="The studio">
-        <a href="mailto:hello@prismui.design" className={footerLink}>Get in touch</a>
+        <a href={ISSUES_URL} target="_blank" rel="noreferrer" className={footerLink}>Get in touch <ArrowUpRight size={12} /></a>
         <a href={CHANGELOG_URL} target="_blank" rel="noreferrer" className={footerLink}>Changelog <ArrowUpRight size={12} /></a>
       </FooterColumn>
     </div>
