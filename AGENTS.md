@@ -53,6 +53,7 @@ docs/                                GENERATED. One Markdown file per component 
 
 - **Styling is Tailwind utilities only.** There is no custom stylesheet beyond `src/styles.css` (design tokens, keyframes). Use the semantic tokens (`bg-page`, `bg-surface`, `text-fg`, `text-muted`, `border-line`, `text-accent`) so light and dark both work. Dark is the default theme; light is applied with the `light-mode` class.
 - **Responsive demos use container queries** (`@container`, `@sm:`), not viewport breakpoints, because they render inside resizable preview frames.
+- **Card previews do not autoplay.** In `compact` mode `ComponentDemo` only plays while hovered; the detail page plays on its own. Both stop for `prefers-reduced-motion` and after the visitor interacts.
 - **Demos are driven by `DemoContext`** (`step`, `playing`, `variation`). Use `useAuto(...)` for values that follow the autoplay script until the visitor interacts.
 - **Avoid synchronous `setState` in effects** (the `react-hooks/set-state-in-effect` rule is on).
 - **One purpose per file.** Do not add a second component, hook or unrelated constant to an existing file; create a new file next to it. Pages stay thin: they compose section components from their own folder.
