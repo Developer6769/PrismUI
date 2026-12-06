@@ -30,6 +30,7 @@ jobs:
         run: npm run build
         env:
           BASE_PATH: /${{ github.event.repository.name }}/
+          SITE_URL: https://${{ github.repository_owner }}.github.io
       - name: Single-page-app fallback
         run: cp dist/index.html dist/404.html
       - uses: actions/configure-pages@v5
