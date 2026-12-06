@@ -1,36 +1,65 @@
-import { ArrowRight, ArrowUpRight, Check, Layers3, Sparkles } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Check, Layers3 } from "lucide-react";
 import { Link } from "react-router-dom";
 import { templates } from "../data/components";
+import TemplateThumb from "../components/TemplateThumb";
+import { Breadcrumbs, ButtonLink, Eyebrow, PageHero } from "../components/ui";
+import { container } from "../components/cn";
 import { useDocumentTitle } from "../hooks/useDocumentTitle";
-
-function TemplateVisual({ kind }: { kind: string }) {
-  if (kind === "dashboard") return <div className="template-dashboard"><div className="template-mini-sidebar"><span className="template-mini-logo">p.</span><i /><i /><i /><i /></div><div className="template-mini-main"><div className="template-mini-top"><span>Good morning, Alex <span>✳</span></span><i /></div><div className="template-mini-stats"><i /><i /><i /></div><div className="template-mini-chart"><span /><i /></div><div className="template-mini-bottom"><i /><i /></div></div></div>;
-  if (kind === "landing") return <div className="template-landing"><div className="template-landing-nav"><b>northstar.</b><span>About &nbsp; Work &nbsp; Notes</span><i /></div><div className="template-landing-content"><span>INDEPENDENT DIGITAL STUDIO</span><strong>Ideas that<br />find their <em>people.</em></strong><i>We make thoughtful things for a world that needs more of them.</i><b>Explore our work ↗</b></div><span className="template-landing-number">EST. 2019 — 2025</span></div>;
-  if (kind === "auth") return <div className="template-auth"><div className="template-auth-side"><span>◈ &nbsp; SOMETHING GOOD</span><strong>A quieter place<br />to do your <em>best work.</em></strong><small>GOOD WORK, WELL MADE.</small></div><div className="template-auth-form"><b>Welcome back</b><span>Let’s pick up right where you left off.</span><i /><i /><button>Continue →</button><small>New here? Make an account</small></div></div>;
-  if (kind === "portfolio") return <div className="template-portfolio"><div className="template-portfolio-nav"><b>Mara Studio</b><span>Work &nbsp; About &nbsp; Contact</span></div><div className="template-portfolio-copy"><span>INDEPENDENT DESIGN STUDIO</span><strong>Objects with<br /><em>a point of view.</em></strong></div><div className="template-portfolio-grid"><i /><i /><i /></div></div>;
-  if (kind === "commerce") return <div className="template-commerce"><div className="template-commerce-nav"><b>fieldstore</b><span>Shop &nbsp; Journal &nbsp; Bag (0)</span></div><div className="template-commerce-shell"><aside><span>SHOP BY</span><b>Everything</b><i>Objects</i><i>Textiles</i><i>Paper goods</i></aside><section><header><span>THE EVERYDAY COLLECTION · 12 OBJECTS</span><b>Filter +</b></header><div className="template-commerce-grid"><i /><i /><i /></div><footer><span>Stoneware cup</span><span>Linen throw</span><span>Field notes</span></footer></section></div></div>;
-  if (kind === "editorial") return <div className="template-editorial"><div className="template-editorial-nav"><b>The Sunday Edit</b><span>Stories &nbsp; Culture &nbsp; Subscribe</span></div><div className="template-editorial-copy"><span>PLACES · ISSUE 18</span><strong>A slower weekend<br /><em>by the water.</em></strong></div><aside><span>FROM THE EDITORS</span><i /><i /><i /></aside></div>;
-  if (kind === "waitlist") return <div className="template-waitlist"><span>COMING SOON</span><strong>Make more room for<br /><em>good work.</em></strong><p>A calmer place to plan, create, and share.</p><div><i>you@company.com</i><button>Join waitlist</button></div></div>;
-  if (kind === "event") return <div className="template-event"><div><b>FIELDNOTES <small>/ SUMMIT 2026</small></b><span>Speakers &nbsp; Schedule &nbsp; Tickets</span></div><aside className="template-event-date"><strong>18—19</strong><span>SEPT · COPENHAGEN</span><b>GET TICKETS ↗</b></aside><section className="template-event-agenda"><header><span>DAY ONE · MAIN STAGE</span><b>THURSDAY, SEPTEMBER 18</b></header><i><small>09:30</small><strong>A more human internet</strong><span>Mina Patel · Fieldwork</span></i><i><small>11:00</small><strong>Making space for better ideas</strong><span>Jonas Berg · Common Ground</span></i><i><small>14:15</small><strong>The things we build together</strong><span>Panel · Main stage</span></i></section></div>;
-  if (kind === "restaurant") return <div className="template-restaurant"><div><b>OLIVE <span>&</span> OAK</b><span>Our menu &nbsp; Our story &nbsp; Reservations</span></div><section className="template-restaurant-board"><header><span>SEASONAL COOKING · COPENHAGEN</span><strong>From the kitchen</strong><i>Ingredients from nearby. A little fire. Plenty of time.</i></header><aside><span>TONIGHT’S MENU</span><i><b>Charred carrots</b><small>Hazelnut · herbs · cultured cream <em>$16</em></small></i><i><b>Roast chicken</b><small>Lemon · garden greens · pan jus <em>$29</em></small></i><i><b>Olive oil cake</b><small>Stone fruit · crème fraîche <em>$12</em></small></i></aside><footer><b>DINNER TUES—SUN · 17:00—23:00</b><span>RESERVE YOUR TABLE ↗</span></footer></section></div>;
-  if (kind === "course") return <div className="template-course"><div><b>COMMON SCHOOL</b><span>Curriculum &nbsp; Instructor</span></div><section className="template-course-workspace"><aside><span>YOUR CURRICULUM</span><i className="selected"><b>01</b> Find the real question</i><i><b>02</b> Make a first version</i><i><b>03</b> Share, learn, refine</i><small>6 WEEKS · SELF-PACED</small></aside><article><span>THE PRACTICE OF CREATIVE WORK</span><strong>Make your next<br />big idea <em>happen.</em></strong><i>A practical course for moving from a spark to something real.</i><button>VIEW COURSE ↗</button></article></section></div>;
-  if (kind === "product") return <div className="template-product"><div><b>◉ orbit</b><span>Workspace &nbsp; Projects &nbsp; Settings</span></div><section className="template-product-workspace"><aside><b>THIS WEEK</b><i>Overview</i><i>Projects</i><i>Team</i><small>3 projects active</small></aside><article><header><span>MONDAY, MAY 12</span><b>Good things are moving.</b><button>+ New project</button></header><div className="template-product-cards"><i><b>SPRING LAUNCH</b><strong>72%</strong><small>On track · 4 tasks left</small></i><i><b>WEBSITE REFRESH</b><strong>48%</strong><small>In progress · 8 tasks left</small></i><i><b>BRAND SYSTEM</b><strong>96%</strong><small>Almost there · 1 task left</small></i></div><footer>PROJECT OVERVIEW <span>View all projects →</span></footer></article></section></div>;
-  if (kind === "mobile-app") return <div className="template-mobile-app"><div><b>◒ small hours</b><span>Our approach &nbsp; Get the app</span></div><section><span>A LITTLE SPACE FOR YOU</span><strong>Find your<br /><em>own rhythm.</em></strong><i>Gentle routines for a fuller, calmer day.</i><b>EXPLORE THE APP ↗</b></section><aside><span>YOUR DAY, GENTLY</span><strong>Today, at your pace</strong><i /><i /><i /></aside></div>;
-  if (kind === "nonprofit") return <div className="template-nonprofit"><div><b>GOOD GROUND <span>FUND</span></b><span>Our work &nbsp; Stories &nbsp; Give</span></div><section className="template-nonprofit-campaign"><header><span>GROWING CHANGE, TOGETHER</span><strong>Small gifts.<br /><em>Lasting roots.</em></strong><i>Back the neighbors building a brighter future.</i></header><aside><span>COMMUNITY GOAL</span><strong>$84,260</strong><i /><small>72% RAISED · 18 PROJECTS FUNDED</small><b>CHOOSE A GIFT ↗</b></aside></section><footer className="template-nonprofit-impact"><span><b>18</b> Neighborhood projects</span><span><b>240</b> Local volunteers</span><span><b>6</b> Communities supported</span></footer></div>;
-  if (kind === "real-estate") return <div className="template-real-estate"><div><b>STILLWATER <span>HOMES</span></b><span>Places &nbsp; Our people &nbsp; Contact</span></div><section className="template-real-estate-search"><span>FIND A PLACE THAT FEELS LIKE YOURS</span><div><i>Location <b>Any neighborhood</b></i><i>Home type <b>All homes</b></i><i>Price range <b>$300k—$900k</b></i><button>SEARCH HOMES ↗</button></div></section><aside className="template-real-estate-listings"><header><span>THOUGHTFUL HOMES, FOUND</span><b>View all 24 →</b></header><section><i><b>01</b><strong>The Willow House</strong><small>North Shore · 3 bed · $685k</small></i><i><b>02</b><strong>Light over the water</strong><small>Harbor Point · 2 bed · $540k</small></i></section></aside></div>;
-  if (kind === "wellness") return <div className="template-wellness"><div><b>STILL <span>WELLNESS</span></b><span>Classes &nbsp; Teachers &nbsp; Visit</span></div><section className="template-wellness-schedule"><header><span>MOVE AT YOUR OWN PACE</span><strong>This week at Still</strong><i>Find a little room in your week.</i></header><aside><i><b>MON · 9:30</b><strong>Slow flow</strong><small>Mina · All levels</small></i><i><b>WED · 18:00</b><strong>Restore</strong><small>Jo · All levels</small></i><i><b>SAT · 10:00</b><strong>Open practice</strong><small>Sam · All levels</small></i></aside><footer>3 CLASSES THIS WEEK <b>SEE THE FULL SCHEDULE ↗</b></footer></section></div>;
-  return <div className="template-pricing"><div><span>MADE FOR SMALL TEAMS</span><strong>Simple plans.<br />Serious <em>momentum.</em></strong><small>One clear plan for the work that matters.</small></div><div className="template-pricing-plan"><span>STUDIO</span><strong>$24 <small>/ month</small></strong><i /><i /><i /><button>Get started →</button></div></div>;
-}
 
 export default function TemplatesPage() {
   useDocumentTitle("Templates");
   return (
-    <main className="templates-page page-width">
-      <div className="breadcrumbs page-breadcrumb"><Link to="/">Home</Link><span>/</span><strong>Templates</strong></div>
-      <section className="templates-heading"><div><span className="eyebrow"><Sparkles size={12} /> START SOMEWHERE GOOD</span><h1>Good ideas,<br /><span>ready to go.</span></h1><p>Complete starting points for your next big thing.<br className="desktop-break" /> Take a little inspiration. Make it entirely yours.</p></div><div className="template-heading-note"><span className="template-heading-icon"><Layers3 size={17} /></span><span><strong>Thoughtful by design.</strong><small>Every template is fully responsive,<br />easy to customize, and yours to remix.</small></span></div></section>
-      <div className="template-filter-line"><span>THE STARTER COLLECTION <i /> {String(templates.length).padStart(2, "0")} TEMPLATES</span><span>DESIGNED TO GET YOU THERE <ArrowUpRight size={13} /></span></div>
-      <section className="templates-grid">{templates.map((template, index) => <article className="template-card" key={template.slug}><Link className={`template-visual template-visual-${template.kind}`} to={`/templates/${template.slug}`} aria-label={`Preview ${template.title}`}><TemplateVisual kind={template.kind} /><span className="template-visual-link"><ArrowUpRight size={15} /></span><span className="template-card-number">{String(index + 1).padStart(2, "0")}</span></Link><div className="template-info"><div><span className="component-category">{template.category}</span><h2>{template.title}</h2></div><span className="template-ready"><Check size={12} /> READY TO REMIX</span><p>{template.description}</p><div className="template-bottom"><div className="template-tags">{template.tags.map((tag) => <span key={tag}>{tag}</span>)}</div><Link to={`/templates/${template.slug}`} aria-label={`Explore ${template.title}`}><ArrowRight size={16} /></Link></div></div></article>)}</section>
-      <section className="templates-end"><span className="eyebrow">A LITTLE LESS BLANK CANVAS</span><h2>Start with a spark.<br /><span>See where it takes you.</span></h2><p>Everything here is a beginning, not a boundary.</p><Link to="/components" className="button-primary">Explore individual components <ArrowRight size={15} /></Link></section>
+    <main className={`${container} pb-8`}>
+      <Breadcrumbs items={[{ label: "Home", to: "/" }, { label: "Templates" }]} />
+      <PageHero
+        eyebrow="Start somewhere good"
+        title="Good ideas,"
+        accent="ready to go."
+        aside={
+          <div className="flex max-w-xs items-start gap-3 rounded-xl border border-line bg-surface p-4">
+            <span className="grid size-9 shrink-0 place-items-center rounded-lg bg-tint text-accent"><Layers3 size={17} /></span>
+            <span className="text-sm"><strong className="block font-medium">Thoughtful by design.</strong><small className="text-xs leading-5 text-muted">Every template is fully responsive, easy to customize, and yours to remix.</small></span>
+          </div>
+        }
+      >
+        Complete starting points for your next big thing. Take a little inspiration. Make it entirely yours.
+      </PageHero>
+
+      <div className="flex items-center justify-between py-5 text-[11px] font-medium uppercase tracking-[.14em] text-muted-2">
+        <span>The starter collection · {String(templates.length).padStart(2, "0")} templates</span>
+        <span className="hidden items-center gap-1 sm:inline-flex">Designed to get you there <ArrowUpRight size={13} /></span>
+      </div>
+
+      <section className="grid gap-5 md:grid-cols-2">
+        {templates.map((template, index) => (
+          <article key={template.slug} className="group overflow-hidden rounded-xl border border-line bg-surface transition duration-200 hover:-translate-y-0.5 hover:border-accent/40 hover:shadow-xl hover:shadow-black/20">
+            <div className="relative border-b border-line">
+              <TemplateThumb kind={template.kind} />
+              <Link to={`/templates/${template.slug}`} aria-label={`Preview ${template.title}`} className="absolute inset-0" />
+              <span className="pointer-events-none absolute left-3 top-3 rounded-full bg-black/60 px-2.5 py-1 font-mono text-[11px] text-white backdrop-blur">{String(index + 1).padStart(2, "0")}</span>
+              <span className="pointer-events-none absolute right-3 top-3 grid size-8 place-items-center rounded-full bg-white text-black opacity-0 transition group-hover:opacity-100"><ArrowUpRight size={15} /></span>
+            </div>
+            <div className="p-5">
+              <div className="flex items-start justify-between gap-3">
+                <div><span className="text-xs font-medium text-accent">{template.category}</span><h2 className="mt-1 text-xl font-medium tracking-tight">{template.title}</h2></div>
+                <span className="inline-flex items-center gap-1 rounded-full bg-tint px-2.5 py-1 text-[10px] font-medium uppercase tracking-wider text-accent"><Check size={11} /> Ready to remix</span>
+              </div>
+              <p className="mt-2 text-sm leading-6 text-muted">{template.description}</p>
+              <div className="mt-4 flex items-center justify-between border-t border-line-soft pt-4">
+                <div className="flex flex-wrap gap-2">{template.tags.map((tag) => <span key={tag} className="rounded-full border border-line bg-surface-2 px-3 py-1 text-xs text-muted">{tag}</span>)}</div>
+                <Link to={`/templates/${template.slug}`} aria-label={`Explore ${template.title}`} className="text-muted transition hover:text-accent"><ArrowRight size={18} /></Link>
+              </div>
+            </div>
+          </article>
+        ))}
+      </section>
+
+      <section className="mt-20 rounded-2xl border border-line bg-surface px-6 py-16 text-center">
+        <Eyebrow>A little less blank canvas</Eyebrow>
+        <h2 className="mt-4 text-4xl font-medium leading-tight tracking-tight">Start with a spark.<br /><span className="font-serif font-normal italic text-accent-soft">See where it takes you.</span></h2>
+        <p className="mt-3 text-muted">Everything here is a beginning, not a boundary.</p>
+        <ButtonLink to="/components" className="mt-7">Explore individual components <ArrowRight size={15} /></ButtonLink>
+      </section>
     </main>
   );
 }
