@@ -7,6 +7,7 @@
  */
 import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
+
 import { components } from "../src/data/components.ts";
 import { templates } from "../src/data/templates.ts";
 import { getComponentMarkdown } from "../src/docs/getComponentMarkdown.ts";

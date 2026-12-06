@@ -1,5 +1,6 @@
-import type { ButtonVariant } from "./ButtonVariant";
 import { cn } from "../utils/cn";
+
+import type { ButtonVariant } from "./ButtonVariant";
 
 export function buttonClass(variant: ButtonVariant = "primary", extra?: string) {
   return cn(
