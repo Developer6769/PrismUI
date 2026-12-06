@@ -6,7 +6,7 @@ import { Frame } from "../shared/Frame";
 import { Serif } from "../shared/Serif";
 import { useAutoDemo } from "../shared/useAutoDemo";
 
-const input = "mt-1.5 h-10 w-full rounded-lg border border-white/15 bg-white/[.04] px-3 text-sm text-white outline-none transition placeholder:text-white/30 focus:border-violet-300";
+const input = "mt-1.5 h-10 w-full rounded-lg border border-white/15 bg-white/[.04] px-3 text-sm text-white outline-none transition placeholder:text-white/60 focus:border-violet-300";
 
 export default function Auth() {
   const [isSignUp, setIsSignUp] = useState(false);
@@ -50,7 +50,7 @@ export default function Auth() {
           <h2 className="mt-4 text-4xl font-medium leading-[1.05] tracking-tight">A quieter place<br />to do your <Serif className="text-violet-300">best work.</Serif></h2>
           <p className="mt-4 max-w-sm text-white/55">A little more space for the thoughts that matter and the people who make them happen.</p>
         </div>
-        <span className="text-[10px] tracking-[.16em] text-white/35">GOOD WORK, WELL MADE. &nbsp; © 2025</span>
+        <span className="text-[10px] tracking-[.16em] text-white/60">GOOD WORK, WELL MADE. &nbsp; © 2025</span>
       </section>
       <section className="grid place-items-center p-6 @2xl:p-10">
         <form onSubmit={submit} className="w-full max-w-sm">
@@ -66,10 +66,10 @@ export default function Auth() {
           <button type="submit" className="flex h-10 w-full items-center justify-center gap-2 rounded-lg bg-violet-300 text-xs font-medium text-black transition hover:brightness-110">
             {submitted ? "Continue to workspace" : isSignUp ? "Create account" : "Sign in"} <ArrowRight size={14} />
           </button>
-          <div className={cn("my-4 flex items-center gap-3 text-[10px] tracking-[.16em] text-white/35", "before:h-px before:flex-1 before:bg-white/10 after:h-px after:flex-1 after:bg-white/10")}>OR CONTINUE WITH</div>
+          <div className={cn("my-4 flex items-center gap-3 text-[10px] tracking-[.16em] text-white/60", "before:h-px before:flex-1 before:bg-white/10 after:h-px after:flex-1 after:bg-white/10")}>OR CONTINUE WITH</div>
           <button type="button" className="flex h-10 w-full items-center justify-center gap-2 rounded-lg border border-white/15 text-xs transition hover:bg-white/5"><b className="text-sm">G</b> Continue with Google</button>
-          <small className="mt-4 block text-center text-white/45">{isSignUp ? "Already have an account?" : "New to Something Good?"} <button type="button" onClick={switchMode} className="text-violet-300">{isSignUp ? "Sign in" : "Create an account"}</button></small>
-          <span className="mt-6 block text-center text-[11px] text-white/30">By continuing, you agree to our Terms and Privacy Policy.</span>
+          <small className="mt-4 block text-center text-white/60">{isSignUp ? "Already have an account?" : "New to Something Good?"} <button type="button" onClick={switchMode} className="text-violet-300">{isSignUp ? "Sign in" : "Create an account"}</button></small>
+          <span className="mt-6 block text-center text-[11px] text-white/60">By continuing, you agree to our Terms and Privacy Policy.</span>
         </form>
       </section>
     </Frame>

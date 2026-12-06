@@ -18,8 +18,8 @@ export function HeroShowcase() {
       <div className="overflow-hidden rounded-xl border border-white/10 bg-[#111114] text-[#f1edf2] shadow-2xl shadow-black/40">
         <div className="flex items-center gap-3 border-b border-white/10 px-4 py-2.5">
           <div className="flex gap-1.5"><i className="size-2.5 rounded-full bg-white/15" /><i className="size-2.5 rounded-full bg-white/15" /><i className="size-2.5 rounded-full bg-white/15" /></div>
-          <span className="flex-1 text-center font-mono text-[11px] text-white/40">your-next-idea.com</span>
-          <ArrowUpRight size={13} className="text-white/40" />
+          <span className="flex-1 text-center font-mono text-[11px] text-white/60">your-next-idea.com</span>
+          <ArrowUpRight size={13} className="text-white/60" />
         </div>
         <div className="relative flex min-h-80 flex-col justify-between p-6 sm:p-8">
           <div className="flex items-center justify-between text-xs text-white/60">
@@ -32,7 +32,7 @@ export function HeroShowcase() {
             <p className="mt-4 max-w-xs text-sm leading-6 text-white/55">A little more space for the work that moves all of us forward.</p>
             <span className="mt-5 inline-flex items-center gap-2 rounded-full bg-[#e7ddff] px-4 py-2 text-xs font-medium text-[#1a1720]">Discover our studio <ArrowRight size={13} /></span>
           </div>
-          <div className="flex items-center justify-between text-[10px] uppercase tracking-[.14em] text-white/35">
+          <div className="flex items-center justify-between text-[10px] uppercase tracking-[.14em] text-white/60">
             <span>Independent by nature</span>
             <span className="inline-flex items-center gap-1">Scroll to explore <ArrowDownRight size={12} /></span>
           </div>
