@@ -137,7 +137,7 @@ export default function Header({ light, onToggleTheme }: HeaderProps) {
           <button className={iconButton} onClick={onToggleTheme} aria-label={light ? "Switch to dark theme" : "Switch to light theme"}>
             {light ? <Moon size={16} /> : <Sun size={16} />}
           </button>
-          <Link to="/components" className={buttonClass("secondary", "hidden h-9 sm:inline-flex")}>Explore library <ArrowRight size={14} /></Link>
+          <Link to="/components" className={buttonClass("secondary", "h-9 max-sm:hidden")}>Explore library <ArrowRight size={14} /></Link>
           <button className={cn(iconButton, "md:hidden")} onClick={() => setMobileOpen(!mobileOpen)} aria-label={mobileOpen ? "Close menu" : "Open menu"} aria-expanded={mobileOpen}>
             {mobileOpen ? <X size={18} /> : <Menu size={18} />}
           </button>

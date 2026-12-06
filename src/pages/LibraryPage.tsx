@@ -94,7 +94,7 @@ export default function LibraryPage() {
         </div>
       </div>
 
-      <div className="grid gap-8 lg:grid-cols-[13rem_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[13rem_minmax(0,1fr)]">
         <aside className={cn("lg:sticky lg:top-24 lg:block lg:self-start", mobileFiltersOpen ? "block" : "hidden")}>
           <span className="mb-2 block px-3 text-[11px] font-medium uppercase tracking-[.14em] text-muted-2">Collections</span>
           <nav className="flex flex-col gap-0.5" aria-label="Collections">

@@ -95,7 +95,7 @@ export default function HomePage() {
   ];
 
   return (
-    <main>
+    <main className="overflow-x-clip">
       <section className={`${container} grid items-center gap-14 py-14 lg:grid-cols-[1.05fr_1fr] lg:py-20`}>
         <div>
           <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.45 }}>

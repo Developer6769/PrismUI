@@ -30,7 +30,7 @@ export default function DocsPage() {
   return (
     <main className={`${container} pb-8`}>
       <Breadcrumbs items={[{ label: "Home", to: "/" }, { label: "Documentation" }]} />
-      <div className="grid gap-10 lg:grid-cols-[14rem_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-10 lg:grid-cols-[14rem_minmax(0,1fr)]">
         <aside className="lg:sticky lg:top-24 lg:self-start">
           <span className="mb-3 block px-3 text-[11px] font-medium uppercase tracking-[.14em] text-muted-2">Getting started</span>
           <nav className="flex gap-1 overflow-x-auto lg:flex-col lg:overflow-visible" aria-label="Documentation sections">
