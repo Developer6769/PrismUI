@@ -1,0 +1,1 @@
+export default `<button type="button" className="grid min-h-32 w-full max-w-sm place-items-center rounded-xl border border-dashed border-zinc-700 bg-zinc-900 p-5 text-center text-zinc-300"><span className="text-2xl text-violet-300">↗</span><strong className="mt-2 text-sm">Drop files here</strong><small className="mt-1 text-xs text-zinc-500">or click to browse</small></button>`;

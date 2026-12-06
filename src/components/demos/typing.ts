@@ -1,6 +1,8 @@
 import { useEffect, useRef } from "react";
+
 import { createTypewriter } from "../../utils/typewriter";
-import { useDemo } from "./context";
+
+import { useDemo } from "./context/useDemo";
 
 type Typewriter = ReturnType<typeof createTypewriter>;
 

@@ -1,0 +1,1 @@
+export default `<button className="inline-flex items-center gap-2 rounded-lg bg-violet-300 px-4 py-2.5 text-sm font-medium text-zinc-950 transition hover:bg-violet-200">\n  Get started <span aria-hidden="true">↗</span>\n</button>`;

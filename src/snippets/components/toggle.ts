@@ -1,0 +1,1 @@
+export default `<label className="flex max-w-sm items-center justify-between rounded-lg border border-zinc-800 bg-zinc-900 p-4 text-sm text-zinc-100">\n  <span>Weekly digest<small className="mt-1 block text-xs text-zinc-500">A thoughtful summary, every Monday.</small></span>\n  <input type="checkbox" role="switch" defaultChecked className="size-4 accent-violet-400" />\n</label>`;

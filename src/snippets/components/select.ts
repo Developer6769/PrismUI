@@ -1,0 +1,1 @@
+export default `<label className="grid max-w-xs gap-2 text-sm text-zinc-300">Workspace<select className="h-10 rounded-lg border border-zinc-700 bg-zinc-900 px-3 text-zinc-100"><option>Northstar Studio</option><option>Common Ground</option></select></label>`;

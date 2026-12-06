@@ -1,0 +1,1 @@
+export default `<div role="alert" className="flex max-w-xl items-start gap-3 rounded-lg border border-amber-900/60 bg-amber-950/30 p-4 text-amber-100"><span aria-hidden="true">◉</span><span><strong className="text-sm">Maintenance window</strong><small className="mt-1 block text-xs text-amber-200/70">We’ll be making improvements Sunday at 02:00.</small></span></div>`;

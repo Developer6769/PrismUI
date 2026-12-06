@@ -1,0 +1,1 @@
+export default `<div className="flex max-w-xl flex-wrap items-center justify-between gap-6 border-y border-zinc-800 py-6 text-sm font-medium tracking-wider text-zinc-400"><span>NORTHSTAR</span><span className="font-serif text-lg">Common</span><span>APERTURE</span><span className="font-serif text-lg">Fieldwork</span></div>`;

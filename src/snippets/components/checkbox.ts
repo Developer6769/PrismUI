@@ -1,0 +1,1 @@
+export default `<label className="flex items-start gap-3 text-sm text-zinc-200">\n  <input type="checkbox" defaultChecked className="mt-0.5 size-4 accent-violet-400" />\n  <span>Product updates<small className="mt-1 block text-xs text-zinc-500">News, releases, and a little inspiration.</small></span>\n</label>`;

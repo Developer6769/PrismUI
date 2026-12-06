@@ -1,0 +1,1 @@
+export default `<label className="grid max-w-sm gap-2 text-sm text-zinc-300">Project notes<textarea rows={4} placeholder="What should the team know?" className="rounded-lg border border-zinc-700 bg-zinc-900 p-3 text-sm text-white placeholder:text-zinc-500" /><small className="text-xs text-zinc-500">Share context with everyone on the project.</small></label>`;

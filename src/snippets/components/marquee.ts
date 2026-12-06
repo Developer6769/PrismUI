@@ -1,0 +1,1 @@
+export default `<div className="overflow-hidden border-y border-zinc-800 py-4 text-xs tracking-[.2em] text-violet-200"><div className="flex w-max animate-[marquee_18s_linear_infinite] gap-8"><span>MAKE SOMETHING GOOD ✳ KEEP IT THOUGHTFUL ✳</span><span aria-hidden="true">MAKE SOMETHING GOOD ✳ KEEP IT THOUGHTFUL ✳</span></div></div>`;
