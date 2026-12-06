@@ -9,15 +9,11 @@ const ComponentDemo = lazy(() => import("./ComponentDemo"));
 export default function ComponentCard({ component }: { component: LibraryComponent }) {
   const { copied, copy } = useCopyToClipboard();
   const previewRef = useRef<HTMLDivElement>(null);
-  const [loadPreview, setLoadPreview] = useState(false);
+  const [loadPreview, setLoadPreview] = useState(() => !("IntersectionObserver" in window));
 
   useEffect(() => {
     const preview = previewRef.current;
-    if (!preview) return;
-    if (!("IntersectionObserver" in window)) {
-      setLoadPreview(true);
-      return;
-    }
+    if (!preview || loadPreview) return;
 
     const observer = new IntersectionObserver(([entry]) => {
       if (entry.isIntersecting) {
@@ -27,7 +23,7 @@ export default function ComponentCard({ component }: { component: LibraryCompone
     }, { rootMargin: "160px" });
     observer.observe(preview);
     return () => observer.disconnect();
-  }, []);
+  }, [loadPreview]);
 
   async function copyCode() {
     const { getComponentCode } = await import("../utils/componentCode");
