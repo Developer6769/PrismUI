@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useState } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
 import AppLayout from "./layouts/AppLayout";
+import { useDocumentTitle } from "./hooks/useDocumentTitle";
 
 const HomePage = lazy(() => import("./pages/HomePage"));
 const LibraryPage = lazy(() => import("./pages/LibraryPage"));
@@ -27,11 +28,16 @@ export default function App() {
           <Route path="/templates" element={<TemplatesPage />} />
           <Route path="/templates/:slug" element={<TemplateDetailPage />} />
           <Route path="/docs" element={<DocsPage />} />
-          <Route path="*" element={<main className="not-found page-width"><span className="eyebrow">404 — NOT FOUND</span><h1>Nothing here<br /><span>but possibility.</span></h1><a href="/" className="button-primary">Back home <ArrowUpRightSmall /></a></main>} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </Suspense>
     </AppLayout>
   );
+}
+
+function NotFound() {
+  useDocumentTitle("Page not found");
+  return <main className="not-found page-width"><span className="eyebrow">404 — NOT FOUND</span><h1>Nothing here<br /><span>but possibility.</span></h1><a href="/" className="button-primary">Back home <ArrowUpRightSmall /></a></main>;
 }
 
 function ArrowUpRightSmall() {
