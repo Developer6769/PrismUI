@@ -2,6 +2,13 @@
   "name": "prism-ui-library",
   "private": true,
   "version": "1.0.0",
+  "description": "A React + Tailwind CSS library of 59 copy-paste components and 16 page templates, built to be easy for people and AI tools to use.",
+  "license": "MIT",
+  "author": "Aleksandar Ovcharov & Angel Angelov",
+  "repository": { "type": "git", "url": "git+https://github.com/Developer6769/PrismUI.git" },
+  "homepage": "https://github.com/Developer6769/PrismUI#readme",
+  "bugs": { "url": "https://github.com/Developer6769/PrismUI/issues" },
+  "keywords": ["react", "tailwindcss", "components", "templates", "ui", "design-system"],
   "type": "module",
   "scripts": {
     "dev": "vite",
