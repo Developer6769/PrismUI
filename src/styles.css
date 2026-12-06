@@ -1233,3 +1233,34 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   .live-real-estate-search { padding: 22px 18px 15px; }.live-real-estate-search h2 { font-size: 30.24px; }.live-property-filters { grid-template-columns: 1fr 1fr; }.live-property-filters > label { padding: 0 0 6px; border-right: 0; border-bottom: 1px solid #e3d6b7; }.live-property-filters > button { grid-column: 1 / -1; justify-content: center; }.live-real-estate-results { padding: 8px 18px 22px; }.live-real-estate-results > header h3 { font-size: 20.16px; }.live-home-grid { grid-template-columns: 1fr; gap: 14px; }.live-home-card-image { height: 125px; }
   .live-wellness-week { grid-template-columns: 1fr; gap: 16px; padding: 24px 18px 17px; }.live-wellness-week-heading h2 { font-size: 31.36px; }.live-wellness-week-heading > div { max-width: 260px; margin-top: 10px; }.live-wellness-schedule article { grid-template-columns: 45px minmax(0, 1fr) auto; padding: 10px; }.live-wellness-teachers { align-items: flex-start; flex-direction: column; gap: 6px; margin: 0 18px 22px; }.live-wellness-teachers > p { margin: 0; }
 }
+
+/* Light theme: surfaces/text that were hard-coded for the dark theme.
+   Mock app windows (.showcase-*, .promo-preview*, .component-card-preview) intentionally stay dark. */
+.light-mode .site-header { border-bottom-color: var(--line); }
+.light-mode .header-cta:hover,
+.light-mode .button-quiet:hover { background: var(--surface-3); }
+.light-mode .shortcut,
+.light-mode .hero-search kbd,
+.light-mode .library-search kbd { background: var(--surface-3); }
+.light-mode .hero-search { background: var(--surface); }
+.light-mode .hero-search input,
+.light-mode .button-quiet:hover,
+.light-mode .section-arrow-link,
+.light-mode .card-link,
+.light-mode .copy-button,
+.light-mode .breadcrumbs strong,
+.light-mode .sort-select select,
+.light-mode .variation-select select,
+.light-mode .workbench-copy,
+.light-mode .viewport-control button.active,
+.light-mode .segmented-control button.selected { color: var(--text); }
+.light-mode .button-quiet { color: var(--muted); }
+.light-mode .sort-select option,
+.light-mode .variation-select option { color: var(--text); background: var(--surface); }
+.light-mode .category-filter.active { color: var(--purple); background: #ece8f5; }
+.light-mode .detail-heading-meta strong,
+.light-mode .detail-install code,
+.light-mode .docs-inline-link,
+.light-mode .docs-next a { color: var(--purple); }
+.light-mode .docs-callout,
+.light-mode .docs-next { background: var(--surface-2); }
