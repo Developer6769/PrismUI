@@ -1,9 +1,11 @@
 import { useMemo, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowDownWideNarrow, ArrowUpRight, Search, SlidersHorizontal, X } from "lucide-react";
-import { Link, useSearchParams } from "react-router-dom";
+import { ArrowDownWideNarrow, Search, SlidersHorizontal, X } from "lucide-react";
+import { useSearchParams } from "react-router-dom";
 import { categories, components, type ComponentCategory } from "../data/components";
 import ComponentCard from "../components/ComponentCard";
+import { Breadcrumbs, PageHero } from "../components/ui";
+import { cn, container } from "../components/cn";
 import { useDocumentTitle } from "../hooks/useDocumentTitle";
 
 export default function LibraryPage() {
@@ -35,14 +37,108 @@ export default function LibraryPage() {
     setParams(next);
   }
 
+  const filterButton = (active: boolean) => cn(
+    "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-left text-sm transition",
+    active ? "bg-tint font-medium text-accent" : "text-muted hover:bg-surface-3 hover:text-fg",
+  );
+
   return (
-    <main className="library-page page-width">
-      <div className="breadcrumbs page-breadcrumb"><Link to="/">Home</Link><span>/</span><strong>Components</strong></div>
-      <section className="library-heading"><div><span className="eyebrow"><span className="eyebrow-dot" /> THE COMPONENT LIBRARY</span><h1>Small details.<br /><span>Big difference.</span></h1><p>Thoughtful building blocks for the things you can’t wait to make.<br className="desktop-break" /> Pick one, make it yours, make something good.</p></div><div className="library-heading-aside"><span>THE LIBRARY</span><strong>{components.length.toString().padStart(3, "0")}</strong><small>COMPONENTS<br />& COUNTING</small><i /></div></section>
-      <div className="library-toolbar"><label className="library-search"><Search size={16} /><input value={query} onChange={(event) => { const next = new URLSearchParams(params); if (event.target.value) next.set("q", event.target.value); else next.delete("q"); setParams(next, { replace: true }); }} placeholder="Search components, categories, tags..." aria-label="Search library" />{query && <button onClick={() => { const next = new URLSearchParams(params); next.delete("q"); setParams(next); }} aria-label="Clear search"><X size={14} /></button>}</label><div className="library-toolbar-right"><button className="filter-mobile-button" onClick={() => setMobileFiltersOpen(!mobileFiltersOpen)}><SlidersHorizontal size={15} /> Filters</button><label className="sort-select"><ArrowDownWideNarrow size={15} /><select value={sort} onChange={(event) => setSort(event.target.value)} aria-label="Sort components"><option>Featured</option><option>Recently added</option><option>A to Z</option></select></label></div></div>
-      <div className="library-layout">
-        <aside className={`library-sidebar ${mobileFiltersOpen ? "filters-open" : ""}`}><div className="sidebar-heading"><span>COLLECTIONS</span><button className="sidebar-close" onClick={() => setMobileFiltersOpen(false)} aria-label="Close filters"><X size={15} /></button></div><button className={`category-filter ${selectedCategory === "All components" ? "active" : ""}`} onClick={() => { setCategory("All components"); setMobileFiltersOpen(false); }}><span className="filter-glyph"><SlidersHorizontal size={14} /></span><span>All components</span><small>{components.length}</small></button>{categories.map((category, index) => <button key={category.name} className={`category-filter ${selectedCategory === category.name ? "active" : ""}`} onClick={() => { setCategory(category.name as ComponentCategory); setMobileFiltersOpen(false); }}><span className={`filter-index filter-index-${index}`}>0{index + 1}</span><span>{category.name}</span><small>{category.count}</small></button>)}<div className="sidebar-note"><span className="sidebar-note-icon"><ArrowUpRight size={14} /></span><span>Built for developers,<br />designers & daydreamers.</span></div></aside>
-        <section className="library-results"><div className="results-meta"><span>{selectedCategory === "All components" ? "ALL COMPONENTS" : selectedCategory.toUpperCase()} <i /> {query ? `RESULTS FOR “${query}”` : "READY WHEN YOU ARE"}</span><span>{filtered.length.toString().padStart(2, "0")} COMPONENTS</span></div>{filtered.length ? <div className="component-grid library-grid">{filtered.map((component, index) => <motion.div key={component.slug} initial={shouldReduceMotion ? false : { opacity: 0, y: 18 }} whileInView={shouldReduceMotion ? undefined : { opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.15 }} transition={{ duration: 0.42, delay: shouldReduceMotion ? 0 : (index % 4) * 0.055, ease: "easeOut" }}><ComponentCard component={component} /></motion.div>)}</div> : <div className="empty-state"><span className="empty-icon"><Search size={20} /></span><h2>Nothing here just yet.</h2><p>Try a different search, or explore one of our collections.</p><button className="button-quiet" onClick={() => { setParams({}); setMobileFiltersOpen(false); }}>Clear filters <X size={14} /></button></div>}</section>
+    <main className={`${container} pb-8`}>
+      <Breadcrumbs items={[{ label: "Home", to: "/" }, { label: "Components" }]} />
+      <PageHero
+        eyebrow="The component library"
+        title="Small details."
+        accent="Big difference."
+        aside={
+          <div className="text-left md:text-right">
+            <span className="text-[11px] font-medium uppercase tracking-[.14em] text-muted-2">The library</span>
+            <strong className="block text-5xl font-medium tracking-tight text-fg">{components.length.toString().padStart(3, "0")}</strong>
+            <small className="text-xs uppercase tracking-[.14em] text-muted-2">Components &amp; counting</small>
+          </div>
+        }
+      >
+        Thoughtful building blocks for the things you can’t wait to make. Pick one, make it yours, make something good.
+      </PageHero>
+
+      <div className="flex flex-wrap items-center gap-3 py-5">
+        <label className="flex h-10 min-w-0 flex-1 items-center gap-2.5 rounded-lg border border-line bg-surface px-3 text-muted-2 transition focus-within:border-accent sm:max-w-md">
+          <Search size={16} />
+          <input
+            value={query}
+            onChange={(event) => {
+              const next = new URLSearchParams(params);
+              if (event.target.value) next.set("q", event.target.value);
+              else next.delete("q");
+              setParams(next, { replace: true });
+            }}
+            placeholder="Search components, categories, tags…"
+            aria-label="Search library"
+            className="min-w-0 flex-1 bg-transparent text-sm text-fg outline-none placeholder:text-muted-2"
+          />
+          {query && (
+            <button onClick={() => { const next = new URLSearchParams(params); next.delete("q"); setParams(next); }} aria-label="Clear search" className="text-muted hover:text-fg"><X size={14} /></button>
+          )}
+        </label>
+        <div className="ml-auto flex items-center gap-2">
+          <button className="inline-flex h-10 items-center gap-2 rounded-lg border border-line bg-surface px-3 text-sm text-muted lg:hidden" onClick={() => setMobileFiltersOpen(!mobileFiltersOpen)} aria-expanded={mobileFiltersOpen}>
+            <SlidersHorizontal size={15} /> Filters
+          </button>
+          <label className="flex h-10 items-center gap-2 rounded-lg border border-line bg-surface px-3 text-muted">
+            <ArrowDownWideNarrow size={15} />
+            <select value={sort} onChange={(event) => setSort(event.target.value)} aria-label="Sort components" className="bg-transparent text-sm text-fg outline-none [&>option]:bg-surface">
+              <option>Featured</option>
+              <option>Recently added</option>
+              <option>A to Z</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div className="grid gap-8 lg:grid-cols-[13rem_minmax(0,1fr)]">
+        <aside className={cn("lg:sticky lg:top-24 lg:block lg:self-start", mobileFiltersOpen ? "block" : "hidden")}>
+          <span className="mb-2 block px-3 text-[11px] font-medium uppercase tracking-[.14em] text-muted-2">Collections</span>
+          <nav className="flex flex-col gap-0.5" aria-label="Collections">
+            <button className={filterButton(selectedCategory === "All components")} onClick={() => { setCategory("All components"); setMobileFiltersOpen(false); }}>
+              <SlidersHorizontal size={14} /><span className="flex-1">All components</span><small className="text-xs text-muted-2">{components.length}</small>
+            </button>
+            {categories.map((category, index) => (
+              <button key={category.name} className={filterButton(selectedCategory === category.name)} onClick={() => { setCategory(category.name as ComponentCategory); setMobileFiltersOpen(false); }}>
+                <span className="font-mono text-[11px] text-accent">0{index + 1}</span><span className="flex-1">{category.name}</span><small className="text-xs text-muted-2">{category.count}</small>
+              </button>
+            ))}
+          </nav>
+        </aside>
+
+        <section className="min-w-0">
+          <div className="mb-4 flex items-center justify-between text-[11px] font-medium uppercase tracking-[.14em] text-muted-2">
+            <span>{selectedCategory === "All components" ? "All components" : selectedCategory}{query && ` · Results for “${query}”`}</span>
+            <span>{filtered.length.toString().padStart(2, "0")} components</span>
+          </div>
+          {filtered.length ? (
+            <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+              {filtered.map((component, index) => (
+                <motion.div
+                  key={component.slug}
+                  initial={shouldReduceMotion ? false : { opacity: 0, y: 18 }}
+                  whileInView={shouldReduceMotion ? undefined : { opacity: 1, y: 0 }}
+                  viewport={{ once: true, amount: 0.15 }}
+                  transition={{ duration: 0.42, delay: shouldReduceMotion ? 0 : (index % 4) * 0.055, ease: "easeOut" }}
+                >
+                  <ComponentCard component={component} />
+                </motion.div>
+              ))}
+            </div>
+          ) : (
+            <div className="flex flex-col items-center rounded-xl border border-dashed border-line px-6 py-20 text-center">
+              <span className="grid size-12 place-items-center rounded-full bg-tint text-accent"><Search size={20} /></span>
+              <h2 className="mt-5 text-xl font-medium tracking-tight text-fg">Nothing here just yet.</h2>
+              <p className="mt-2 text-sm text-muted">Try a different search, or explore one of our collections.</p>
+              <button className="mt-5 inline-flex h-10 items-center gap-2 rounded-lg border border-line px-4 text-sm text-muted transition hover:text-fg" onClick={() => { setParams({}); setMobileFiltersOpen(false); }}>
+                Clear filters <X size={14} />
+              </button>
+            </div>
+          )}
+        </section>
       </div>
     </main>
   );
