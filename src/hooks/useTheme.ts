@@ -21,6 +21,7 @@ export function useTheme() {
     } catch {
       // ignore
     }
+    document.documentElement.classList.toggle("light-mode", light);
     document.querySelector('meta[name="theme-color"]')?.setAttribute("content", light ? "#f4f3f6" : "#09090b");
   }, [light]);
 
