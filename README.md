@@ -84,3 +84,7 @@ The whole UI is built with Tailwind CSS 4 utilities. Colors come from semantic t
 ## Using the examples
 
 The code shown in component and template details is intended as a starting point for your own app. The examples use Tailwind CSS utility classes; install and configure Tailwind CSS 4 in your project to use them as-is. Adjust the content, colors, and layout to fit your product.
+
+## License
+
+[MIT](LICENSE) © 2026 Aleksandar Ovcharov & Angel Angelov
