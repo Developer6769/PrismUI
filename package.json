@@ -4,9 +4,11 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite --host 0.0.0.0",
+    "dev": "vite",
+    "dev:host": "vite --host 0.0.0.0",
     "build": "tsc -b && vite build",
-    "preview": "vite preview --host 0.0.0.0"
+    "preview": "vite preview",
+    "preview:host": "vite preview --host 0.0.0.0"
   },
   "dependencies": {
     "framer-motion": "^12.6.2",
@@ -23,5 +25,8 @@
     "tailwindcss": "^4.0.6",
     "typescript": "~5.7.2",
     "vite": "^6.1.0"
+  },
+  "engines": {
+    "node": "^18.18.0 || ^20.9.0 || >=22.0.0"
   }
 }
