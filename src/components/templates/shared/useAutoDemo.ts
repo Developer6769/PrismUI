@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { useInView, useReducedMotion } from "framer-motion";
+
 import { createTypewriter } from "../../../utils/typewriter";
 
 type Typewriter = ReturnType<typeof createTypewriter>;

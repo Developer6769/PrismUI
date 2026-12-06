@@ -1,14 +1,6 @@
 import { Code2 } from "lucide-react";
-
-const tokenPattern = /("(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*'|<\/?[A-Za-z][\w.-]*|<\/?|\b(?:import|from|export|function|return|className|const)\b)/g;
-const keywordPattern = /^(import|from|export|function|return|className|const)$/;
-
-function tokenClass(token: string) {
-  if (token.startsWith('"') || token.startsWith("'")) return "text-amber-300";
-  if (token.startsWith("<")) return "text-sky-300";
-  if (keywordPattern.test(token)) return "text-violet-300";
-  return "";
-}
+import { tokenClass } from "./tokenClass";
+import { tokenPattern } from "./tokenPattern";
 
 export default function CodeBlock({ code, filename }: { code: string; filename: string }) {
   return (

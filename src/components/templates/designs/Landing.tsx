@@ -1,11 +1,12 @@
 import { useState } from "react";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
+
+import { cn } from "../../../utils/cn";
 import { Frame } from "../shared/Frame";
 import { PillButton } from "../shared/PillButton";
 import { SiteHeader } from "../shared/SiteHeader";
 import { overline } from "../shared/overline";
 import { Serif } from "../shared/Serif";
-import { cn } from "../../../utils/cn";
 
 const principles = [["01", "Stay curious", "A good question can change everything."], ["02", "Make with care", "Details are how the feeling gets through."], ["03", "Leave it better", "Good work should keep doing good."]];
 

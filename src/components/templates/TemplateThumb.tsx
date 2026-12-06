@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { useInView } from "framer-motion";
+
 import TemplatePreview from "./TemplatePreview";
 
 const BASE_WIDTH = 1100;
