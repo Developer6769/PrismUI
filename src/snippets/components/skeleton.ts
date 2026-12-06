@@ -1,0 +1,1 @@
+export default `<div className="flex max-w-sm animate-pulse items-center gap-3 rounded-xl border border-zinc-800 p-4"><span className="size-10 rounded-full bg-zinc-800" /><span className="grid flex-1 gap-2"><i className="h-3 w-2/3 rounded bg-zinc-800" /><i className="h-2 w-1/2 rounded bg-zinc-800" /></span></div>`;

@@ -1,0 +1,1 @@
+export default `<button className="group inline-flex items-center gap-2 rounded-full bg-violet-300 px-5 py-3 text-sm font-medium text-zinc-950 transition hover:-translate-y-0.5 hover:bg-violet-200">\n  <span>Let’s build something</span><span className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1">↗</span>\n</button>`;

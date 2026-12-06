@@ -1,0 +1,1 @@
+export default `<label className="grid max-w-sm gap-3 text-sm text-zinc-300">Team size <input type="range" min="2" max="24" defaultValue="12" className="accent-violet-400" /><span className="text-xs text-zinc-500">12 people</span></label>`;

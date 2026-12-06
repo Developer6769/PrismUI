@@ -1,0 +1,1 @@
+export default `<label className="flex max-w-md items-center gap-3 rounded-lg border border-zinc-700 bg-zinc-900 px-3 py-2.5 text-zinc-400 focus-within:border-violet-400">\n  <span aria-hidden="true">⌕</span>\n  <input type="search" placeholder="Search anything..." className="min-w-0 flex-1 bg-transparent text-sm text-white outline-none placeholder:text-zinc-500" />\n</label>`;

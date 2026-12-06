@@ -1,0 +1,1 @@
+export default `<label className="grid max-w-xs gap-2 text-sm text-zinc-300">Email address<input type="email" aria-invalid="true" aria-describedby="email-error" className="h-10 rounded-lg border border-red-500 bg-zinc-900 px-3 text-sm text-white" /><small id="email-error" className="text-xs text-red-300">Please enter a complete email address.</small></label>`;

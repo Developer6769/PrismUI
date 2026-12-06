@@ -1,0 +1,1 @@
+export default `<nav aria-label="Breadcrumb" className="flex items-center gap-2 text-sm text-zinc-500">\n  <a href="/" className="hover:text-white">Workspace</a><span>/</span>\n  <a href="/projects" className="hover:text-white">Projects</a><span>/</span>\n  <span aria-current="page" className="text-zinc-200">Website refresh</span>\n</nav>`;

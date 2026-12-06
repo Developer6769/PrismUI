@@ -1,0 +1,1 @@
+export default `<div role="status" className="flex items-center gap-3 text-sm text-zinc-400">\n  <span className="size-5 animate-spin rounded-full border-2 border-zinc-700 border-t-violet-300" />\n  <span>Finding your next idea...</span>\n</div>`;
