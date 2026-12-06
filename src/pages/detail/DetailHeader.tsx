@@ -1,6 +1,8 @@
 import { ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
 
+import { PROJECT_CREATED } from "../../data/site";
+import { formatDate } from "../../utils/formatDate";
 import type { LibraryComponent } from "../../types/LibraryComponent";
 import { components } from "../../data/components";
 import { Breadcrumbs } from "../../components/ui/Breadcrumbs";
@@ -24,7 +26,7 @@ export function DetailHeader({ component }: { component: LibraryComponent }) {
         <div className="hidden text-right text-[11px] uppercase tracking-[.14em] text-muted-2 md:block">
           <span>Prism component</span>
           <strong className="block text-2xl font-medium tracking-normal text-fg">No. {String(components.indexOf(component) + 1).padStart(3, "0")}</strong>
-          <span>Released May 2025</span>
+          <span>Created {formatDate(PROJECT_CREATED)}</span>
         </div>
       </section>
     </>
