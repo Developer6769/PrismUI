@@ -11,7 +11,7 @@ interface AppLayoutProps {
 
 export default function AppLayout({ children, light, onToggleTheme }: AppLayoutProps) {
   return (
-    <div className={cn("app-shell min-h-screen bg-page text-fg transition-colors duration-200", light && "light-mode")}>
+    <div className={cn("min-h-screen bg-page text-fg transition-colors duration-200", light && "light-mode")}>
       <Header light={light} onToggleTheme={onToggleTheme} />
       {children}
       <Footer />

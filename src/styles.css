@@ -1,8 +1,4 @@
-@layer theme, base, legacy, components, utilities;
 @import "tailwindcss";
-/* Old hand-written stylesheet, kept in a lower layer so Tailwind utilities always win.
-   It shrinks as each part of the UI is migrated and is deleted at the end. */
-@import "./legacy.css" layer(legacy);
 
 @custom-variant light (&:where(.light-mode, .light-mode *));
 

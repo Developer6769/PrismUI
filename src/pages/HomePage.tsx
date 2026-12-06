@@ -54,7 +54,7 @@ function HeroShowcase() {
         <div className="relative flex min-h-80 flex-col justify-between p-6 sm:p-8">
           <div className="flex items-center justify-between text-xs text-white/60">
             <span className="font-serif text-lg text-white">common<em className="text-[#c4b0f5]">ground</em></span>
-            <div className="flex items-center gap-4"><span>Our approach</span><span>Journal</span><span className="inline-flex items-center gap-1 rounded-md border border-white/20 px-2.5 py-1 text-white">Let’s talk <ArrowUpRight size={11} /></span></div>
+            <div className="flex items-center gap-4"><span className="hidden sm:inline">Our approach</span><span className="hidden sm:inline">Journal</span><span className="inline-flex items-center gap-1 rounded-md border border-white/20 px-2.5 py-1 text-white">Let’s talk <ArrowUpRight size={11} /></span></div>
           </div>
           <div className="my-8">
             <span className="inline-flex items-center gap-2 text-[10px] font-medium uppercase tracking-[.14em] text-white/50"><i className="size-1.5 rounded-full bg-amber-300" /> Good ideas, grown together</span>

@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect } from "react";
-import { Link, Route, Routes, useLocation } from "react-router-dom";
+import { Route, Routes, useLocation } from "react-router-dom";
 import AppLayout from "./layouts/AppLayout";
+import { NotFoundView } from "./components/Workbench";
 import { useTheme } from "./hooks/useTheme";
 import { useDocumentTitle } from "./hooks/useDocumentTitle";
 
@@ -28,7 +29,7 @@ export default function App() {
 
   return (
     <AppLayout light={light} onToggleTheme={toggle}>
-      <Suspense fallback={<main className="grid min-h-[65vh] place-items-center text-[12.32px] text-[var(--muted)]" role="status">Loading page…</main>}>
+      <Suspense fallback={<main className="grid min-h-[65vh] place-items-center text-sm text-muted" role="status">Loading page…</main>}>
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/components" element={<LibraryPage />} />
@@ -45,9 +46,5 @@ export default function App() {
 
 function NotFound() {
   useDocumentTitle("Page not found");
-  return <main className="not-found page-width flex min-h-[520px] flex-col items-start justify-center"><span className="eyebrow">404 — NOT FOUND</span><h1>Nothing here<br /><span>but possibility.</span></h1><Link to="/" className="button-primary mt-2.5">Back home <ArrowUpRightSmall /></Link></main>;
-}
-
-function ArrowUpRightSmall() {
-  return <span aria-hidden="true">↗</span>;
+  return <NotFoundView eyebrow="404 — Not found" title="Nothing here" accent="but possibility." to="/" label="Back home" />;
 }
