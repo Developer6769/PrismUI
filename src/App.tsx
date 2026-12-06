@@ -28,7 +28,7 @@ export default function App() {
 
   return (
     <AppLayout light={light} onToggleTheme={toggle}>
-      <Suspense fallback={<main className="route-loading" role="status">Loading page…</main>}>
+      <Suspense fallback={<main className="grid min-h-[65vh] place-items-center text-[12.32px] text-[var(--muted)]" role="status">Loading page…</main>}>
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/components" element={<LibraryPage />} />
@@ -45,7 +45,7 @@ export default function App() {
 
 function NotFound() {
   useDocumentTitle("Page not found");
-  return <main className="not-found page-width"><span className="eyebrow">404 — NOT FOUND</span><h1>Nothing here<br /><span>but possibility.</span></h1><Link to="/" className="button-primary">Back home <ArrowUpRightSmall /></Link></main>;
+  return <main className="not-found page-width flex min-h-[520px] flex-col items-start justify-center"><span className="eyebrow">404 — NOT FOUND</span><h1>Nothing here<br /><span>but possibility.</span></h1><Link to="/" className="button-primary mt-2.5">Back home <ArrowUpRightSmall /></Link></main>;
 }
 
 function ArrowUpRightSmall() {
