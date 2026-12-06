@@ -12,7 +12,7 @@ export default function Footer() {
         <div className="footer-links"><div><span>EXPLORE</span><Link to="/components">Components</Link><Link to="/templates">Templates</Link><Link to="/docs">Documentation</Link></div><div><span>RESOURCES</span><a href="https://github.com" target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={12} /></a><Link to="/docs#installation">Installation</Link><Link to="/docs#support">Support</Link></div><div><span>THE STUDIO</span><a href="mailto:hello@prismui.design">Get in touch</a><a href="https://github.com" target="_blank" rel="noreferrer">Changelog</a></div></div>
       </div>
       <div className="footer-bottom">
-        <span>© 2025 Prism UI. Made by Angel Angelov.</span>
+        <span>© 2025 Prism UI. Made by Aleksandar Ovcharov &amp; Angel Angelov.</span>
         <div className="footer-bottom-meta">
           <button type="button" onClick={() => aboutDialog.current?.showModal()}>About this site</button>
           <span>Designed with intention <span className="footer-spark">✳</span></span>
@@ -35,7 +35,7 @@ export default function Footer() {
         </div>
         <p className="about-dialog-description">
           Prism UI is a thoughtfully crafted library of reusable interface components and ready-to-explore page templates.
-          Made by Angel Angelov.
+          Made by Aleksandar Ovcharov &amp; Angel Angelov.
         </p>
         <div className="about-site-stats">
           <div><strong>2,510</strong><span>lines across 19 files</span></div>
