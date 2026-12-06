@@ -22,7 +22,7 @@ export function TemplatesBanner() {
           <span className="mt-4 inline-flex items-center gap-1 text-xs text-[#c9becd]">Discover the difference <ArrowUpRight size={12} /></span>
           <div className="mt-5 flex items-center gap-1.5 text-[11px] text-white/60"><i className="size-4 rounded-full bg-[#a78bfa]" /><i className="size-4 rounded-full bg-[#e7ddff]" /><i className="size-4 rounded-full bg-[#d3bb90]" /><i className="size-4 rounded-full bg-[#5eead4]" /><span className="ml-2">+ design system</span></div>
         </div>
-        <span className="relative text-sm text-muted lg:col-span-2">01 — {String(templates.length).padStart(2, "0")} <small className="ml-2 text-xs uppercase tracking-[.14em] text-muted-2">Starter templates</small></span>
+        <span className="relative text-sm text-muted lg:col-span-2">01 — {String(templates.length).padStart(2, "0")} <small className="ml-2 text-xs uppercase tracking-[.14em] text-muted">Starter templates</small></span>
       </div>
     </section>
   );

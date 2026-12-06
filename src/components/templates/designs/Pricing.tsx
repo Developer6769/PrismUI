@@ -24,12 +24,12 @@ export default function Pricing() {
       <SiteHeader className="border-zinc-900/10" brand={<>common<span className="font-serif font-normal italic text-emerald-800">ground</span></>} links={["Plans", "FAQ", "About"]}
         action={<PillButton onClick={() => setSubmitted(true)} className="bg-zinc-900 text-white">{submitted ? "Welcome aboard!" : "Get started"} <ArrowUpRight size={13} /></PillButton>} />
       <section className="px-5 pb-10 pt-14 text-center @2xl:pt-20">
-        <span className={cn(overline, "text-zinc-500")}>Made for small teams</span>
+        <span className={cn(overline, "text-zinc-600")}>Made for small teams</span>
         <h2 className="mt-4 text-5xl font-medium leading-none tracking-[-0.045em] @2xl:text-6xl">Simple plans.<br />Serious <Serif className="text-emerald-800">momentum.</Serif></h2>
         <p className="mx-auto mt-5 max-w-md text-base text-zinc-600">Everything you need to do your best work, without the complicated bits.</p>
         <div className="mt-7 inline-flex rounded-full border border-zinc-900/15 p-1 text-xs">
           <button onClick={() => setYearly(false)} className={cn("rounded-full px-4 py-1.5", !yearly && "bg-zinc-900 text-white")}>Monthly</button>
-          <button onClick={() => setYearly(true)} className={cn("rounded-full px-4 py-1.5", yearly && "bg-zinc-900 text-white")}>Yearly <span className="ml-1 text-emerald-600">Save 20%</span></button>
+          <button onClick={() => setYearly(true)} className={cn("rounded-full px-4 py-1.5", yearly && "bg-zinc-900 text-white")}>Yearly <span className="ml-1 text-emerald-800">Save 20%</span></button>
         </div>
       </section>
       <section id="plans" className="mx-auto grid max-w-4xl gap-4 px-5 pb-14 @3xl:grid-cols-3 @2xl:px-10">
@@ -47,7 +47,7 @@ export default function Pricing() {
         ))}
       </section>
       <section id="faq" className="mx-auto max-w-2xl px-5 pb-14">
-        <span className={cn(overline, "text-zinc-500")}>Good questions, honest answers</span>
+        <span className={cn(overline, "text-zinc-600")}>Good questions, honest answers</span>
         <h3 className="mb-4 mt-2 text-2xl font-medium tracking-tight">A few things you might be wondering.</h3>
         {faqs.map((question, index) => (
           <button key={question} onClick={() => setOpenFaq(openFaq === index ? -1 : index)} className="flex w-full items-start justify-between gap-4 border-t border-zinc-900/10 py-4 text-left">

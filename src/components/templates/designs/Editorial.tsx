@@ -24,7 +24,7 @@ export default function Editorial() {
           <a className="mt-6 inline-flex items-center gap-2 border-b border-stone-900 pb-0.5 text-xs font-medium">Read the story <ArrowRight size={14} /></a>
         </article>
         <aside className="border-stone-900/15 @3xl:border-l @3xl:pl-8">
-          <span className={cn(overline, "text-stone-500")}>From the editors</span>
+          <span className={cn(overline, "text-stone-600")}>From the editors</span>
           {picks.map((title, index) => (
             <a key={title} className="flex items-center gap-3 border-b border-stone-900/10 py-4 first:mt-3">
               <i className="font-mono text-xs not-italic text-rose-800">0{index + 1}</i><strong className="flex-1 font-medium">{title}</strong><ArrowUpRight size={13} />
