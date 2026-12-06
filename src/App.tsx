@@ -14,8 +14,15 @@ export default function App() {
   const location = useLocation();
 
   useEffect(() => {
+    if (location.hash) {
+      const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (target) {
+        target.scrollIntoView();
+        return;
+      }
+    }
     window.scrollTo({ top: 0, behavior: "instant" });
-  }, [location.pathname]);
+  }, [location.pathname, location.hash]);
 
   return (
     <AppLayout light={light} onToggleTheme={() => setLight(!light)}>
