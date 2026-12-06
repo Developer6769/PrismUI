@@ -5,6 +5,7 @@ import { templates } from "../data/components";
 import TemplatePreview from "../components/TemplatePreview";
 import { useCopyToClipboard } from "../hooks/useCopyToClipboard";
 import { getTemplateCode } from "../utils/templateCode";
+import { useDocumentTitle } from "../hooks/useDocumentTitle";
 
 export default function TemplateDetailPage() {
   const { slug } = useParams();
@@ -13,6 +14,7 @@ export default function TemplateDetailPage() {
 
 function TemplateDetailPageContent({ slug }: { slug?: string }) {
   const template = templates.find((item) => item.slug === slug);
+  useDocumentTitle(template?.title ?? "Template not found");
   const [tab, setTab] = useState<"preview" | "code">("preview");
   const [viewport, setViewport] = useState<"desktop" | "tablet" | "mobile">(() =>
     typeof window !== "undefined" && window.matchMedia("(max-width: 600px)").matches ? "mobile" : "desktop",

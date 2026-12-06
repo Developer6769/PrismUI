@@ -4,8 +4,10 @@ import { ArrowDownRight, ArrowRight, ArrowUpRight, Layers3, Search, Sparkles, Wa
 import { Link, useNavigate } from "react-router-dom";
 import { categories, components, templates, type ComponentCategory } from "../data/components";
 import ComponentCard from "../components/ComponentCard";
+import { useDocumentTitle } from "../hooks/useDocumentTitle";
 
 export default function HomePage() {
+  useDocumentTitle();
   const [query, setQuery] = useState("");
   const navigate = useNavigate();
   const featured = components.filter((item) => item.featured).slice(0, 3);

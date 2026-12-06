@@ -1,6 +1,7 @@
 import { ArrowRight, ArrowUpRight, Check, Layers3, Sparkles } from "lucide-react";
 import { Link } from "react-router-dom";
 import { templates } from "../data/components";
+import { useDocumentTitle } from "../hooks/useDocumentTitle";
 
 function TemplateVisual({ kind }: { kind: string }) {
   if (kind === "dashboard") return <div className="template-dashboard"><div className="template-mini-sidebar"><span className="template-mini-logo">p.</span><i /><i /><i /><i /></div><div className="template-mini-main"><div className="template-mini-top"><span>Good morning, Alex <span>✳</span></span><i /></div><div className="template-mini-stats"><i /><i /><i /></div><div className="template-mini-chart"><span /><i /></div><div className="template-mini-bottom"><i /><i /></div></div></div>;
@@ -22,6 +23,7 @@ function TemplateVisual({ kind }: { kind: string }) {
 }
 
 export default function TemplatesPage() {
+  useDocumentTitle("Templates");
   return (
     <main className="templates-page page-width">
       <div className="breadcrumbs page-breadcrumb"><Link to="/">Home</Link><span>/</span><strong>Templates</strong></div>
