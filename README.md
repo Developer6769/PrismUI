@@ -14,7 +14,7 @@ Prism is a React component and template library for exploring thoughtful UI, pre
 
 ### Requirements
 
-- Node.js (a version supported by Vite 6)
+- Node.js 18.18+, 20.9+, or 22+ (see `engines` in `package.json`)
 - npm
 
 ### Install and run
@@ -31,8 +31,10 @@ Vite prints the local development URL in the terminal.
 | Command | Description |
 | --- | --- |
 | `npm run dev` | Start the Vite development server. |
+| `npm run dev:host` | Start the dev server on all network interfaces (for testing on other devices). |
 | `npm run build` | Run the TypeScript build and create a production bundle. |
 | `npm run preview` | Preview the production build locally. |
+| `npm run preview:host` | Preview the production build on all network interfaces. |
 
 ## Tech stack
 
@@ -40,6 +42,7 @@ Vite prints the local development URL in the terminal.
 - Vite
 - Tailwind CSS 4
 - React Router
+- Framer Motion
 - Lucide icons
 
 ## Project structure
