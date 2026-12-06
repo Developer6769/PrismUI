@@ -1,6 +1,7 @@
-import { lazy, Suspense, useEffect, useState } from "react";
+import { lazy, Suspense, useEffect } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
 import AppLayout from "./layouts/AppLayout";
+import { useTheme } from "./hooks/useTheme";
 
 const HomePage = lazy(() => import("./pages/HomePage"));
 const LibraryPage = lazy(() => import("./pages/LibraryPage"));
@@ -10,7 +11,7 @@ const TemplateDetailPage = lazy(() => import("./pages/TemplateDetailPage"));
 const DocsPage = lazy(() => import("./pages/DocsPage"));
 
 export default function App() {
-  const [light, setLight] = useState(false);
+  const { light, toggle } = useTheme();
   const location = useLocation();
 
   useEffect(() => {
@@ -18,7 +19,7 @@ export default function App() {
   }, [location.pathname]);
 
   return (
-    <AppLayout light={light} onToggleTheme={() => setLight(!light)}>
+    <AppLayout light={light} onToggleTheme={toggle}>
       <Suspense fallback={<main className="route-loading" role="status">Loading page…</main>}>
         <Routes>
           <Route path="/" element={<HomePage />} />
