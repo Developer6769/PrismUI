@@ -9,7 +9,8 @@ function getInitialLight() {
   } catch {
     // storage unavailable (private mode, blocked cookies) — fall through
   }
-  return window.matchMedia?.("(prefers-color-scheme: light)").matches ?? false;
+  // Prism is dark-first: only an explicit choice switches to the light theme.
+  return false;
 }
 
 export function useTheme() {
