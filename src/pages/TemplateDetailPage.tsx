@@ -8,6 +8,10 @@ import { getTemplateCode } from "../utils/templateCode";
 
 export default function TemplateDetailPage() {
   const { slug } = useParams();
+  return <TemplateDetailPageContent key={slug} slug={slug} />;
+}
+
+function TemplateDetailPageContent({ slug }: { slug?: string }) {
   const template = templates.find((item) => item.slug === slug);
   const [tab, setTab] = useState<"preview" | "code">("preview");
   const [viewport, setViewport] = useState<"desktop" | "tablet" | "mobile">(() =>
