@@ -5,6 +5,7 @@ import { components } from "../data/components";
 import ComponentDemo from "../components/ComponentDemo";
 import { useCopyToClipboard } from "../hooks/useCopyToClipboard";
 import { getComponentCode } from "../utils/componentCode";
+import { useDocumentTitle } from "../hooks/useDocumentTitle";
 
 const accents = [
   { name: "Iris", value: "#a78bfa" },
@@ -27,6 +28,7 @@ function normalizeHexColor(value: string) {
 export default function DetailPage() {
   const { slug } = useParams();
   const component = components.find((item) => item.slug === slug);
+  useDocumentTitle(component?.name ?? "Component not found");
   const { copied, copy } = useCopyToClipboard();
   const [tab, setTab] = useState<"preview" | "code">("preview");
   const [viewport, setViewport] = useState<"desktop" | "tablet" | "mobile">("desktop");

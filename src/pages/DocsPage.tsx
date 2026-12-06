@@ -2,10 +2,12 @@ import { useState } from "react";
 import { ArrowRight, Check, Copy, ExternalLink, Package, Sparkles, Terminal } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useCopyToClipboard } from "../hooks/useCopyToClipboard";
+import { useDocumentTitle } from "../hooks/useDocumentTitle";
 
 const installCommand = "npm install tailwindcss @tailwindcss/vite";
 
 export default function DocsPage() {
+  useDocumentTitle("Documentation");
   const { copied, copy } = useCopyToClipboard();
   const [active, setActive] = useState("Installation");
   const sections = ["Introduction", "Installation", "Components", "Customization", "Accessibility"];

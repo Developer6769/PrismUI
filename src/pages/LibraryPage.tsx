@@ -4,8 +4,10 @@ import { ArrowDownWideNarrow, ArrowUpRight, Search, SlidersHorizontal, X } from 
 import { Link, useSearchParams } from "react-router-dom";
 import { categories, components, type ComponentCategory } from "../data/components";
 import ComponentCard from "../components/ComponentCard";
+import { useDocumentTitle } from "../hooks/useDocumentTitle";
 
 export default function LibraryPage() {
+  useDocumentTitle("Components");
   const [params, setParams] = useSearchParams();
   const query = params.get("q") ?? "";
   const selectedCategory = params.get("category") ?? "All components";
