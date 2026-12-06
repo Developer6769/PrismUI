@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { useInView, useReducedMotion } from "framer-motion";
 import { ArrowRight, ArrowUpRight, Check, ChevronDown, ChevronRight, LayoutDashboard, MoreHorizontal, Settings } from "lucide-react";
+import { createTypewriter } from "../utils/typewriter";
 
 const pricingPlans: { name: string; description: string; monthly: string; yearly: string; perks: string[] }[] = [
   { name: "STARTER", description: "A good place to begin.", monthly: "$0", yearly: "$0", perks: ["Up to 3 projects", "A little breathing room", "The essentials, covered"] },
@@ -26,25 +27,7 @@ export default function TemplatePreview({ kind }: { kind: string }) {
   useEffect(() => {
     if (!isInView || shouldReduceMotion || userInteracted || (kind !== "auth" && kind !== "waitlist" && kind !== "mobile-app")) return;
     let step = 0;
-    const timeouts: number[] = [];
-    const intervals: number[] = [];
-    const typeText = (value: string, setValue: (value: string) => void, delay = 0, onComplete?: () => void) => {
-      const start = () => {
-        let length = 0;
-        const timer = window.setInterval(() => {
-          length += 1;
-          setValue(value.slice(0, length));
-          if (length >= value.length) {
-            window.clearInterval(timer);
-            onComplete?.();
-          }
-        }, 55);
-        intervals.push(timer);
-      };
-      setValue("");
-      if (delay) timeouts.push(window.setTimeout(start, delay));
-      else start();
-    };
+    const { typeText, cancel } = createTypewriter();
 
     const interval = window.setInterval(() => {
       step = (step + 1) % 3;
@@ -78,8 +61,7 @@ export default function TemplatePreview({ kind }: { kind: string }) {
 
     return () => {
       window.clearInterval(interval);
-      timeouts.forEach((timer) => window.clearTimeout(timer));
-      intervals.forEach((timer) => window.clearInterval(timer));
+      cancel();
     };
   }, [isInView, kind, shouldReduceMotion, userInteracted]);
 
