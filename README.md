@@ -50,6 +50,15 @@ Prism is designed to be easy for AI tools to read and use:
 
 The docs are generated from the catalog and example code. After changing either, run `npm run docs:generate`; `npm run docs:check` fails if they are stale.
 
+## Deploying
+
+`npm run build` writes a static site to `dist/`. Two optional environment variables shape the build:
+
+- `BASE_PATH`: the sub-path the site is served from, e.g. `/PrismUI/` on GitHub Pages (default `/`).
+- `SITE_URL`: the public origin, e.g. `https://example.com`. When set, the build also writes `sitemap.xml` and adds canonical and social-image tags.
+
+A manual GitHub Pages workflow is included (`.github/workflows/deploy.yml`).
+
 ## Tech stack
 
 - React 19 and TypeScript
