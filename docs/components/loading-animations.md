@@ -12,7 +12,10 @@ A calm, lightweight indicator while something is on its way.
 
 ## When to use
 
-Motion and loading states that support the interface rather than decorate it.
+Telling people something is in progress when a wait is unavoidable.
+
+- **Avoid:** Spinners for waits under about 300 ms.
+- **Tip:** Add `role="status"` with a text label such as "Loading".
 
 ## Requirements
 

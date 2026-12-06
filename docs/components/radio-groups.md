@@ -12,7 +12,10 @@ A clear set of mutually exclusive choices.
 
 ## When to use
 
-Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+Choosing exactly one option from a small, visible set.
+
+- **Avoid:** More than about 6 options, which fit a select better.
+- **Tip:** Group with `<fieldset>` and `<legend>`; arrow keys should move the selection.
 
 ## Requirements
 

@@ -12,7 +12,10 @@ Put thoughtful customer stories front and center.
 
 ## When to use
 
-A full-width page section for marketing or product pages. Stack sections to build a page.
+Social proof from a real, named person.
+
+- **Avoid:** Anonymous or invented quotes.
+- **Tip:** Use `<figure>` and `<blockquote>` with a `<figcaption>` for the author.
 
 ## Requirements
 

@@ -12,7 +12,10 @@ A gentle moving text ribbon for a touch of ambient motion.
 
 ## When to use
 
-Motion and loading states that support the interface rather than decorate it.
+A short, repeating banner for announcements or brand words.
+
+- **Avoid:** Carrying information people need to read; moving text is hard to read.
+- **Tip:** Pause on hover and stop entirely for `prefers-reduced-motion`.
 
 ## Requirements
 

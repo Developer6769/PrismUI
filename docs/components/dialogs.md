@@ -12,7 +12,10 @@ Ask for confirmation with a clear, deliberate prompt.
 
 ## When to use
 
-Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+Confirming a consequential or destructive action.
+
+- **Avoid:** Confirming harmless actions, which trains people to click through.
+- **Tip:** Name the action on the confirm button ("Delete project") and make the safe choice the default focus.
 
 ## Requirements
 

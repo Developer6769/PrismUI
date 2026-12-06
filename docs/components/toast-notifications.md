@@ -12,7 +12,10 @@ Brief, reassuring feedback for actions across your product.
 
 ## When to use
 
-Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+Brief, non-blocking confirmation of something that just happened.
+
+- **Avoid:** Errors that need action; keep those inline.
+- **Tip:** Use `role="status"`, leave it visible long enough to read, and let people dismiss it.
 
 ## Requirements
 

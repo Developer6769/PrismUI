@@ -12,7 +12,10 @@ A little depth and response when a card catches the cursor.
 
 ## When to use
 
-Motion and loading states that support the interface rather than decorate it.
+Giving interactive cards and links a sense of depth on hover.
+
+- **Avoid:** Hover as the only way to reveal important content.
+- **Tip:** Mirror hover styles on `:focus-visible` so keyboard users see them too.
 
 ## Requirements
 

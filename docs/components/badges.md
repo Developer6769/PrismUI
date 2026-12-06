@@ -12,7 +12,10 @@ Small status indicators with just the right amount of personality.
 
 ## When to use
 
-A small building block. Compose it inside larger layouts instead of restyling it per screen.
+Short, read-only status or category labels such as "New" or "Draft".
+
+- **Avoid:** Making badges clickable or packing sentences into them.
+- **Tip:** Never rely on color alone: pair the color with a word.
 
 ## Requirements
 

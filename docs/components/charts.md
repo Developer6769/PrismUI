@@ -12,7 +12,10 @@ An understated area chart for trends that tell a story.
 
 ## When to use
 
-Showing product data and activity. Prefer clear labels and units over decoration.
+Showing how one measure changes over time.
+
+- **Avoid:** Decorative charts with no axis or labels.
+- **Tip:** Give the SVG `role="img"` and an `aria-label` summarising the trend, and offer the data as a table when precision matters.
 
 ## Requirements
 

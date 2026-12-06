@@ -12,7 +12,10 @@ A compact, scannable way to move around a larger product.
 
 ## When to use
 
-Moving between pages or sections. Mark the current location so it is clear where the visitor is.
+Persistent navigation in app-like layouts with many sections.
+
+- **Avoid:** Marketing pages, where a top navbar is lighter.
+- **Tip:** Highlight the active item and keep the list in a `<nav>` landmark.
 
 ## Requirements
 

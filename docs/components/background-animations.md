@@ -12,7 +12,10 @@ A slow-moving ambient glow for moments that need a little magic.
 
 ## When to use
 
-Motion and loading states that support the interface rather than decorate it.
+Subtle ambient motion behind hero content.
+
+- **Avoid:** Strong movement behind readable text.
+- **Tip:** Mark it `aria-hidden`, keep it slow, and disable it under `prefers-reduced-motion`.
 
 ## Requirements
 

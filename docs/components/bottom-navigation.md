@@ -12,7 +12,10 @@ A compact set of destinations for focused app layouts.
 
 ## When to use
 
-Moving between pages or sections. Mark the current location so it is clear where the visitor is.
+Primary destinations in mobile-first apps, reachable with the thumb.
+
+- **Avoid:** More than 5 destinations or desktop-only layouts.
+- **Tip:** Give each icon a text label and mark the active destination with `aria-current`.
 
 ## Requirements
 

@@ -12,7 +12,10 @@ A simple rating control for collecting quick, human feedback.
 
 ## When to use
 
-A small building block. Compose it inside larger layouts instead of restyling it per screen.
+Collecting a quick 1 to 5 score of satisfaction.
+
+- **Avoid:** Asking for a rating without a way to explain it when the score is low.
+- **Tip:** Expose each star as a button with `aria-pressed` and a text label, as the example does.
 
 ## Requirements
 

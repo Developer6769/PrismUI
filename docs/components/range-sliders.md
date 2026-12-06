@@ -12,7 +12,10 @@ Choose a value along a tactile, adjustable scale.
 
 ## When to use
 
-Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+Picking a value on a continuous or stepped scale, like volume or price.
+
+- **Avoid:** Needing an exact number without also showing it or allowing typing.
+- **Tip:** Show the current value as text and keep a visible label tied to the input.
 
 ## Requirements
 

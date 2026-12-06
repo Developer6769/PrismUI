@@ -12,7 +12,10 @@ Accessible text fields with labels, hints, and validation states.
 
 ## When to use
 
-A small building block. Compose it inside larger layouts instead of restyling it per screen.
+Single-line text such as names, emails and search terms.
+
+- **Avoid:** Placeholder text as the only label, or using it for long answers (use a textarea).
+- **Tip:** Always render a real `<label>`, and associate hint and error text with `aria-describedby`.
 
 ## Requirements
 

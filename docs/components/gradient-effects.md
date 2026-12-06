@@ -12,7 +12,10 @@ A soft, shifting color accent without the visual noise.
 
 ## When to use
 
-Motion and loading states that support the interface rather than decorate it.
+Adding color and depth to hero areas and feature panels.
+
+- **Avoid:** Placing text where gradient contrast drops below 4.5:1.
+- **Tip:** Test text contrast at the lightest part of the gradient.
 
 ## Requirements
 

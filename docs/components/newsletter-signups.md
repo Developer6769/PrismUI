@@ -12,7 +12,10 @@ A simple invitation to stay in touch and hear what’s next.
 
 ## When to use
 
-A full-width page section for marketing or product pages. Stack sections to build a page.
+Collecting an email address with a clear promise of what they will get.
+
+- **Avoid:** Pre-ticked consent or vague promises.
+- **Tip:** Confirm success in text and explain how often you will write.
 
 ## Requirements
 

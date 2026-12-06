@@ -12,7 +12,10 @@ High-visibility feedback that stays close to the action.
 
 ## When to use
 
-Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+Page-level messages about status, warnings or maintenance.
+
+- **Avoid:** Stacking many banners or showing them permanently.
+- **Tip:** Use `role="alert"` only for urgent messages; use `role="status"` for the rest.
 
 ## Requirements
 

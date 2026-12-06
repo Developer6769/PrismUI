@@ -12,7 +12,10 @@ Helpful inline feedback that makes correcting a field straightforward.
 
 ## When to use
 
-Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+Showing inline success, warning and error feedback next to the field.
+
+- **Avoid:** Validating before the person has finished typing.
+- **Tip:** Connect messages with `aria-describedby` and set `aria-invalid` on failing fields.
 
 ## Requirements
 

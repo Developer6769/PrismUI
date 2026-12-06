@@ -12,7 +12,10 @@ Move through long lists with a clear sense of progress.
 
 ## When to use
 
-Moving between pages or sections. Mark the current location so it is clear where the visitor is.
+Moving through long result sets in pages.
+
+- **Avoid:** Infinite lists where position and totals do not matter.
+- **Tip:** Label previous and next, mark the current page with `aria-current`, and disable at the ends.
 
 ## Requirements
 

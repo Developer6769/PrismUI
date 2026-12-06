@@ -1,3 +1,4 @@
+import { componentGuidance } from "../data/componentGuidance";
 import { components } from "../data/components";
 import { type LibraryComponent } from "../types/LibraryComponent";
 import { getComponentCode } from "../utils/componentCode";
@@ -9,8 +10,9 @@ const list = (items: string[]) => (items.length ? items.map((item) => `\`${item}
 
 export function getComponentMarkdown(component: LibraryComponent) {
   const code = getComponentCode(component);
-  const facts = inspect(code);
   const guide = categoryGuide[component.category];
+  const facts = inspect(code);
+  const advice = componentGuidance[component.slug] ?? { use: guide.when, avoid: "Restyling it per screen instead of editing the shared snippet.", tip: guide.a11y };
   const related = components.filter((item) => item.category === component.category && item.slug !== component.slug).slice(0, 4);
 
   return `# ${component.name}
@@ -27,7 +29,10 @@ ${component.description}
 
 ## When to use
 
-${guide.when}
+${advice.use}
+
+- **Avoid:** ${advice.avoid}
+- **Tip:** ${advice.tip}
 
 ## Requirements
 

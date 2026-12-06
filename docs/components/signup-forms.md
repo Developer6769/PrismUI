@@ -12,7 +12,10 @@ A low-friction first step for your next new user.
 
 ## When to use
 
-Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+A short first step to create an account.
+
+- **Avoid:** Asking for anything you do not need yet.
+- **Tip:** Use `autocomplete="new-password"` and show password rules before the person submits.
 
 ## Requirements
 

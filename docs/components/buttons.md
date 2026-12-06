@@ -12,7 +12,10 @@ A considered collection of button styles for every action and state.
 
 ## When to use
 
-A small building block. Compose it inside larger layouts instead of restyling it per screen.
+Any action a person triggers: submit, continue, create. One primary button per view; use secondary or ghost for the rest.
+
+- **Avoid:** Using a button for navigation to another page (use a link styled as a button) or stacking several primary buttons.
+- **Tip:** Keep labels as verbs ("Save changes") and keep the visible focus ring.
 
 ## Requirements
 

@@ -12,7 +12,10 @@ A welcoming sign-in experience with all the essentials.
 
 ## When to use
 
-Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+Signing returning users in with email and password.
+
+- **Avoid:** Hiding the error reason; say what failed without revealing whether an account exists.
+- **Tip:** Set `autocomplete="email"` and `"current-password"` so password managers work.
 
 ## Requirements
 

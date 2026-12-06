@@ -12,7 +12,10 @@ Answer common questions in a tidy, approachable layout.
 
 ## When to use
 
-A full-width page section for marketing or product pages. Stack sections to build a page.
+Answering the questions people ask before they buy or sign up.
+
+- **Avoid:** Using it to hide important terms.
+- **Tip:** Write questions as people ask them, and keep answers short with a link to more.
 
 ## Requirements
 

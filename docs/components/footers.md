@@ -12,7 +12,10 @@ A considered final touch with the links people look for.
 
 ## When to use
 
-A full-width page section for marketing or product pages. Stack sections to build a page.
+Closing navigation, legal links and contact points on every page.
+
+- **Avoid:** Putting the primary call to action only in the footer.
+- **Tip:** Wrap in `<footer>` and group links with clear headings.
 
 ## Requirements
 

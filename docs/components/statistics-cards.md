@@ -12,7 +12,10 @@ Make the numbers that matter easy to scan at a glance.
 
 ## When to use
 
-Showing product data and activity. Prefer clear labels and units over decoration.
+Surfacing a few key numbers with their change over time.
+
+- **Avoid:** Numbers without a time range or unit.
+- **Tip:** Show the trend in text ("+12.8%") as well as color.
 
 ## Requirements
 

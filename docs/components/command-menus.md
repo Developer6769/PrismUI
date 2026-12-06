@@ -12,7 +12,10 @@ A keyboard-ready starting point for fast actions and navigation.
 
 ## When to use
 
-Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+A keyboard-first launcher for jumping to pages and actions in large apps.
+
+- **Avoid:** Small sites where plain navigation is enough.
+- **Tip:** Open with Ctrl or Cmd K, keep focus in the input, and support arrow keys and Enter.
 
 ## Requirements
 

@@ -12,7 +12,10 @@ Helpful context, right where it is needed and nowhere else.
 
 ## When to use
 
-Content that appears above the page (dialogs, menus, toasts). Use sparingly and always give a way out.
+Short, non-essential hints for icons or truncated text.
+
+- **Avoid:** Putting essential information or interactive content in a tooltip.
+- **Tip:** Show on focus as well as hover and link it with `aria-describedby`.
 
 ## Requirements
 

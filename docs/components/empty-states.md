@@ -12,7 +12,10 @@ Turn a blank space into a clear, encouraging next step.
 
 ## When to use
 
-Showing product data and activity. Prefer clear labels and units over decoration.
+Explaining what a blank area is for and offering the first action.
+
+- **Avoid:** Blaming the visitor or leaving it blank.
+- **Tip:** One sentence of reassurance and one clear button.
 
 ## Requirements
 

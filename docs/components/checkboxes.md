@@ -12,7 +12,10 @@ Straightforward selection controls for forms and settings.
 
 ## When to use
 
-Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+Independent yes/no choices and multi-select lists, including consent.
+
+- **Avoid:** Using a checkbox for an action that takes effect immediately (use a toggle).
+- **Tip:** Wrap the control and its text in one `<label>` so the whole row is clickable.
 
 ## Requirements
 

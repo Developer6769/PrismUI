@@ -12,7 +12,10 @@ A useful timeline of the small things moving your team forward.
 
 ## When to use
 
-Showing product data and activity. Prefer clear labels and units over decoration.
+A chronological list of what happened and who did it.
+
+- **Avoid:** Infinite feeds without a way to filter or jump.
+- **Tip:** Use an ordered list and relative times with the exact time in a `title` or `<time>`.
 
 ## Requirements
 

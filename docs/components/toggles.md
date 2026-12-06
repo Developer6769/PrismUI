@@ -12,7 +12,10 @@ A tactile on/off switch for preferences that take effect instantly.
 
 ## When to use
 
-Collecting input from a person. Keep one field per label and show validation next to the field it belongs to.
+Settings that apply instantly, such as notifications on or off.
+
+- **Avoid:** Toggles inside forms that need a Save button.
+- **Tip:** Expose it as a switch (`role="switch"` and `aria-checked`) and name what it controls.
 
 ## Requirements
 
