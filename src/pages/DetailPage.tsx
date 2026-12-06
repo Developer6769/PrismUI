@@ -1,5 +1,5 @@
 import { useState, type CSSProperties, type FormEvent } from "react";
-import { ArrowLeft, ArrowRight, ArrowUpRight, Check, ChevronDown, Code2, Moon, Sun } from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight, Bot, Check, ChevronDown, Code2, Moon, Sun } from "lucide-react";
 import { Link, useParams } from "react-router-dom";
 import { components } from "../data/components";
 import ComponentDemo from "../components/ComponentDemo";
@@ -11,6 +11,7 @@ import { cn, container } from "../components/cn";
 import { useCopyToClipboard } from "../hooks/useCopyToClipboard";
 import { useDocumentTitle } from "../hooks/useDocumentTitle";
 import { getComponentCode } from "../utils/componentCode";
+import { getComponentPrompt } from "../utils/componentDocs";
 
 const accents = [
   { name: "Iris", value: "#a78bfa" },
@@ -39,6 +40,7 @@ function DetailPageContent({ slug }: { slug?: string }) {
   const component = components.find((item) => item.slug === slug);
   useDocumentTitle(component?.name ?? "Component not found");
   const { copied, copy } = useCopyToClipboard();
+  const { copied: promptCopied, copy: copyPrompt } = useCopyToClipboard();
   const [tab, setTab] = useState<WorkbenchTab>("preview");
   const [viewport, setViewport] = useState<Viewport>("desktop");
   const [light, setLight] = useState(false);
@@ -77,6 +79,10 @@ function DetailPageContent({ slug }: { slug?: string }) {
           <Eyebrow dot>{component.category} component</Eyebrow>
           <h1 className="mt-4 text-[clamp(2.5rem,5vw,4rem)] font-medium leading-none tracking-[-0.045em]">{component.name}<span className="text-accent">.</span></h1>
           <p className="mt-4 text-base leading-7 text-muted">{component.description}</p>
+          <button type="button" onClick={() => void copyPrompt(getComponentPrompt(component))} className="mt-5 inline-flex h-9 items-center gap-2 rounded-lg border border-line bg-surface px-3.5 text-sm text-muted transition hover:border-muted-2 hover:text-fg">
+            {promptCopied ? <Check size={14} className="text-accent" /> : <Bot size={14} />}
+            <span aria-live="polite">{promptCopied ? "Copied for your AI tool" : "Copy for AI"}</span>
+          </button>
         </div>
         <div className="hidden text-right text-[11px] uppercase tracking-[.14em] text-muted-2 md:block">
           <span>Prism component</span>
