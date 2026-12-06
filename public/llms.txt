@@ -1,0 +1,108 @@
+# Prism UI
+
+> A React + Tailwind CSS 4 library of 59 copy-paste components and 16 page templates. Every component has a Markdown doc with its full code, requirements, and accessibility notes.
+
+Each component is a self-contained TSX snippet styled only with Tailwind utility classes. There is no package to install: copy the code into your project.
+
+- Machine-readable catalog: `/registry.json`
+- Everything in one file: `/llms-full.txt`
+- Conventions for working in this repo: [AGENTS.md](https://github.com/Developer6769/PrismUI/blob/main/AGENTS.md)
+
+## Basic
+
+- [Buttons](https://github.com/Developer6769/PrismUI/blob/main/docs/components/buttons.md): A considered collection of button styles for every action and state.
+- [Badges](https://github.com/Developer6769/PrismUI/blob/main/docs/components/badges.md): Small status indicators with just the right amount of personality.
+- [Avatars](https://github.com/Developer6769/PrismUI/blob/main/docs/components/avatars.md): A simple way to put a face to a name, from solo to stacked.
+- [Cards](https://github.com/Developer6769/PrismUI/blob/main/docs/components/cards.md): Flexible containers for bringing related content together.
+- [Inputs](https://github.com/Developer6769/PrismUI/blob/main/docs/components/inputs.md): Accessible text fields with labels, hints, and validation states.
+- [Dividers](https://github.com/Developer6769/PrismUI/blob/main/docs/components/dividers.md): Quiet separators that give related content a clear boundary.
+- [Selects](https://github.com/Developer6769/PrismUI/blob/main/docs/components/selects.md): A compact choice control for short, familiar option lists.
+- [Ratings](https://github.com/Developer6769/PrismUI/blob/main/docs/components/ratings.md): A simple rating control for collecting quick, human feedback.
+
+## Forms
+
+- [Login forms](https://github.com/Developer6769/PrismUI/blob/main/docs/components/login-forms.md): A welcoming sign-in experience with all the essentials.
+- [Signup forms](https://github.com/Developer6769/PrismUI/blob/main/docs/components/signup-forms.md): A low-friction first step for your next new user.
+- [Search bars](https://github.com/Developer6769/PrismUI/blob/main/docs/components/search-bars.md): Find what you need with a clear, keyboard-friendly search.
+- [Checkboxes](https://github.com/Developer6769/PrismUI/blob/main/docs/components/checkboxes.md): Straightforward selection controls for forms and settings.
+- [Toggles](https://github.com/Developer6769/PrismUI/blob/main/docs/components/toggles.md): A tactile on/off switch for preferences that take effect instantly.
+- [Radio groups](https://github.com/Developer6769/PrismUI/blob/main/docs/components/radio-groups.md): A clear set of mutually exclusive choices.
+- [Range sliders](https://github.com/Developer6769/PrismUI/blob/main/docs/components/range-sliders.md): Choose a value along a tactile, adjustable scale.
+- [File uploads](https://github.com/Developer6769/PrismUI/blob/main/docs/components/file-uploads.md): A friendly drop zone for selecting and reviewing files.
+- [Textareas](https://github.com/Developer6769/PrismUI/blob/main/docs/components/textareas.md): Comfortable multiline fields for notes and longer responses.
+- [Date pickers](https://github.com/Developer6769/PrismUI/blob/main/docs/components/date-pickers.md): A clear date field that feels familiar and easy to scan.
+- [Validation states](https://github.com/Developer6769/PrismUI/blob/main/docs/components/validation-states.md): Helpful inline feedback that makes correcting a field straightforward.
+- [Contact forms](https://github.com/Developer6769/PrismUI/blob/main/docs/components/contact-forms.md): A friendly, focused way to help people get in touch.
+
+## Navigation
+
+- [Navbar](https://github.com/Developer6769/PrismUI/blob/main/docs/components/navbar.md): A lightweight responsive navigation bar for product interfaces.
+- [Sidebar](https://github.com/Developer6769/PrismUI/blob/main/docs/components/sidebar.md): A compact, scannable way to move around a larger product.
+- [Breadcrumbs](https://github.com/Developer6769/PrismUI/blob/main/docs/components/breadcrumbs.md): Show people exactly where they are in a nested journey.
+- [Tabs](https://github.com/Developer6769/PrismUI/blob/main/docs/components/tabs.md): Switch between related views without losing your place.
+- [Pagination](https://github.com/Developer6769/PrismUI/blob/main/docs/components/pagination.md): Move through long lists with a clear sense of progress.
+- [Steppers](https://github.com/Developer6769/PrismUI/blob/main/docs/components/steppers.md): A calm guide through a multi-step process.
+- [Bottom navigation](https://github.com/Developer6769/PrismUI/blob/main/docs/components/bottom-navigation.md): A compact set of destinations for focused app layouts.
+
+## Overlays
+
+- [Modals](https://github.com/Developer6769/PrismUI/blob/main/docs/components/modals.md): A focused layer for decisions that deserve the full attention.
+- [Dialogs](https://github.com/Developer6769/PrismUI/blob/main/docs/components/dialogs.md): Ask for confirmation with a clear, deliberate prompt.
+- [Dropdowns](https://github.com/Developer6769/PrismUI/blob/main/docs/components/dropdowns.md): A tidy menu for secondary actions and contextual choices.
+- [Tooltips](https://github.com/Developer6769/PrismUI/blob/main/docs/components/tooltips.md): Helpful context, right where it is needed and nowhere else.
+- [Toast notifications](https://github.com/Developer6769/PrismUI/blob/main/docs/components/toast-notifications.md): Brief, reassuring feedback for actions across your product.
+- [Alert banners](https://github.com/Developer6769/PrismUI/blob/main/docs/components/alert-banners.md): High-visibility feedback that stays close to the action.
+- [Accordions](https://github.com/Developer6769/PrismUI/blob/main/docs/components/accordions.md): Expandable content that keeps longer pages easy to scan.
+- [Command menus](https://github.com/Developer6769/PrismUI/blob/main/docs/components/command-menus.md): A keyboard-ready starting point for fast actions and navigation.
+
+## Sections
+
+- [Hero sections](https://github.com/Developer6769/PrismUI/blob/main/docs/components/hero-sections.md): A confident opening for products with something to say.
+- [Pricing tables](https://github.com/Developer6769/PrismUI/blob/main/docs/components/pricing-tables.md): Make the right plan easy to understand and even easier to choose.
+- [Testimonials](https://github.com/Developer6769/PrismUI/blob/main/docs/components/testimonials.md): Put thoughtful customer stories front and center.
+- [Feature grids](https://github.com/Developer6769/PrismUI/blob/main/docs/components/feature-grids.md): A balanced overview of what makes a product worth trying.
+- [Footers](https://github.com/Developer6769/PrismUI/blob/main/docs/components/footers.md): A considered final touch with the links people look for.
+- [Logo clouds](https://github.com/Developer6769/PrismUI/blob/main/docs/components/logo-clouds.md): A restrained row of trusted names and familiar partners.
+- [FAQ sections](https://github.com/Developer6769/PrismUI/blob/main/docs/components/faq-sections.md): Answer common questions in a tidy, approachable layout.
+- [Newsletter signups](https://github.com/Developer6769/PrismUI/blob/main/docs/components/newsletter-signups.md): A simple invitation to stay in touch and hear what’s next.
+
+## Dashboard
+
+- [Statistics cards](https://github.com/Developer6769/PrismUI/blob/main/docs/components/statistics-cards.md): Make the numbers that matter easy to scan at a glance.
+- [Charts](https://github.com/Developer6769/PrismUI/blob/main/docs/components/charts.md): An understated area chart for trends that tell a story.
+- [Activity feeds](https://github.com/Developer6769/PrismUI/blob/main/docs/components/activity-feeds.md): A useful timeline of the small things moving your team forward.
+- [Data tables](https://github.com/Developer6769/PrismUI/blob/main/docs/components/data-tables.md): Bring rows of real-world information into clear focus.
+- [Progress bars](https://github.com/Developer6769/PrismUI/blob/main/docs/components/progress-bars.md): Show momentum with clear, unobtrusive progress indicators.
+- [Timelines](https://github.com/Developer6769/PrismUI/blob/main/docs/components/timelines.md): Present milestones and project history in readable sequence.
+- [Kanban boards](https://github.com/Developer6769/PrismUI/blob/main/docs/components/kanban-boards.md): Keep work moving with a clear, flexible board of tasks.
+- [Notification panels](https://github.com/Developer6769/PrismUI/blob/main/docs/components/notification-panels.md): Bring recent updates together in one quiet, useful panel.
+- [Empty states](https://github.com/Developer6769/PrismUI/blob/main/docs/components/empty-states.md): Turn a blank space into a clear, encouraging next step.
+
+## Animations
+
+- [Animated buttons](https://github.com/Developer6769/PrismUI/blob/main/docs/components/animated-buttons.md): Subtle motion that makes a familiar interaction feel delightful.
+- [Hover effects](https://github.com/Developer6769/PrismUI/blob/main/docs/components/hover-effects.md): A little depth and response when a card catches the cursor.
+- [Loading animations](https://github.com/Developer6769/PrismUI/blob/main/docs/components/loading-animations.md): A calm, lightweight indicator while something is on its way.
+- [Gradient effects](https://github.com/Developer6769/PrismUI/blob/main/docs/components/gradient-effects.md): A soft, shifting color accent without the visual noise.
+- [Background animations](https://github.com/Developer6769/PrismUI/blob/main/docs/components/background-animations.md): A slow-moving ambient glow for moments that need a little magic.
+- [Skeleton loaders](https://github.com/Developer6769/PrismUI/blob/main/docs/components/skeleton-loaders.md): Preserve layout while content arrives without a jarring shift.
+- [Marquee text](https://github.com/Developer6769/PrismUI/blob/main/docs/components/marquee-text.md): A gentle moving text ribbon for a touch of ambient motion.
+
+## Templates
+
+- [Studio dashboard](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/studio-dashboard.md): A calm home for your team's work, metrics, and recent activity.
+- [Northstar](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/northstar-saas.md): An editorial landing page for a product with a clear point of view.
+- [Quiet sign in](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/quiet-signin.md): A focused, welcoming entry point for your next product.
+- [Clear pricing](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/clear-pricing.md): A transparent pricing page that helps customers choose with confidence.
+- [Atelier portfolio](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/atelier-portfolio.md): A tactile creative portfolio for showing selected work and thoughtful process.
+- [Fieldstore](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/fieldstore-commerce.md): A refined storefront for products that deserve room to tell their story.
+- [The Sunday Edit](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/the-sunday-edit.md): An inviting journal for essays, field notes, and considered recommendations.
+- [Early access](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/early-access.md): A warm launch page that turns anticipation into an engaged early audience.
+- [Fieldnotes Summit](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/fieldnotes-summit.md): A lively, editorial home for a gathering of curious people and good ideas.
+- [Olive & Oak](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/olive-and-oak.md): A welcoming restaurant site for seasonal menus and memorable evenings.
+- [Learn at your pace](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/learn-at-your-pace.md): A clear course landing page that turns a big skill into a practical next step.
+- [Orbit](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/orbit-product.md): A focused product introduction with a crisp story and clear feature highlights.
+- [Small Hours](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/small-hours-app.md): A calm launch page for an app that helps make room for better daily habits.
+- [Good Ground Fund](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/good-ground-fund.md): A hopeful giving page that turns community support into local action.
+- [Stillwater Homes](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/stillwater-homes.md): A considered property showcase for finding a place to feel at home.
+- [Still Wellness](https://github.com/Developer6769/PrismUI/blob/main/docs/templates/still-wellness.md): A welcoming studio site for mindful movement, classes, and new beginnings.

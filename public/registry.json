@@ -1,0 +1,1042 @@
+{
+  "name": "prism-ui",
+  "homepage": "https://github.com/Developer6769/PrismUI",
+  "components": [
+    {
+      "slug": "buttons",
+      "name": "Buttons",
+      "category": "Basic",
+      "description": "A considered collection of button styles for every action and state.",
+      "tags": [
+        "action",
+        "interactive",
+        "cta"
+      ],
+      "kind": "button",
+      "doc": "docs/components/buttons.md",
+      "path": "/components/buttons"
+    },
+    {
+      "slug": "badges",
+      "name": "Badges",
+      "category": "Basic",
+      "description": "Small status indicators with just the right amount of personality.",
+      "tags": [
+        "label",
+        "status",
+        "pill"
+      ],
+      "kind": "badge",
+      "doc": "docs/components/badges.md",
+      "path": "/components/badges"
+    },
+    {
+      "slug": "avatars",
+      "name": "Avatars",
+      "category": "Basic",
+      "description": "A simple way to put a face to a name, from solo to stacked.",
+      "tags": [
+        "profile",
+        "user",
+        "image"
+      ],
+      "kind": "avatar",
+      "doc": "docs/components/avatars.md",
+      "path": "/components/avatars"
+    },
+    {
+      "slug": "cards",
+      "name": "Cards",
+      "category": "Basic",
+      "description": "Flexible containers for bringing related content together.",
+      "tags": [
+        "container",
+        "surface",
+        "content"
+      ],
+      "kind": "card",
+      "doc": "docs/components/cards.md",
+      "path": "/components/cards"
+    },
+    {
+      "slug": "inputs",
+      "name": "Inputs",
+      "category": "Basic",
+      "description": "Accessible text fields with labels, hints, and validation states.",
+      "tags": [
+        "field",
+        "text",
+        "form"
+      ],
+      "kind": "input",
+      "doc": "docs/components/inputs.md",
+      "path": "/components/inputs"
+    },
+    {
+      "slug": "dividers",
+      "name": "Dividers",
+      "category": "Basic",
+      "description": "Quiet separators that give related content a clear boundary.",
+      "tags": [
+        "separator",
+        "layout",
+        "line"
+      ],
+      "kind": "divider",
+      "doc": "docs/components/dividers.md",
+      "path": "/components/dividers"
+    },
+    {
+      "slug": "selects",
+      "name": "Selects",
+      "category": "Basic",
+      "description": "A compact choice control for short, familiar option lists.",
+      "tags": [
+        "dropdown",
+        "choice",
+        "form"
+      ],
+      "kind": "select",
+      "doc": "docs/components/selects.md",
+      "path": "/components/selects"
+    },
+    {
+      "slug": "ratings",
+      "name": "Ratings",
+      "category": "Basic",
+      "description": "A simple rating control for collecting quick, human feedback.",
+      "tags": [
+        "stars",
+        "feedback",
+        "review"
+      ],
+      "kind": "rating",
+      "doc": "docs/components/ratings.md",
+      "path": "/components/ratings"
+    },
+    {
+      "slug": "login-forms",
+      "name": "Login forms",
+      "category": "Forms",
+      "description": "A welcoming sign-in experience with all the essentials.",
+      "tags": [
+        "authentication",
+        "email",
+        "password"
+      ],
+      "kind": "login",
+      "doc": "docs/components/login-forms.md",
+      "path": "/components/login-forms"
+    },
+    {
+      "slug": "signup-forms",
+      "name": "Signup forms",
+      "category": "Forms",
+      "description": "A low-friction first step for your next new user.",
+      "tags": [
+        "register",
+        "create account",
+        "authentication"
+      ],
+      "kind": "signup",
+      "doc": "docs/components/signup-forms.md",
+      "path": "/components/signup-forms"
+    },
+    {
+      "slug": "search-bars",
+      "name": "Search bars",
+      "category": "Forms",
+      "description": "Find what you need with a clear, keyboard-friendly search.",
+      "tags": [
+        "query",
+        "filter",
+        "input"
+      ],
+      "kind": "search",
+      "doc": "docs/components/search-bars.md",
+      "path": "/components/search-bars"
+    },
+    {
+      "slug": "checkboxes",
+      "name": "Checkboxes",
+      "category": "Forms",
+      "description": "Straightforward selection controls for forms and settings.",
+      "tags": [
+        "select",
+        "form",
+        "control"
+      ],
+      "kind": "checkbox",
+      "doc": "docs/components/checkboxes.md",
+      "path": "/components/checkboxes"
+    },
+    {
+      "slug": "toggles",
+      "name": "Toggles",
+      "category": "Forms",
+      "description": "A tactile on/off switch for preferences that take effect instantly.",
+      "tags": [
+        "switch",
+        "settings",
+        "control"
+      ],
+      "kind": "toggle",
+      "doc": "docs/components/toggles.md",
+      "path": "/components/toggles"
+    },
+    {
+      "slug": "radio-groups",
+      "name": "Radio groups",
+      "category": "Forms",
+      "description": "A clear set of mutually exclusive choices.",
+      "tags": [
+        "choice",
+        "form",
+        "control"
+      ],
+      "kind": "radio",
+      "doc": "docs/components/radio-groups.md",
+      "path": "/components/radio-groups"
+    },
+    {
+      "slug": "range-sliders",
+      "name": "Range sliders",
+      "category": "Forms",
+      "description": "Choose a value along a tactile, adjustable scale.",
+      "tags": [
+        "range",
+        "slider",
+        "input"
+      ],
+      "kind": "range",
+      "doc": "docs/components/range-sliders.md",
+      "path": "/components/range-sliders"
+    },
+    {
+      "slug": "file-uploads",
+      "name": "File uploads",
+      "category": "Forms",
+      "description": "A friendly drop zone for selecting and reviewing files.",
+      "tags": [
+        "file",
+        "dropzone",
+        "input"
+      ],
+      "kind": "upload",
+      "doc": "docs/components/file-uploads.md",
+      "path": "/components/file-uploads"
+    },
+    {
+      "slug": "textareas",
+      "name": "Textareas",
+      "category": "Forms",
+      "description": "Comfortable multiline fields for notes and longer responses.",
+      "tags": [
+        "message",
+        "multiline",
+        "form"
+      ],
+      "kind": "textarea",
+      "doc": "docs/components/textareas.md",
+      "path": "/components/textareas"
+    },
+    {
+      "slug": "date-pickers",
+      "name": "Date pickers",
+      "category": "Forms",
+      "description": "A clear date field that feels familiar and easy to scan.",
+      "tags": [
+        "date",
+        "calendar",
+        "input"
+      ],
+      "kind": "date",
+      "doc": "docs/components/date-pickers.md",
+      "path": "/components/date-pickers"
+    },
+    {
+      "slug": "validation-states",
+      "name": "Validation states",
+      "category": "Forms",
+      "description": "Helpful inline feedback that makes correcting a field straightforward.",
+      "tags": [
+        "error",
+        "feedback",
+        "form"
+      ],
+      "kind": "validation",
+      "doc": "docs/components/validation-states.md",
+      "path": "/components/validation-states"
+    },
+    {
+      "slug": "contact-forms",
+      "name": "Contact forms",
+      "category": "Forms",
+      "description": "A friendly, focused way to help people get in touch.",
+      "tags": [
+        "message",
+        "email",
+        "support"
+      ],
+      "kind": "contact-form",
+      "doc": "docs/components/contact-forms.md",
+      "path": "/components/contact-forms"
+    },
+    {
+      "slug": "navbar",
+      "name": "Navbar",
+      "category": "Navigation",
+      "description": "A lightweight responsive navigation bar for product interfaces.",
+      "tags": [
+        "header",
+        "links",
+        "navigation"
+      ],
+      "kind": "navbar",
+      "doc": "docs/components/navbar.md",
+      "path": "/components/navbar"
+    },
+    {
+      "slug": "sidebar",
+      "name": "Sidebar",
+      "category": "Navigation",
+      "description": "A compact, scannable way to move around a larger product.",
+      "tags": [
+        "menu",
+        "dashboard",
+        "navigation"
+      ],
+      "kind": "sidebar",
+      "doc": "docs/components/sidebar.md",
+      "path": "/components/sidebar"
+    },
+    {
+      "slug": "breadcrumbs",
+      "name": "Breadcrumbs",
+      "category": "Navigation",
+      "description": "Show people exactly where they are in a nested journey.",
+      "tags": [
+        "path",
+        "hierarchy",
+        "navigation"
+      ],
+      "kind": "breadcrumb",
+      "doc": "docs/components/breadcrumbs.md",
+      "path": "/components/breadcrumbs"
+    },
+    {
+      "slug": "tabs",
+      "name": "Tabs",
+      "category": "Navigation",
+      "description": "Switch between related views without losing your place.",
+      "tags": [
+        "toggle",
+        "navigation",
+        "content"
+      ],
+      "kind": "tabs",
+      "doc": "docs/components/tabs.md",
+      "path": "/components/tabs"
+    },
+    {
+      "slug": "pagination",
+      "name": "Pagination",
+      "category": "Navigation",
+      "description": "Move through long lists with a clear sense of progress.",
+      "tags": [
+        "pages",
+        "table",
+        "navigation"
+      ],
+      "kind": "pagination",
+      "doc": "docs/components/pagination.md",
+      "path": "/components/pagination"
+    },
+    {
+      "slug": "steppers",
+      "name": "Steppers",
+      "category": "Navigation",
+      "description": "A calm guide through a multi-step process.",
+      "tags": [
+        "steps",
+        "progress",
+        "workflow"
+      ],
+      "kind": "stepper",
+      "doc": "docs/components/steppers.md",
+      "path": "/components/steppers"
+    },
+    {
+      "slug": "bottom-navigation",
+      "name": "Bottom navigation",
+      "category": "Navigation",
+      "description": "A compact set of destinations for focused app layouts.",
+      "tags": [
+        "menu",
+        "mobile",
+        "navigation"
+      ],
+      "kind": "bottom-nav",
+      "doc": "docs/components/bottom-navigation.md",
+      "path": "/components/bottom-navigation"
+    },
+    {
+      "slug": "modals",
+      "name": "Modals",
+      "category": "Overlays",
+      "description": "A focused layer for decisions that deserve the full attention.",
+      "tags": [
+        "dialog",
+        "overlay",
+        "focus"
+      ],
+      "kind": "modal",
+      "doc": "docs/components/modals.md",
+      "path": "/components/modals"
+    },
+    {
+      "slug": "dialogs",
+      "name": "Dialogs",
+      "category": "Overlays",
+      "description": "Ask for confirmation with a clear, deliberate prompt.",
+      "tags": [
+        "confirm",
+        "alert",
+        "overlay"
+      ],
+      "kind": "dialog",
+      "doc": "docs/components/dialogs.md",
+      "path": "/components/dialogs"
+    },
+    {
+      "slug": "dropdowns",
+      "name": "Dropdowns",
+      "category": "Overlays",
+      "description": "A tidy menu for secondary actions and contextual choices.",
+      "tags": [
+        "menu",
+        "actions",
+        "popover"
+      ],
+      "kind": "dropdown",
+      "doc": "docs/components/dropdowns.md",
+      "path": "/components/dropdowns"
+    },
+    {
+      "slug": "tooltips",
+      "name": "Tooltips",
+      "category": "Overlays",
+      "description": "Helpful context, right where it is needed and nowhere else.",
+      "tags": [
+        "hint",
+        "hover",
+        "help"
+      ],
+      "kind": "tooltip",
+      "doc": "docs/components/tooltips.md",
+      "path": "/components/tooltips"
+    },
+    {
+      "slug": "toast-notifications",
+      "name": "Toast notifications",
+      "category": "Overlays",
+      "description": "Brief, reassuring feedback for actions across your product.",
+      "tags": [
+        "alert",
+        "feedback",
+        "notification"
+      ],
+      "kind": "toast",
+      "doc": "docs/components/toast-notifications.md",
+      "path": "/components/toast-notifications"
+    },
+    {
+      "slug": "alert-banners",
+      "name": "Alert banners",
+      "category": "Overlays",
+      "description": "High-visibility feedback that stays close to the action.",
+      "tags": [
+        "status",
+        "banner",
+        "feedback"
+      ],
+      "kind": "alert",
+      "doc": "docs/components/alert-banners.md",
+      "path": "/components/alert-banners"
+    },
+    {
+      "slug": "accordions",
+      "name": "Accordions",
+      "category": "Overlays",
+      "description": "Expandable content that keeps longer pages easy to scan.",
+      "tags": [
+        "disclosure",
+        "content",
+        "details"
+      ],
+      "kind": "accordion",
+      "doc": "docs/components/accordions.md",
+      "path": "/components/accordions"
+    },
+    {
+      "slug": "command-menus",
+      "name": "Command menus",
+      "category": "Overlays",
+      "description": "A keyboard-ready starting point for fast actions and navigation.",
+      "tags": [
+        "search",
+        "actions",
+        "keyboard"
+      ],
+      "kind": "command-menu",
+      "doc": "docs/components/command-menus.md",
+      "path": "/components/command-menus"
+    },
+    {
+      "slug": "hero-sections",
+      "name": "Hero sections",
+      "category": "Sections",
+      "description": "A confident opening for products with something to say.",
+      "tags": [
+        "landing page",
+        "marketing",
+        "headline"
+      ],
+      "kind": "hero",
+      "doc": "docs/components/hero-sections.md",
+      "path": "/components/hero-sections"
+    },
+    {
+      "slug": "pricing-tables",
+      "name": "Pricing tables",
+      "category": "Sections",
+      "description": "Make the right plan easy to understand and even easier to choose.",
+      "tags": [
+        "plans",
+        "saas",
+        "billing"
+      ],
+      "kind": "pricing",
+      "doc": "docs/components/pricing-tables.md",
+      "path": "/components/pricing-tables"
+    },
+    {
+      "slug": "testimonials",
+      "name": "Testimonials",
+      "category": "Sections",
+      "description": "Put thoughtful customer stories front and center.",
+      "tags": [
+        "quote",
+        "social proof",
+        "reviews"
+      ],
+      "kind": "testimonial",
+      "doc": "docs/components/testimonials.md",
+      "path": "/components/testimonials"
+    },
+    {
+      "slug": "feature-grids",
+      "name": "Feature grids",
+      "category": "Sections",
+      "description": "A balanced overview of what makes a product worth trying.",
+      "tags": [
+        "benefits",
+        "grid",
+        "marketing"
+      ],
+      "kind": "features",
+      "doc": "docs/components/feature-grids.md",
+      "path": "/components/feature-grids"
+    },
+    {
+      "slug": "footers",
+      "name": "Footers",
+      "category": "Sections",
+      "description": "A considered final touch with the links people look for.",
+      "tags": [
+        "links",
+        "legal",
+        "site map"
+      ],
+      "kind": "footer",
+      "doc": "docs/components/footers.md",
+      "path": "/components/footers"
+    },
+    {
+      "slug": "logo-clouds",
+      "name": "Logo clouds",
+      "category": "Sections",
+      "description": "A restrained row of trusted names and familiar partners.",
+      "tags": [
+        "brands",
+        "social proof",
+        "grid"
+      ],
+      "kind": "logos",
+      "doc": "docs/components/logo-clouds.md",
+      "path": "/components/logo-clouds"
+    },
+    {
+      "slug": "faq-sections",
+      "name": "FAQ sections",
+      "category": "Sections",
+      "description": "Answer common questions in a tidy, approachable layout.",
+      "tags": [
+        "questions",
+        "support",
+        "content"
+      ],
+      "kind": "faq",
+      "doc": "docs/components/faq-sections.md",
+      "path": "/components/faq-sections"
+    },
+    {
+      "slug": "newsletter-signups",
+      "name": "Newsletter signups",
+      "category": "Sections",
+      "description": "A simple invitation to stay in touch and hear what’s next.",
+      "tags": [
+        "email",
+        "subscription",
+        "marketing"
+      ],
+      "kind": "newsletter",
+      "doc": "docs/components/newsletter-signups.md",
+      "path": "/components/newsletter-signups"
+    },
+    {
+      "slug": "statistics-cards",
+      "name": "Statistics cards",
+      "category": "Dashboard",
+      "description": "Make the numbers that matter easy to scan at a glance.",
+      "tags": [
+        "analytics",
+        "metrics",
+        "dashboard"
+      ],
+      "kind": "stats",
+      "doc": "docs/components/statistics-cards.md",
+      "path": "/components/statistics-cards"
+    },
+    {
+      "slug": "charts",
+      "name": "Charts",
+      "category": "Dashboard",
+      "description": "An understated area chart for trends that tell a story.",
+      "tags": [
+        "analytics",
+        "graph",
+        "data"
+      ],
+      "kind": "chart",
+      "doc": "docs/components/charts.md",
+      "path": "/components/charts"
+    },
+    {
+      "slug": "activity-feeds",
+      "name": "Activity feeds",
+      "category": "Dashboard",
+      "description": "A useful timeline of the small things moving your team forward.",
+      "tags": [
+        "timeline",
+        "updates",
+        "dashboard"
+      ],
+      "kind": "activity",
+      "doc": "docs/components/activity-feeds.md",
+      "path": "/components/activity-feeds"
+    },
+    {
+      "slug": "data-tables",
+      "name": "Data tables",
+      "category": "Dashboard",
+      "description": "Bring rows of real-world information into clear focus.",
+      "tags": [
+        "rows",
+        "columns",
+        "dashboard"
+      ],
+      "kind": "table",
+      "doc": "docs/components/data-tables.md",
+      "path": "/components/data-tables"
+    },
+    {
+      "slug": "progress-bars",
+      "name": "Progress bars",
+      "category": "Dashboard",
+      "description": "Show momentum with clear, unobtrusive progress indicators.",
+      "tags": [
+        "progress",
+        "status",
+        "metric"
+      ],
+      "kind": "progress",
+      "doc": "docs/components/progress-bars.md",
+      "path": "/components/progress-bars"
+    },
+    {
+      "slug": "timelines",
+      "name": "Timelines",
+      "category": "Dashboard",
+      "description": "Present milestones and project history in readable sequence.",
+      "tags": [
+        "history",
+        "milestone",
+        "timeline"
+      ],
+      "kind": "timeline",
+      "doc": "docs/components/timelines.md",
+      "path": "/components/timelines"
+    },
+    {
+      "slug": "kanban-boards",
+      "name": "Kanban boards",
+      "category": "Dashboard",
+      "description": "Keep work moving with a clear, flexible board of tasks.",
+      "tags": [
+        "tasks",
+        "workflow",
+        "projects"
+      ],
+      "kind": "kanban",
+      "doc": "docs/components/kanban-boards.md",
+      "path": "/components/kanban-boards"
+    },
+    {
+      "slug": "notification-panels",
+      "name": "Notification panels",
+      "category": "Dashboard",
+      "description": "Bring recent updates together in one quiet, useful panel.",
+      "tags": [
+        "inbox",
+        "updates",
+        "dashboard"
+      ],
+      "kind": "notifications",
+      "doc": "docs/components/notification-panels.md",
+      "path": "/components/notification-panels"
+    },
+    {
+      "slug": "empty-states",
+      "name": "Empty states",
+      "category": "Dashboard",
+      "description": "Turn a blank space into a clear, encouraging next step.",
+      "tags": [
+        "onboarding",
+        "zero data",
+        "guidance"
+      ],
+      "kind": "empty-state",
+      "doc": "docs/components/empty-states.md",
+      "path": "/components/empty-states"
+    },
+    {
+      "slug": "animated-buttons",
+      "name": "Animated buttons",
+      "category": "Animations",
+      "description": "Subtle motion that makes a familiar interaction feel delightful.",
+      "tags": [
+        "motion",
+        "hover",
+        "button"
+      ],
+      "kind": "animated-button",
+      "doc": "docs/components/animated-buttons.md",
+      "path": "/components/animated-buttons"
+    },
+    {
+      "slug": "hover-effects",
+      "name": "Hover effects",
+      "category": "Animations",
+      "description": "A little depth and response when a card catches the cursor.",
+      "tags": [
+        "motion",
+        "card",
+        "interaction"
+      ],
+      "kind": "hover",
+      "doc": "docs/components/hover-effects.md",
+      "path": "/components/hover-effects"
+    },
+    {
+      "slug": "loading-animations",
+      "name": "Loading animations",
+      "category": "Animations",
+      "description": "A calm, lightweight indicator while something is on its way.",
+      "tags": [
+        "spinner",
+        "progress",
+        "motion"
+      ],
+      "kind": "loading",
+      "doc": "docs/components/loading-animations.md",
+      "path": "/components/loading-animations"
+    },
+    {
+      "slug": "gradient-effects",
+      "name": "Gradient effects",
+      "category": "Animations",
+      "description": "A soft, shifting color accent without the visual noise.",
+      "tags": [
+        "color",
+        "motion",
+        "background"
+      ],
+      "kind": "gradient",
+      "doc": "docs/components/gradient-effects.md",
+      "path": "/components/gradient-effects"
+    },
+    {
+      "slug": "background-animations",
+      "name": "Background animations",
+      "category": "Animations",
+      "description": "A slow-moving ambient glow for moments that need a little magic.",
+      "tags": [
+        "ambient",
+        "motion",
+        "glow"
+      ],
+      "kind": "background",
+      "doc": "docs/components/background-animations.md",
+      "path": "/components/background-animations"
+    },
+    {
+      "slug": "skeleton-loaders",
+      "name": "Skeleton loaders",
+      "category": "Animations",
+      "description": "Preserve layout while content arrives without a jarring shift.",
+      "tags": [
+        "loading",
+        "placeholder",
+        "motion"
+      ],
+      "kind": "skeleton",
+      "doc": "docs/components/skeleton-loaders.md",
+      "path": "/components/skeleton-loaders"
+    },
+    {
+      "slug": "marquee-text",
+      "name": "Marquee text",
+      "category": "Animations",
+      "description": "A gentle moving text ribbon for a touch of ambient motion.",
+      "tags": [
+        "motion",
+        "ticker",
+        "type"
+      ],
+      "kind": "marquee",
+      "doc": "docs/components/marquee-text.md",
+      "path": "/components/marquee-text"
+    }
+  ],
+  "templates": [
+    {
+      "slug": "studio-dashboard",
+      "name": "Studio dashboard",
+      "category": "Dashboard",
+      "description": "A calm home for your team's work, metrics, and recent activity.",
+      "tags": [
+        "Analytics",
+        "Workspace"
+      ],
+      "kind": "dashboard",
+      "doc": "docs/templates/studio-dashboard.md",
+      "path": "/templates/studio-dashboard"
+    },
+    {
+      "slug": "northstar-saas",
+      "name": "Northstar",
+      "category": "SaaS landing page",
+      "description": "An editorial landing page for a product with a clear point of view.",
+      "tags": [
+        "Marketing",
+        "SaaS"
+      ],
+      "kind": "landing",
+      "doc": "docs/templates/northstar-saas.md",
+      "path": "/templates/northstar-saas"
+    },
+    {
+      "slug": "quiet-signin",
+      "name": "Quiet sign in",
+      "category": "Authentication",
+      "description": "A focused, welcoming entry point for your next product.",
+      "tags": [
+        "Auth",
+        "Minimal"
+      ],
+      "kind": "auth",
+      "doc": "docs/templates/quiet-signin.md",
+      "path": "/templates/quiet-signin"
+    },
+    {
+      "slug": "clear-pricing",
+      "name": "Clear pricing",
+      "category": "Pricing",
+      "description": "A transparent pricing page that helps customers choose with confidence.",
+      "tags": [
+        "Plans",
+        "Conversion"
+      ],
+      "kind": "pricing",
+      "doc": "docs/templates/clear-pricing.md",
+      "path": "/templates/clear-pricing"
+    },
+    {
+      "slug": "atelier-portfolio",
+      "name": "Atelier portfolio",
+      "category": "Portfolio",
+      "description": "A tactile creative portfolio for showing selected work and thoughtful process.",
+      "tags": [
+        "Creative",
+        "Editorial"
+      ],
+      "kind": "portfolio",
+      "doc": "docs/templates/atelier-portfolio.md",
+      "path": "/templates/atelier-portfolio"
+    },
+    {
+      "slug": "fieldstore-commerce",
+      "name": "Fieldstore",
+      "category": "E-commerce",
+      "description": "A refined storefront for products that deserve room to tell their story.",
+      "tags": [
+        "Shop",
+        "Retail"
+      ],
+      "kind": "commerce",
+      "doc": "docs/templates/fieldstore-commerce.md",
+      "path": "/templates/fieldstore-commerce"
+    },
+    {
+      "slug": "the-sunday-edit",
+      "name": "The Sunday Edit",
+      "category": "Editorial",
+      "description": "An inviting journal for essays, field notes, and considered recommendations.",
+      "tags": [
+        "Blog",
+        "Magazine"
+      ],
+      "kind": "editorial",
+      "doc": "docs/templates/the-sunday-edit.md",
+      "path": "/templates/the-sunday-edit"
+    },
+    {
+      "slug": "early-access",
+      "name": "Early access",
+      "category": "Waitlist",
+      "description": "A warm launch page that turns anticipation into an engaged early audience.",
+      "tags": [
+        "Launch",
+        "Signup"
+      ],
+      "kind": "waitlist",
+      "doc": "docs/templates/early-access.md",
+      "path": "/templates/early-access"
+    },
+    {
+      "slug": "fieldnotes-summit",
+      "name": "Fieldnotes Summit",
+      "category": "Event",
+      "description": "A lively, editorial home for a gathering of curious people and good ideas.",
+      "tags": [
+        "Conference",
+        "Schedule"
+      ],
+      "kind": "event",
+      "doc": "docs/templates/fieldnotes-summit.md",
+      "path": "/templates/fieldnotes-summit"
+    },
+    {
+      "slug": "olive-and-oak",
+      "name": "Olive & Oak",
+      "category": "Restaurant",
+      "description": "A welcoming restaurant site for seasonal menus and memorable evenings.",
+      "tags": [
+        "Dining",
+        "Reservations"
+      ],
+      "kind": "restaurant",
+      "doc": "docs/templates/olive-and-oak.md",
+      "path": "/templates/olive-and-oak"
+    },
+    {
+      "slug": "learn-at-your-pace",
+      "name": "Learn at your pace",
+      "category": "Online course",
+      "description": "A clear course landing page that turns a big skill into a practical next step.",
+      "tags": [
+        "Education",
+        "Learning"
+      ],
+      "kind": "course",
+      "doc": "docs/templates/learn-at-your-pace.md",
+      "path": "/templates/learn-at-your-pace"
+    },
+    {
+      "slug": "orbit-product",
+      "name": "Orbit",
+      "category": "Product launch",
+      "description": "A focused product introduction with a crisp story and clear feature highlights.",
+      "tags": [
+        "Product",
+        "Launch"
+      ],
+      "kind": "product",
+      "doc": "docs/templates/orbit-product.md",
+      "path": "/templates/orbit-product"
+    },
+    {
+      "slug": "small-hours-app",
+      "name": "Small Hours",
+      "category": "Mobile app",
+      "description": "A calm launch page for an app that helps make room for better daily habits.",
+      "tags": [
+        "Mobile",
+        "Wellness"
+      ],
+      "kind": "mobile-app",
+      "doc": "docs/templates/small-hours-app.md",
+      "path": "/templates/small-hours-app"
+    },
+    {
+      "slug": "good-ground-fund",
+      "name": "Good Ground Fund",
+      "category": "Nonprofit",
+      "description": "A hopeful giving page that turns community support into local action.",
+      "tags": [
+        "Community",
+        "Giving"
+      ],
+      "kind": "nonprofit",
+      "doc": "docs/templates/good-ground-fund.md",
+      "path": "/templates/good-ground-fund"
+    },
+    {
+      "slug": "stillwater-homes",
+      "name": "Stillwater Homes",
+      "category": "Real estate",
+      "description": "A considered property showcase for finding a place to feel at home.",
+      "tags": [
+        "Property",
+        "Listings"
+      ],
+      "kind": "real-estate",
+      "doc": "docs/templates/stillwater-homes.md",
+      "path": "/templates/stillwater-homes"
+    },
+    {
+      "slug": "still-wellness",
+      "name": "Still Wellness",
+      "category": "Wellness",
+      "description": "A welcoming studio site for mindful movement, classes, and new beginnings.",
+      "tags": [
+        "Movement",
+        "Studio"
+      ],
+      "kind": "wellness",
+      "doc": "docs/templates/still-wellness.md",
+      "path": "/templates/still-wellness"
+    }
+  ]
+}

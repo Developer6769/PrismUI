@@ -33,8 +33,22 @@ Vite prints the local development URL in the terminal.
 | `npm run dev` | Start the Vite development server. |
 | `npm run dev:host` | Start the dev server on all network interfaces (for testing on other devices). |
 | `npm run build` | Type-check and create a production bundle. |
+| `npm run lint` | Lint the project with ESLint. |
+| `npm run docs:generate` | Regenerate `docs/` and the `llms.txt` / `registry.json` files. |
+| `npm run docs:check` | Fail if the generated docs are out of date. |
 | `npm run preview` | Preview the production build locally. |
 | `npm run preview:host` | Preview the production build on all network interfaces. |
+
+## AI-first
+
+Prism is designed to be easy for AI tools to read and use:
+
+- **Docs for every component and template** in [`docs/`](docs/README.md): requirements, full code, accessibility notes, and related items.
+- **`/llms.txt`, `/llms-full.txt` and `/registry.json`** are served by the site for agents that browse it.
+- **Copy for AI** on each component page copies a prompt-ready version of that doc.
+- **[`AGENTS.md`](AGENTS.md) and [`CLAUDE.md`](CLAUDE.md)** describe the repo layout, commands and conventions for coding agents.
+
+The docs are generated from the catalog and example code. After changing either, run `npm run docs:generate`; `npm run docs:check` fails if they are stale.
 
 ## Tech stack
 
