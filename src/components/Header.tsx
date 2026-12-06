@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { ArrowRight, ArrowUpRight, Menu, Moon, Search, Sun, X } from "lucide-react";
 import { Link, NavLink, useNavigate } from "react-router-dom";
 import { components } from "../data/components";
+import { REPO_URL } from "../data/site";
 
 interface HeaderProps {
   light: boolean;
@@ -44,7 +45,7 @@ export default function Header({ light, onToggleTheme }: HeaderProps) {
           <NavLink to="/components" onClick={() => setMobileOpen(false)}>Components</NavLink>
           <NavLink to="/templates" onClick={() => setMobileOpen(false)}>Templates</NavLink>
           <NavLink to="/docs" onClick={() => setMobileOpen(false)}>Docs</NavLink>
-          <a href="https://github.com" target="_blank" rel="noreferrer" onClick={() => setMobileOpen(false)}>GitHub <ArrowUpRight size={12} /></a>
+          <a href={REPO_URL} target="_blank" rel="noreferrer" onClick={() => setMobileOpen(false)}>GitHub <ArrowUpRight size={12} /></a>
         </nav>
         <div className="header-actions">
           <div className={`header-search-wrap ${searchOpen ? "is-open" : ""}`}>
