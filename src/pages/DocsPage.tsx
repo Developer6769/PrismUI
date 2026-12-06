@@ -8,7 +8,7 @@ const installCommand = "npm install tailwindcss @tailwindcss/vite";
 export default function DocsPage() {
   const { copied, copy } = useCopyToClipboard();
   const [active, setActive] = useState("Installation");
-  const sections = ["Introduction", "Installation", "Components", "Customization", "Accessibility"];
+  const sections = ["Introduction", "Installation", "Components", "Customization", "Accessibility", "Support"];
   return (
     <main className="docs-page page-width">
       <div className="breadcrumbs page-breadcrumb"><Link to="/">Home</Link><span>/</span><strong>Documentation</strong></div>
@@ -19,6 +19,7 @@ export default function DocsPage() {
           <section id="components" className="docs-section"><span className="docs-step">03 — FIND YOUR PIECE</span><h2>Browse. Preview. Make it yours.</h2><p>Every component has its own live preview. Try out different colors and border radii, switch between light and dark, and resize the canvas to check responsive layouts before copying the code.</p><Link to="/components" className="docs-inline-link">Explore all components <ArrowRight size={14} /></Link></section>
           <section id="customization" className="docs-section"><span className="docs-step">04 — YOUR KIND OF COLOR</span><h2>It should feel like you.</h2><p>Our examples use a quiet, neutral palette as a starting point. Adjust the accent color and corner radius right in each preview. Use them as inspiration for the design tokens in your own project.</p><div className="docs-swatches"><i /><i /><i /><i /><i /><span>Thoughtful colors, happy details.</span></div></section>
           <section id="accessibility" className="docs-section"><span className="docs-step">05 — BUILT FOR EVERYONE</span><h2>Good design includes everyone.</h2><p>We aim for semantic markup, keyboard-friendly interactions, visible focus states, and clear labels. Adapt each component to meet the accessibility needs of your own product.</p><a className="docs-inline-link" href="https://www.w3.org/WAI/" target="_blank" rel="noreferrer">Learn about web accessibility <ExternalLink size={13} /></a></section>
+          <section id="support" className="docs-section"><span className="docs-step">06 — WE'RE HERE</span><h2>Need a hand?</h2><p>Found a bug or have an idea? Open an issue on the project repository, or send a note and we'll help you get unstuck.</p><a className="docs-inline-link" href="https://github.com/Developer6769/PrismUI/issues" target="_blank" rel="noreferrer">Open an issue <ExternalLink size={13} /></a></section>
           <div className="docs-next"><span><strong>Ready when you are.</strong><small>Find a component and make it yours.</small></span><Link to="/components">Open the library <ArrowRight size={14} /></Link></div>
         </article></div>
     </main>
