@@ -37,7 +37,7 @@ export default function DetailPage() {
   const [radius, setRadius] = useState(12);
   const [variation, setVariation] = useState("Default");
 
-  if (!component) return <main className="not-found page-width"><span className="eyebrow">NOTHING TO SEE HERE</span><h1>That component<br /><span>has wandered off.</span></h1><Link to="/components" className="button-primary">Back to the library <ArrowLeft size={15} /></Link></main>;
+  if (!component) return <main className="not-found page-width flex min-h-[520px] flex-col items-start justify-center"><span className="eyebrow">NOTHING TO SEE HERE</span><h1>That component<br /><span>has wandered off.</span></h1><Link to="/components" className="button-primary mt-2.5">Back to the library <ArrowLeft size={15} /></Link></main>;
   const code = getComponentCode(component);
 
   function applyCustomAccent(event: FormEvent<HTMLFormElement>) {

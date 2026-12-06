@@ -15,7 +15,7 @@ export default function TemplateDetailPage() {
   );
   const { copied, copy } = useCopyToClipboard();
 
-  if (!template) return <main className="not-found page-width"><span className="eyebrow">NOTHING TO SEE HERE</span><h1>That template<br /><span>isn’t here yet.</span></h1><Link to="/templates" className="button-primary">Back to templates <ArrowLeft size={15} /></Link></main>;
+  if (!template) return <main className="not-found page-width flex min-h-[520px] flex-col items-start justify-center"><span className="eyebrow">NOTHING TO SEE HERE</span><h1>That template<br /><span>isn’t here yet.</span></h1><Link to="/templates" className="button-primary mt-2.5">Back to templates <ArrowLeft size={15} /></Link></main>;
   const code = getTemplateCode(template);
   return (
     <main className="template-detail-page page-width">

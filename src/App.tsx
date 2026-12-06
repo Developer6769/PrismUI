@@ -19,7 +19,7 @@ export default function App() {
 
   return (
     <AppLayout light={light} onToggleTheme={() => setLight(!light)}>
-      <Suspense fallback={<main className="route-loading" role="status">Loading page…</main>}>
+      <Suspense fallback={<main className="grid min-h-[65vh] place-items-center text-[12.32px] text-[var(--muted)]" role="status">Loading page…</main>}>
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/components" element={<LibraryPage />} />
@@ -27,7 +27,7 @@ export default function App() {
           <Route path="/templates" element={<TemplatesPage />} />
           <Route path="/templates/:slug" element={<TemplateDetailPage />} />
           <Route path="/docs" element={<DocsPage />} />
-          <Route path="*" element={<main className="not-found page-width"><span className="eyebrow">404 — NOT FOUND</span><h1>Nothing here<br /><span>but possibility.</span></h1><a href="/" className="button-primary">Back home <ArrowUpRightSmall /></a></main>} />
+          <Route path="*" element={<main className="not-found page-width flex min-h-[520px] flex-col items-start justify-center"><span className="eyebrow">404 — NOT FOUND</span><h1>Nothing here<br /><span>but possibility.</span></h1><a href="/" className="button-primary">Back home <ArrowUpRightSmall /></a></main>} />
         </Routes>
       </Suspense>
     </AppLayout>
