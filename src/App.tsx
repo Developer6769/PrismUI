@@ -1,6 +1,9 @@
-import { lazy, Suspense, useEffect, useState } from "react";
+import { lazy, Suspense, useEffect } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
 import AppLayout from "./layouts/AppLayout";
+import { NotFoundView } from "./components/Workbench";
+import { useTheme } from "./hooks/useTheme";
+import { useDocumentTitle } from "./hooks/useDocumentTitle";
 
 const HomePage = lazy(() => import("./pages/HomePage"));
 const LibraryPage = lazy(() => import("./pages/LibraryPage"));
@@ -10,16 +13,23 @@ const TemplateDetailPage = lazy(() => import("./pages/TemplateDetailPage"));
 const DocsPage = lazy(() => import("./pages/DocsPage"));
 
 export default function App() {
-  const [light, setLight] = useState(false);
+  const { light, toggle } = useTheme();
   const location = useLocation();
 
   useEffect(() => {
+    if (location.hash) {
+      const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (target) {
+        target.scrollIntoView();
+        return;
+      }
+    }
     window.scrollTo({ top: 0, behavior: "instant" });
-  }, [location.pathname]);
+  }, [location.pathname, location.hash]);
 
   return (
-    <AppLayout light={light} onToggleTheme={() => setLight(!light)}>
-      <Suspense fallback={<main className="route-loading" role="status">Loading page…</main>}>
+    <AppLayout light={light} onToggleTheme={toggle}>
+      <Suspense fallback={<main className="grid min-h-[65vh] place-items-center text-sm text-muted" role="status">Loading page…</main>}>
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/components" element={<LibraryPage />} />
@@ -27,13 +37,14 @@ export default function App() {
           <Route path="/templates" element={<TemplatesPage />} />
           <Route path="/templates/:slug" element={<TemplateDetailPage />} />
           <Route path="/docs" element={<DocsPage />} />
-          <Route path="*" element={<main className="not-found page-width"><span className="eyebrow">404 — NOT FOUND</span><h1>Nothing here<br /><span>but possibility.</span></h1><a href="/" className="button-primary">Back home <ArrowUpRightSmall /></a></main>} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </Suspense>
     </AppLayout>
   );
 }
 
-function ArrowUpRightSmall() {
-  return <span aria-hidden="true">↗</span>;
+function NotFound() {
+  useDocumentTitle("Page not found");
+  return <NotFoundView eyebrow="404 — Not found" title="Nothing here" accent="but possibility." to="/" label="Back home" />;
 }

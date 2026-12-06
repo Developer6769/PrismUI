@@ -1,60 +1,113 @@
-import { useRef } from "react";
-import { ArrowUpRight } from "lucide-react";
+import { useRef, useState } from "react";
+import { ArrowUpRight, X } from "lucide-react";
 import { Link } from "react-router-dom";
+import { components, templates } from "../data/components";
+import { CHANGELOG_URL, REPO_URL } from "../data/site";
+import Brand from "./Brand";
+import { container } from "./cn";
+import { Eyebrow } from "./ui";
+
+const linkClass = "inline-flex items-center gap-1 text-sm text-muted transition hover:text-fg";
+const technologies = ["React 19", "React DOM 19", "TypeScript 5.7", "Vite 6", "Tailwind CSS 4", "React Router 7", "Framer Motion 12", "Lucide React", "Node.js + npm"];
+
+function FooterColumn({ title, children }: { title: string; children: React.ReactNode }) {
+  return (
+    <div className="flex flex-col gap-3">
+      <span className="text-xs font-medium uppercase tracking-[.14em] text-muted-2">{title}</span>
+      {children}
+    </div>
+  );
+}
 
 export default function Footer() {
   const aboutDialog = useRef<HTMLDialogElement>(null);
+  const [sourceStats, setSourceStats] = useState<{ files: number; lines: number } | null>(null);
+
+  async function openAbout() {
+    aboutDialog.current?.showModal();
+    if (sourceStats) return;
+    const { getSourceStats } = await import("../utils/siteStats");
+    setSourceStats(await getSourceStats());
+  }
+
+  const stats = [
+    { value: sourceStats ? sourceStats.lines.toLocaleString("en-US") : "…", label: `lines across ${sourceStats ? sourceStats.files : "…"} files` },
+    { value: components.length, label: "UI components" },
+    { value: templates.length, label: "page templates" },
+  ];
 
   return (
-    <footer className="site-footer">
-      <div className="footer-main">
-        <div className="footer-brand-block"><Link to="/" className="brand"><span className="brand-mark"><i /><i /><i /><i /></span><span>Prism<span className="brand-reg">®</span></span></Link><p>Thoughtful UI for the things<br />you can’t wait to make.</p></div>
-        <div className="footer-links"><div><span>EXPLORE</span><Link to="/components">Components</Link><Link to="/templates">Templates</Link><Link to="/docs">Documentation</Link></div><div><span>RESOURCES</span><a href="https://github.com" target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={12} /></a><Link to="/docs#installation">Installation</Link><Link to="/docs#support">Support</Link></div><div><span>THE STUDIO</span><a href="mailto:hello@prismui.design">Get in touch</a><a href="https://github.com" target="_blank" rel="noreferrer">Changelog</a></div></div>
-      </div>
-      <div className="footer-bottom">
-        <span>© 2025 Prism UI. Made by Angel Angelov.</span>
-        <div className="footer-bottom-meta">
-          <button type="button" onClick={() => aboutDialog.current?.showModal()}>About this site</button>
-          <span>Designed with intention <span className="footer-spark">✳</span></span>
+    <footer className="mt-24 border-t border-line">
+      <div className={`${container} grid gap-12 py-14 md:grid-cols-[1.2fr_2fr]`}>
+        <div>
+          <Brand />
+          <p className="mt-4 max-w-xs text-sm leading-6 text-muted">Thoughtful UI for the things you can’t wait to make.</p>
+        </div>
+        <div className="grid grid-cols-2 gap-8 sm:grid-cols-3">
+          <FooterColumn title="Explore">
+            <Link to="/components" className={linkClass}>Components</Link>
+            <Link to="/templates" className={linkClass}>Templates</Link>
+            <Link to="/docs" className={linkClass}>Documentation</Link>
+          </FooterColumn>
+          <FooterColumn title="Resources">
+            <a href={REPO_URL} target="_blank" rel="noreferrer" className={linkClass}>GitHub <ArrowUpRight size={12} /></a>
+            <Link to="/docs#installation" className={linkClass}>Installation</Link>
+            <Link to="/docs#support" className={linkClass}>Support</Link>
+          </FooterColumn>
+          <FooterColumn title="The studio">
+            <a href="mailto:hello@prismui.design" className={linkClass}>Get in touch</a>
+            <a href={CHANGELOG_URL} target="_blank" rel="noreferrer" className={linkClass}>Changelog <ArrowUpRight size={12} /></a>
+          </FooterColumn>
         </div>
       </div>
+
+      <div className="border-t border-line">
+        <div className={`${container} flex flex-col gap-3 py-6 text-xs text-muted-2 sm:flex-row sm:items-center sm:justify-between`}>
+          <span>© {new Date().getFullYear()} Prism UI. Made by Aleksandar Ovcharov &amp; Angel Angelov.</span>
+          <div className="flex items-center gap-5">
+            <button type="button" onClick={() => void openAbout()} className="transition hover:text-fg">About this site</button>
+            <span>Designed with intention <span className="text-accent">✳</span></span>
+          </div>
+        </div>
+      </div>
+
       <dialog
-        className="about-dialog"
         ref={aboutDialog}
         aria-labelledby="about-site-title"
         onClick={(event) => {
           if (event.target === event.currentTarget) event.currentTarget.close();
         }}
+        className="m-auto w-[calc(100%-2rem)] max-w-lg rounded-2xl border border-line bg-surface p-0 text-fg shadow-2xl backdrop:bg-black/60 backdrop:backdrop-blur-sm"
       >
-        <div className="about-dialog-heading">
-          <div>
-            <span className="eyebrow">BEHIND THE SCENES</span>
-            <h2 id="about-site-title">About this site</h2>
+        <div className="p-6 sm:p-8">
+          <div className="flex items-start justify-between gap-4">
+            <div>
+              <Eyebrow>Behind the scenes</Eyebrow>
+              <h2 id="about-site-title" className="mt-2 text-2xl font-medium tracking-tight">About this site</h2>
+            </div>
+            <button type="button" aria-label="Close dialog" onClick={() => aboutDialog.current?.close()} className="grid size-8 place-items-center rounded-lg text-muted transition hover:bg-surface-3 hover:text-fg">
+              <X size={16} />
+            </button>
           </div>
-          <button type="button" className="about-dialog-close" aria-label="Close dialog" onClick={() => aboutDialog.current?.close()}>×</button>
-        </div>
-        <p className="about-dialog-description">
-          Prism UI is a thoughtfully crafted library of reusable interface components and ready-to-explore page templates.
-          Made by Angel Angelov.
-        </p>
-        <div className="about-site-stats">
-          <div><strong>2,510</strong><span>lines across 19 files</span></div>
-          <div><strong>59</strong><span>UI components</span></div>
-          <div><strong>16</strong><span>page templates</span></div>
-        </div>
-        <div className="about-technologies">
-          <span className="eyebrow">TECHNOLOGIES</span>
-          <ul>
-            <li>React 19</li>
-            <li>React DOM 19</li>
-            <li>TypeScript 5.7</li>
-            <li>Vite 6</li>
-            <li>Tailwind CSS 4</li>
-            <li>React Router 7</li>
-            <li>Framer Motion 12</li>
-            <li>Lucide React</li>
-            <li>Node.js + npm</li>
-          </ul>
+          <p className="mt-4 text-sm leading-6 text-muted">
+            Prism UI is a thoughtfully crafted library of reusable interface components and ready-to-explore page templates. Made by Aleksandar Ovcharov &amp; Angel Angelov.
+          </p>
+          <div className="mt-6 grid grid-cols-3 gap-3">
+            {stats.map((stat) => (
+              <div key={stat.label} className="rounded-xl border border-line bg-surface-2 p-3.5">
+                <strong className="block text-xl font-medium tracking-tight">{stat.value}</strong>
+                <span className="mt-1 block text-xs leading-4 text-muted">{stat.label}</span>
+              </div>
+            ))}
+          </div>
+          <div className="mt-6">
+            <Eyebrow>Technologies</Eyebrow>
+            <ul className="mt-3 flex flex-wrap gap-2">
+              {technologies.map((tech) => (
+                <li key={tech} className="rounded-full border border-line bg-surface-2 px-3 py-1 text-xs text-muted">{tech}</li>
+              ))}
+            </ul>
+          </div>
         </div>
       </dialog>
     </footer>
